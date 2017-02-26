@@ -5,7 +5,7 @@ Gunbird is the third game released by the game studio Psikyo. It's a shoot 'em u
 The plot is based off a set of characters that want to recollect all the pieces of a mirror in order to make a wish.
 It's a vertical shooter that consists of getting powerups so you can level up your power of shoot and make the game more easy for you. When you get hit by an enemy, you lose all the powerups and a life. The game is available in steam, PlayStation and Sega Saturn.
 
-![gunbird_screenshoot](https://lh6.googleusercontent.com/GZ0A8eLIbxYJQ3egoi1Uu0Mt4YXsxiEH1zaKyZ3cEKo66TjRadpq1rFAFQZ8kRi2FY1iMfNRhiS743o=w1920-h901)
+![gunbird_screenshoot]<img style="-webkit-user-select: none;background-position: 0px 0px, 10px 10px;background-size: 20px 20px;background-color: white;background-image:linear-gradient(45deg, #eee 25%, transparent 25%, transparent 75%, #eee 75%, #eee 100%),linear-gradient(45deg, #eee 25%, transparent 25%, transparent 75%, #eee 75%, #eee 100%);" src="http://www.hardcoregaming101.net/gunbird/gunbird1-10.png">
 
 ##Index
 1. [[General analysis|General analysis]]
