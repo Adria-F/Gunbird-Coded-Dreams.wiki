@@ -1,5 +1,5 @@
 #Gunbird Wiki
-![gunbird_logo](https://drive.google.com/file/d/0B7JazfhllvycMkdSdVBiMGZOQkk/view)
+![gunbird_logo](https://lh3.googleusercontent.com/a8t9rQ3wXWy55ZN2jRvRvo3dxep6jrFhpKgWx6yzwi-5bT8Qk_4-dM9sMy7sC-_ldnVZ6KPXFJrZYto=w480-h250-rw)
 ##Game 
 Gunbird is the third game released by the game studio Psikyo. It's a shoot 'em up aimed for the arcades machines. The difficulty and the urge to keep playing is one of the main characteristics of the game.
 It's a vertical shooter that consists of getting powerups so you can level up your power of shoot and make the game more easy for you. When you get hit by an enemy, you lose all the powerups and a life. The game is available in steam, PlayStation and Sega Saturn.
