@@ -9,4 +9,3 @@
 5. [[Art|Art]]
 
 
-[[Go Back|Welcome Page]]
