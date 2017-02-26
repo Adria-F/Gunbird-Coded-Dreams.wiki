@@ -18,7 +18,7 @@ It's a vertical shooter that consists of getting powerups so you can level up yo
 Adrià Ferrer for the code
 - Github: (https://github.com/Adria-F)
 
-Norman Benét for the code
+Norman Benet for the code
 - Github: (https://github.com/Normanbg)
 
 Vladimir Agache for the QA
