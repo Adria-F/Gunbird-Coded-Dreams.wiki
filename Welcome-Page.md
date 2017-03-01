@@ -10,10 +10,6 @@ It's a vertical shooter that consists of getting powerups so you can level up yo
 
 ![gunbird_logo](http://www.hardcoregaming101.net/gunbird/gunbird1-10.png)
 
-
-![image_torpedo](https://drive.google.com/uc?id=0B7JazfhllvyccGFwbVRGdGlkcE0)
-
-
 ##Index
 1. [[General analysis|General analysis]]
 2. [[Design|Design]]
