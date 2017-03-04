@@ -10,4 +10,6 @@ Design
 
 [[Go Back|Welcome Page]]
 
+![image_1](https://drive.google.com/uc?id=0B7JazfhllvyccnZaMEE1YXZzd1k)
+
 ![image_torpedo](https://drive.google.com/uc?id=0B7JazfhllvyccGFwbVRGdGlkcE0)
