@@ -3,6 +3,10 @@ In order to get the audio weâ€™ve used the program Bridgem1; this one uses MAMEâ
 About the effects, those were done from the current MAME emulator. To rip the achieve the result we have combined the work with Audacity to record the system's and finally get the best quality of resemblance were modified with FL Studio, a music production program.
 
 Following you can check the each audio folder content in .wav and .ogg format:
+##Index
+- [[Music|Audio_Music]]
+- [[Voices|Audio_Voices]]
+- [[Effects|Audio_Effects]]
 
 - Music: [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhRUZGc0ZVQXZnMVE) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhSHk2eXdxZG9nYlU)
 
