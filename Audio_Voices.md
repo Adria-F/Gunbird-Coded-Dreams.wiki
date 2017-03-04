@@ -29,3 +29,5 @@
 - gunbird_129 [VOICE] VALNUS (Unknown) “Roketto paanchi” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhSXNVRWZIUTVZdkU) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhdDZCQ1gyUFVpcE0)
 - gunbird_130 [VOICE] YUAN-NANG (Unknown) “Yaa” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhLWd5OUpMTTlCYk0) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhUVd6MHVzMkVoaFU)
 - gunbird_131 [VOICE] TETSU (Unknown) “Midareuchi dei!” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhZGZoOWE5dC1Ea3c) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhQnAtN0dDdHhtNlk)
+
+[[Go Back|Audio]]
