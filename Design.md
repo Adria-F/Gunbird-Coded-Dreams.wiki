@@ -7,6 +7,7 @@ Design
     ![Marion_Ash_Shoots](https://drive.google.com/uc?id=0B8nRV9HPV2xccmVEZDY3NHJfblk)
 
 - Controls: Describe the user controls and how these relate to user actions (keyboard/mouse/gamepad)
+
     ![Controls](https://drive.google.com/uc?id=0B8nRV9HPV2xcMlR0ektfSTA5OVU)
 
 [[Go Back|Welcome Page]]
