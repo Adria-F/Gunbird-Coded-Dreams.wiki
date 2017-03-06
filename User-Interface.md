@@ -1,6 +1,6 @@
 The opening warning messages are present in the Japanese and Korean version.
 
-      ![Warning](https://drive.google.com/uc?id=0B8nRV9HPV2xcSUhGdDl5OGhBNlE)
+  ![Warning](https://drive.google.com/uc?id=0B8nRV9HPV2xcSUhGdDl5OGhBNlE)
 
 The game start with a cinematic where all characters are presented with an overlaid UI with a message of “Game Over” and “Insert coins”. When the player inserts some coins “Insert Coins” message disappear and appear in the bottom of the screen “Credits:” with a counter of the inserted coins up to a maximum of 9.
 
