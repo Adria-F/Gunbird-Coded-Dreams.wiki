@@ -44,6 +44,7 @@ There are five possible maps to start randomly. We have called them: Mine, City,
 
 We have chosen the enemy's name to be as descriptive as possible
 
+##Enemies
 | Image  | Name | Map | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 |![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|City, Fort, Mine, Sea,Forest|5|500|
@@ -87,5 +88,12 @@ We have chosen the enemy's name to be as descriptive as possible
 |![sea_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycVjBjWVU0YXVYREE)|Sea Boss Stage 1|Sea|?|?|
 |![sea_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycaFFuRnlhczV2SFU)|Sea Boss Stage 2|Sea|?|10000|
 |![flying_machine](https://drive.google.com/uc?id=0B4g7PPNTP7AvTzF3TkJmdkZyeWM)|Flying machine|Mine|?|?|
+
+##Items
+|Image|Name|Description|Points|
+|-----------------------------|--------------------|----------------------------|-------------------------|
+|![Power_up](https://drive.google.com/uc?id=0B4g7PPNTP7Avb20zS2NlcEMxMDQ)|Power Up|Level Up the normal shot of the character up to level 4. If the player is already in level 4 this item gives points|2000|
+|![Bomb](https://drive.google.com/uc?id=0B4g7PPNTP7AvdVZRQVhfWFhaYjA)|Bomb|Give +1 stack to use bomb ability up to a maximum of 5. If the player already has 5 bombs this item gives points|2000|
+|![Coin](https://drive.google.com/uc?id=0B4g7PPNTP7AvblhiS2plWFAwTVE)|Coin|Give extra points|200|
 
 [[Go Back|Welcome Page]]
