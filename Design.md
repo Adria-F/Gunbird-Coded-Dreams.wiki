@@ -101,6 +101,7 @@ Tetsu and Marion make a great two-player combination for their ability to deal w
 The controls of the game in the arcade machine were: one joystick with eight ways in order to move the character through the screen and two buttons.
 Button A to fire the normal shot and button B to throw the bomb.
 You could keep pressing A button to charge a special attack and then release to shoot it.
+
 ![Controls](https://drive.google.com/uc?id=0B8nRV9HPV2xcMlR0ektfSTA5OVU)
 
 The game had cooperative mode so the controls were doubled as seen in the following image:
