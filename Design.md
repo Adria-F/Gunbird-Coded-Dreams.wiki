@@ -75,4 +75,37 @@ To analyze enemys hit points we used Marion with the shot level 1. As said in ga
 |![Bomb](https://drive.google.com/uc?id=0B4g7PPNTP7AvdVZRQVhfWFhaYjA)|Bomb|Give +1 stack to use bomb ability up to a maximum of 5. If the player already has 5 bombs this item gives points|2000|
 |![Coin](https://drive.google.com/uc?id=0B4g7PPNTP7AvblhiS2plWFAwTVE)|Coin|Give extra points|200|
 
+##Gameplay
+Go from area to area, destroying minor enemies, minor bosses, and finally, some interesting major bosses, the map is not infinite the player is in constant movement, enemies would disappear and some bosses would suicide without giving points if the player stays there without hitting them passed 40 seconds. Also if the player is hitted by a falling enemy that does not shoot he loses a power-up.  Each character has a different attack and bombing style of their own. Power-ups happen very quickly. Enemy shots are plentiful, and the environment is target-rich.
+This game offers a selection of five characters to choose from. You may hold down the fire button for a few seconds, after which, a low grade special attack will be released upon getting off of the button. 
+
+There is a great deal of variety (tradeoffs) between characters. Marion (the young witch) has normal, but weak, forward shots, with homing stars, with a medium spread. Her bomb looks similar to sixteen boomerangs which move out at eight directions (45 degree angles). Her special attack is a concentrated magic blast that moves forward and causes damage until it runs out of energy or leaves the screen. (It is similar to Ash's special attack, except his will fragment upon hitting the first object.) A great 'defensive' player that you can let sit at the bottom of the screen, fire away, and dodge bullets. But she's not all that good against bosses.
+
+![Marion_Ash_Shoots](https://drive.google.com/uc?id=0B8nRV9HPV2xccmVEZDY3NHJfblk)
+
+Valnus has powerful forward shots, and a laser that arcs to the sides of the shots. His bomb is lasers going out all four directions, or 90 degrees, but has very poor maneuverability while using it. His special attack is a powerful extension of his hands, able to destroy minor bosses.
+
+![Valnus_Shoot](https://drive.google.com/uc?id=0B8nRV9HPV2xcN0xlTTRZemF5SzA)
+
+Tetsu has a very concentrated (low spread) firepower which is excellent against bosses. His special attack is a wimpy missile barrage. His bomb is a fire attack which does widespread damage.
+
+![Tetsu_Shoot](https://drive.google.com/uc?id=0B8nRV9HPV2xcM1RQT0JsaWtoTkE)
+
+Finally, Yuan Nang seems to has a balance of concentrated shots, with two outside shots going forward. Her bomb is as good as the fire attack of Tetsu. But his special ability is also pretty weak -- a forward polearm that is nowhere near as powerful as Valnus' hands.
+
+![Yuan_Shoot](https://drive.google.com/uc?id=0B8nRV9HPV2xca2FFUmVwTUpSRjg)
+
+Tetsu and Marion make a great two-player combination for their ability to deal with both a single large boss, and a large number of smaller enemies.
+
+##Controls:
+The controls of the game in the arcade machine were: one joystick with eight ways in order to move the character through the screen and two buttons.
+Button A to fire the normal shot and button B to throw the bomb.
+You could keep pressing A button to charge a special attack and then release to shoot it.
+![Controls](https://drive.google.com/uc?id=0B8nRV9HPV2xcMlR0ektfSTA5OVU)
+
+The game had cooperative mode so the controls were doubled as seen in the following image:
+
+![arcade_machine](https://drive.google.com/uc?id=0B8nRV9HPV2xcX3ZrdG1GejRid2c)
+
+
 [[Go Back|Welcome Page]]
