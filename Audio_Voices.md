@@ -1,9 +1,9 @@
 About the voices, each current character has its own voice sample depending on actions. Those are the following:
 
-When starting the game, the first voice sample sound when introducing coins. 
+When starting the game, the first voice sample sounds when introducing coins. 
 - gunbird_101 [VOICE] Coin (Credit Inserted) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhd09Wa2pzMEhGMms) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhNFp4UmRIbDFId28)
 
-Each character has its own "introduction" when is it selected. Moreover, during gameplay if you are hit and restart, they say again the same phrase.
+Each character has its own "introduction" when it is selected. Moreover, during gameplay if you are hit and restart, they say again the same phrase.
 - gunbird_102 [VOICE] ASH (Selected - Restart) “Let’s Go!“ [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhTnJoRUtaOE5fbkk) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJha0d4VFl0VjVsNmM)
 - gunbird_103 [VOICE] MARION (Selected - Restart) “Marion hasshin!” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhVXpwWDZaU2pCM3M) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJheEVXYWY0Y0dlYlE)
 - gunbird_104 [VOICE] VALNUS (Selected - Restart) “Valnus hasshin!” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhZWFKYXRjbWpjVUk) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhSFJ2NU9ZQThkRkk)
@@ -17,7 +17,7 @@ All characters shoot differently and also does with their special attack, or in 
 - gunbird_110 [VOICE] YUAN-NANG (Special Attack - Bomb) “Bunshiin” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhdkpvTm13WnYtR2s) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhZks5d01XRld5ckk)
 - gunbird_111 [VOICE] TETSU (Special Attack - Bomb) “Kuraiyagare” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhSzF2eExfb1pfOWs) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhWURyQzdNTHZMcVU)
 
-To improve weappons is necessary to pick up "power up" bullets. Each character has its sound when collecting one. This audio is repeated until the forth weapon level.
+To improve weapons is necessary to pick up "power up" bullets. Each character has its sound when collecting one. This audio is repeated until the forth weapon level.
 - gunbird_112 [VOICE] ASH (Power Up) “Pawaa appu da” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhS3lZalRVVm9QR0U) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhV0RqajBFdmlwdGc)
 - gunbird_113 [VOICE] MARION (Power Up) “Pawaa aappu” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhamROT1dZUzZoNUE) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhY1RLSmpGVlZaRms)
 - gunbird_114 [VOICE] VALNUS (Power Up) “Pawaa appu nari” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhMHJLamFLQURPNDg) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhaVhIWnVqU2FwZWs)
@@ -31,7 +31,7 @@ One time the forth weapon level is picked up, this cannot improve more and chara
 - gunbird_120 [VOICE] YUAN-NANG (Limit Power Up) “Manzoku aru” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhZDZNcG1HdmN0TzQ) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhMDgzemV2YUh3S1E)
 - gunbird_121 [VOICE] TETSU (Limit Power Up) “Jijii kangeki” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhamEzSVhWVHB4Znc) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhVmpYOTgwblZOcVE)
 
-When one fire ball hits the character dies sreaming.
+When one fire ball hits the character dies sceaming.
 - gunbird_122 [VOICE] ASH (Is Hit) “Aaaa” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhSzFJdkdncnZkTHc) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhcVVTMW05LWhwV2c)
 - gunbird_123 [VOICE] MARION (Is Hit) “Waa” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhZHFvR0Fwck80TEk) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhMU5WNll4Q2M5VHc)
 - gunbird_124 [VOICE] VALNUS (Is Hit) “Waa” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJheVpzZDc4cUxHR3M) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhR0hrWGgxeHJFVW8)
