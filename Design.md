@@ -18,7 +18,7 @@ Valnus (バルナス): A big robot created in Russia six months ago that has som
 
 Yuan Nang (ヤンニャン): A strong-willed and courageous woman whose character design is highly influenced by that of Sun Wukong from the Chinese classic story Journey to the West, including a cloud-somersault parody, Ruyi Jingu Bang, and the size-changing headband that was used by the monk Xuánzàng. Voiced by Naoko Matsui.
 
-![yuan_profile](http://www.theisozone.com/images/screens/other-consoles-45606-81341110979.jpg)
+![yuan_profile](https://drive.google.com/uc?id=0B1RZt-weSJJhLTdRcjRLRTByNlk)
 
 Tetsu (鉄): A strong, white-haired old man of 60 years. He is homosexual in a rather uncloseted manner and rides in a man-powered helicopter.
 
