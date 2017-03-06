@@ -50,7 +50,7 @@ We have chosen the enemy's name to be as descriptive as possible
 |![land_soldier2_armor](https://drive.google.com/uc?id=0B7JazfhllvyccnZaMEE1YXZzd1k)|Land Soldier 2 Armor|City|?|6000|
 |![city_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycRTViU19JbkdQVEE)|City Boss Stage 2|City|Unknow|10000|
 |![anti_aircraft5](https://drive.google.com/uc?id=0B7JazfhllvyccG5rOVNPekNYNUE)|Anti aircraft v.5|Forest|16|400|
-|![fly](https://drive.google.com/uc?id=0B7JazfhllvycYXhCZzcxLVhxbEU)|Fly|Forest|1|200|
+|![fly](https://drive.google.com/uc?id=0B7JazfhllvycYXhCZzcxLVhxbEU)|Fly|Forest|4|200|
 |![forest_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycUkc0Wm5qVHBEVDA)|Forest Boss Stage 1|Forest|120|4500|
 |![forest_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycR3RRQUJiSmQ1b3c)|Forest Boss Stage 2|Forest|Unknow|16000|
 |![anti_aircraft6]( https://drive.google.com/uc?id=0B7Jazfhllvyca3hVRUVTR2R1RTg)|Anti aircraft v.6|Fort|20|4000|
