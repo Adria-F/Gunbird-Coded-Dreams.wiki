@@ -25,7 +25,9 @@ Difficulty: Bullet hell
 
 There are five possible maps to start randomly. We have called them: Mine, City, Forest, Sea and Fort. Each one has some unique enemies and some enemies that repeat in all maps.
 
-We have chosen the enemy's name to be as descriptive as possible
+We have chosen the enemys name to be as descriptive as possible
+
+To analyze enemys hit points we used Marion with the shot level 1. As said in gameplay part, bosses suicide after some time, so it is impossible for us to check their hit points with shot at level 1 due to their high hp.
 
 ##Enemies
 | Image  | Name | Map | Hit points | Points |
@@ -37,7 +39,7 @@ We have chosen the enemy's name to be as descriptive as possible
 |![falling_dronev1](https://drive.google.com/uc?id=0B7JazfhllvycZ0REZlV3ZXNhOWM)|Falling Drone v.1|City, Mine, Sea|1|500|
 |![falling_drone2](https://drive.google.com/uc?id=0B7JazfhllvycZ25tNkl5UjFhQW8)|Falling Drone v.2|Forest|1|500|
 |![mineboss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycOFFuU3F2SDRzYkE)|Mine Boss Stage 1|Mine|140|8000|
-|![mineboss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycajlTZlBlOGU3c2M)|Mine Boss Stage 2|Mine|Unknow|?|
+|![mineboss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycajlTZlBlOGU3c2M)|Mine Boss Stage 2|Mine|Unknow|15000|
 |![tank](https://drive.google.com/uc?id=0B7JazfhllvycYkhxM0p6dC15ZFk)|Tank|Mine|52|5000|
 |![anti_aircraft1](https://drive.google.com/uc?id=0B7JazfhllvycMUlJN2xSZDFGTGc)|Anti aircraft v.1|City, Fort|24|600|
 |![armor](https://drive.google.com/uc?id=0B7JazfhllvycRWFqR21iV0pieVE)|Armor|City, Fort, Forest|88|4000|
