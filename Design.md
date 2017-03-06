@@ -31,7 +31,7 @@ We have chosen the enemy's name to be as descriptive as possible
 | Image  | Name | Map | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 |![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|City, Fort, Mine, Sea,Forest|20|500|
-|![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)|Mobile turret|City, Fort, Mine|1|500|
+|![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)|Mobile turret|City, Fort, Mine|2|500|
 |![torpedo](https://drive.google.com/uc?id=0B7JazfhllvycYzltQ2xySXhHNjA)|Torpedo|City, Mine, Sea|12|200|
 |![drone](https://drive.google.com/uc?id=0B7JazfhllvycSFBvZnd2WTgxbkk)|Drone|City, Fort, Mine|1|200|
 |![falling_dronev1](https://drive.google.com/uc?id=0B7JazfhllvycZ0REZlV3ZXNhOWM)|Falling Drone v.1|City, Mine, Sea|1|500|
