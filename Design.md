@@ -35,7 +35,7 @@ We have chosen the enemy's name to be as descriptive as possible
 |![torpedo](https://drive.google.com/uc?id=0B7JazfhllvycYzltQ2xySXhHNjA)|Torpedo|City, Mine, Sea|12|200|
 |![drone](https://drive.google.com/uc?id=0B7JazfhllvycSFBvZnd2WTgxbkk)|Drone|Coty, Fort, Mine|1|200|
 |![falling_dronev1](https://drive.google.com/uc?id=0B7JazfhllvycZ0REZlV3ZXNhOWM)|Falling Drone v.1|City, Mine, Sea|1|500|
-|![falling_drone2](https://drive.google.com/uc?id=0B7JazfhllvycZ25tNkl5UjFhQW8)|Falling Drone v.2|Forest|?|500|
+|![falling_drone2](https://drive.google.com/uc?id=0B7JazfhllvycZ25tNkl5UjFhQW8)|Falling Drone v.2|Forest|1|500|
 |![miniboss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycajlTZlBlOGU3c2M)|Mine Boss Stage 2|Mine|?|?|
 |![miniboss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycOFFuU3F2SDRzYkE)|Mine Boss Stage 1|Mine|35|?|
 |![tank](https://drive.google.com/uc?id=0B7JazfhllvycYkhxM0p6dC15ZFk)|Tank|Mine|13|?|
