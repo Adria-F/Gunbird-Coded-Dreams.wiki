@@ -1,29 +1,44 @@
+About the voices, each current character has its own voice sample depending on actions. Those are the following:
+
+When starting the game, the first voice sample sound when introducing coins. 
 - gunbird_101 [VOICE] Coin (Credit Inserted) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhd09Wa2pzMEhGMms) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhNFp4UmRIbDFId28)
+
+Each character has its own "introduction" when is it selected. Moreover, during gameplay if you are hit and restart, they say again the same phrase.
 - gunbird_102 [VOICE] ASH (Selected - Restart) “Let’s Go!“ [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhTnJoRUtaOE5fbkk) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJha0d4VFl0VjVsNmM)
 - gunbird_103 [VOICE] MARION (Selected - Restart) “Marion hasshin!” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhVXpwWDZaU2pCM3M) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJheEVXYWY0Y0dlYlE)
 - gunbird_104 [VOICE] VALNUS (Selected - Restart) “Valnus hasshin!” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhZWFKYXRjbWpjVUk) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhSFJ2NU9ZQThkRkk)
 - gunbird_105 [VOICE] YUAN-NANG (Selected - Restart) “Omatuse arune!” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhNF9TWFdyVFgxWGs) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJheVRCZ0xlWVNKZTg)
 - gunbird_106 [VOICE] TETSU (Selected - Restart) “Jijii kenzan!” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhT2t1dUQwZS1HS2s) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhc1lPNDVxSDZjZTg)
+
+All characters shoot differently and also does with their special attack, or in other words and how the game represents it, with bombs. This sound pops-out when using one bomb. 
 - gunbird_107 [VOICE] ASH (Special Attack - Bomb) Bomber” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJha0FMTUhIbEVHVk0) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhenZVa2NOQ3I2eVU)
 - gunbird_108 [VOICE] MARION (Special Attack - Bomb) “Wind shaver” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhdkpzREpYTTA4UkE) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhSHRkek9TNHZtd1U)
 - gunbird_109 [VOICE] VALNUS (Special Attack - Bomb) “Valnus baster” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhdTliQVNSWDVPMnc) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhZmtHbFdVOXhDcjA)
 - gunbird_110 [VOICE] YUAN-NANG (Special Attack - Bomb) “Bunshiin” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhdkpvTm13WnYtR2s) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhZks5d01XRld5ckk)
 - gunbird_111 [VOICE] TETSU (Special Attack - Bomb) “Kuraiyagare” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhSzF2eExfb1pfOWs) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhWURyQzdNTHZMcVU)
+
+To improve weappons is necessary to pick up "power up" bullets. Each character has its sound when collecting one. This audio is repeated until the forth weapon level.
 - gunbird_112 [VOICE] ASH (Power Up) “Pawaa appu da” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhS3lZalRVVm9QR0U) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhV0RqajBFdmlwdGc)
 - gunbird_113 [VOICE] MARION (Power Up) “Pawaa aappu” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhamROT1dZUzZoNUE) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhY1RLSmpGVlZaRms)
 - gunbird_114 [VOICE] VALNUS (Power Up) “Pawaa appu nari” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhMHJLamFLQURPNDg) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhaVhIWnVqU2FwZWs)
 - gunbird_115 [VOICE] YUAN-NANG (Power Up) “Pawaa aappu” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhTGlKd21uTkhsdk0) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhVmd0d2xoSmF6SWc)
 - gunbird_116 [VOICE] TETSU (Power Up) “Pawaa appu dei” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhVGpmYnlxUEF6LWc) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhRkFxYjVQVmlTVkk)
+
+One time the forth weapon level is picked up, this cannot improve more and characters say something concretely.
 - gunbird_117 [VOICE] ASH (Limit Power Up) “Iizo” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhY1hhVXpVUDFIbUE) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhVzhITkw3bWQ1YWM)
 - gunbird_118 [VOICE] MARION (Limit Power Up) “Oomouke” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhbHpWcHp3UVp5V0k) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhTzRyV094QVVabFU)
 - gunbird_119 [VOICE] VALNUS (Limit Power Up) “Hahhahhaha” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJheXp3c3hkckVMSE0) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhZmtuZ0kxRWxIZGc)
 - gunbird_120 [VOICE] YUAN-NANG (Limit Power Up) “Manzoku aru” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhZDZNcG1HdmN0TzQ) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhMDgzemV2YUh3S1E)
 - gunbird_121 [VOICE] TETSU (Limit Power Up) “Jijii kangeki” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhamEzSVhWVHB4Znc) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhVmpYOTgwblZOcVE)
+
+When one fire ball hits the character dies sreaming.
 - gunbird_122 [VOICE] ASH (Is Hit) “Aaaa” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhSzFJdkdncnZkTHc) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhcVVTMW05LWhwV2c)
 - gunbird_123 [VOICE] MARION (Is Hit) “Waa” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhZHFvR0Fwck80TEk) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhMU5WNll4Q2M5VHc)
 - gunbird_124 [VOICE] VALNUS (Is Hit) “Waa” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJheVpzZDc4cUxHR3M) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhR0hrWGgxeHJFVW8)
 - gunbird_125 [VOICE] YUAN-NANG (Is Hit) “Aaa” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhS2J6UTRBM0pJeUE) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhbk50SzVGOXIwQnc)
 - gunbird_126 [VOICE] TETSU (Is Hit) “Waaa” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhbFNTYk1qOG96a1U) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhaVdjQ200SjROVFU)
+
+In this case, those audio samples could not be founded along gameplay.
 - gunbird_127 [VOICE] ASH (Unknown) “Hassha” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhVllyOHpudGRTV1k) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhaUhMMVYyYnYzZ2M)
 - gunbird_128 [VOICE] MARION (Unknown) “Ittekooi” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhZ1hEVVU4X2dxV1k) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhN2pzT2pLWjdRVVU)
 - gunbird_129 [VOICE] VALNUS (Unknown) “Roketto paanchi” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhSXNVRWZIUTVZdkU) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhdDZCQ1gyUFVpcE0)
