@@ -15,10 +15,13 @@ In this screen, you can see some splash art of each character, a portrait, the s
 
 The different parts of the HUD are:
 Number of the player in the top.
-A number of icons of the player representing the number of lives left of the player.
-The number of bombs in the bottom.
-The points of the player in the top next to the player number.
-When there are two players, the HUD is repeated in the right part of the screen.
+A number of icons of the player representing
+the number of lives left of the player.
+The number of bombs in the bottom.                        ![HUD](https://drive.google.com/uc?id=0B8nRV9HPV2xcZUJtaEJ2Vy1DeTA)
+The points of the player in the top next 
+to the player number.
+When there are two players, the HUD is repeated
+in the right part of the screen.
 
 ![HUD](https://drive.google.com/uc?id=0B8nRV9HPV2xcZUJtaEJ2Vy1DeTA)
 
