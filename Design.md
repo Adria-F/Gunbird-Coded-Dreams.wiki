@@ -47,7 +47,7 @@ To analyze enemys hit points we used Marion with the shot level 1. As said in ga
 |![anti_aircraft3](https://drive.google.com/uc?id=0B7JazfhllvycMDBIQUh6bThSS2s)|Anti aircraft v.3|City|12|200|
 |![anti_aircraft4](https://drive.google.com/uc?id=0B7JazfhllvycbmRqVG5CWmVQa2M)|Anti aircraft v.4|City|?|400|
 |![land_boss_armor](https://drive.google.com/uc?id=0B7JazfhllvyccUxpd213SVp5Mlk)|Land Boss Armor|City, Forest|?|?|
-|![land_armor_soldier2](https://drive.google.com/uc?id=0B7JazfhllvycUTU1SS1PaDdpeUE)|Land Soldier 2 Armor|City, Fort|?|6000|
+|![land_armor_soldier1](https://drive.google.com/uc?id=0B7JazfhllvycUTU1SS1PaDdpeUE)|Land Soldier 1 Armor|City, Fort|?|6000|
 |![flying_soldier1_armor](https://drive.google.com/uc?id=0B7JazfhllvyceTRRbzZDa3lfNzA)|Flying Soldier 1 Armor|Forest|?|?|
 |![land_soldier2_armor](https://drive.google.com/uc?id=0B7JazfhllvyccnZaMEE1YXZzd1k)|Land Soldier 2 Armor|City|?|6000|
 |![city_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycRTViU19JbkdQVEE)|City Boss Stage 2|City|Unknown|10000|
