@@ -46,7 +46,8 @@ We have chosen the enemy's name to be as descriptive as possible
 
 | Image  | Name | Map | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)| Balloon | City, Fort, Mine, Sea,Forest | 5 | 500 |
+|![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|City, Fort, Mine, Sea,Forest|5|500|
+|![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)|Name: Mobile turret|Map: City, Fort, Mine|Hit points: 1|Points: 500|
 
 
 ![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)
