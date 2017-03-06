@@ -30,17 +30,17 @@ We have chosen the enemy's name to be as descriptive as possible
 ##Enemies
 | Image  | Name | Map | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|City, Fort, Mine, Sea,Forest|5|500|
+|![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|City, Fort, Mine, Sea,Forest|20|500|
 |![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)|Mobile turret|City, Fort, Mine|1|500|
-|![torpedo](https://drive.google.com/uc?id=0B7JazfhllvycYzltQ2xySXhHNjA)|Torpedo|City, Mine, Sea|3|200|
+|![torpedo](https://drive.google.com/uc?id=0B7JazfhllvycYzltQ2xySXhHNjA)|Torpedo|City, Mine, Sea|12|200|
 |![drone](https://drive.google.com/uc?id=0B7JazfhllvycSFBvZnd2WTgxbkk)|Drone|Coty, Fort, Mine|1|200|
 |![falling_dronev1](https://drive.google.com/uc?id=0B7JazfhllvycZ0REZlV3ZXNhOWM)|Falling Drone v.1|City, Mine, Sea|?|500|
 |![falling_drone2](https://drive.google.com/uc?id=0B7JazfhllvycZ25tNkl5UjFhQW8)|Falling Drone v.2|Forest|?|500|
-|![miniboss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycOFFuU3F2SDRzYkE)|Mine Boss Stage 1|Mine|35|?|
+|![miniboss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycOFFuU3F2SDRzYkE)|Mine Boss Stage 1|Mine|140|?|
 |![miniboss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycajlTZlBlOGU3c2M)|Mine Boss Stage 2|Mine|?|?|
-|![tank](https://drive.google.com/uc?id=0B7JazfhllvycYkhxM0p6dC15ZFk)|Tank|Mine|13|?|
-|![anti_aircraft2](https://drive.google.com/uc?id=0B7JazfhllvycMUlJN2xSZDFGTGc)|Anti Aircraft v.1|City, Fort|6|600|
-|![armor](https://drive.google.com/uc?id=0B7JazfhllvycRWFqR21iV0pieVE)|Armor|City, Fort, Forest|35|4000|
+|![tank](https://drive.google.com/uc?id=0B7JazfhllvycYkhxM0p6dC15ZFk)|Tank|Mine|52|?|
+|![anti_aircraft2](https://drive.google.com/uc?id=0B7JazfhllvycMUlJN2xSZDFGTGc)|Anti Aircraft v.1|City, Fort|24|600|
+|![armor](https://drive.google.com/uc?id=0B7JazfhllvycRWFqR21iV0pieVE)|Armor|City, Fort, Forest|88|4000|
 |![falling_dronev1](https://drive.google.com/uc?id=0B7JazfhllvycZ0REZlV3ZXNhOWM)|Falling Drone v.1|City, Mine, Sea|1|500|
 |![falling_drone2](https://drive.google.com/uc?id=0B7JazfhllvycZ25tNkl5UjFhQW8)|Falling Drone v.2|Forest|?|500|
 |![miniboss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycajlTZlBlOGU3c2M)|Mine Boss Stage 2|Mine|?|?|
@@ -56,11 +56,11 @@ We have chosen the enemy's name to be as descriptive as possible
 |![flying_soldier1_armor](https://drive.google.com/uc?id=0B7JazfhllvyceTRRbzZDa3lfNzA)|Flying Soldier 1 Armor|Forest|?|?|
 |![land_soldier2_armor](https://drive.google.com/uc?id=0B7JazfhllvyccnZaMEE1YXZzd1k)|Land Soldier 2 Armor|City|?|6000|
 |![city_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycRTViU19JbkdQVEE)|City Boss Stage 2|City|?|10000|
-|![anti_aircraft5](https://drive.google.com/uc?id=0B7JazfhllvyccG5rOVNPekNYNUE)|Anti aircraft v.5|Forest|?|400|
+|![anti_aircraft5](https://drive.google.com/uc?id=0B7JazfhllvyccG5rOVNPekNYNUE)|Anti aircraft v.5|Forest|16|400|
 |![fly](https://drive.google.com/uc?id=0B7JazfhllvycYXhCZzcxLVhxbEU)|Fly|Forest|1|200|
-|![forest_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycUkc0Wm5qVHBEVDA)|Forest Boss Stage 1|Forest|50|4500|
+|![forest_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycUkc0Wm5qVHBEVDA)|Forest Boss Stage 1|Forest|200|4500|
 |![forest_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycR3RRQUJiSmQ1b3c)|Forest Boss Stage 2|Forest|0|16000|
-|![anti_aircraft6]( https://drive.google.com/uc?id=0B7Jazfhllvyca3hVRUVTR2R1RTg)|Anti aircraft v.6|Fort|5|4000|
+|![anti_aircraft6]( https://drive.google.com/uc?id=0B7Jazfhllvyca3hVRUVTR2R1RTg)|Anti aircraft v.6|Fort|20|4000|
 |![fort_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycX0tPNjFNaVZNV2c)|Fort Boss Stage 2|Fort|?|25000|
 |![anti_aircraft7](https://drive.google.com/uc?id=0B7JazfhllvycZU91UEJjYnFDREk)|Anti aircraft v.7|Sea|?|2000|
 |![anti_aircraft8](https://drive.google.com/uc?id=0B7JazfhllvycczlqcE53RzZSRTA)|Anti aircraft v.8|Sea|?|2000|
