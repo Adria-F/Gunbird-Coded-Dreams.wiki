@@ -1,8 +1,8 @@
-In order to get the audio we’ve used the program Bridgem1; this one uses MAME’s roms. Nevertheless, concrete arcade games are supported by the software. In this case, the program let us use music and concrete voices of Gunbird.
+In order to get the audio we have used the program Bridgem1; this one uses MAME’s roms to detect audio samples. Nevertheless, concrete arcade games are supported by the software. In this case, the program let us record music and voices.
 
-About the effects, those were done from the current MAME emulator. To rip the achieve the result we have combined the work with Audacity to record the system's and finally get the best quality of resemblance were modified with FL Studio, a music production program.
+To extract music and voices were used FL Studio (a music production program) to edit, optimize uselessly white noise and finally extract to .wav and .ogg format. Nevertheless, effects had to be recorded physically from the current game. To could get the best quality of it were recorded the computer audio system with Audacity and finally edit it with FL Studio.
 
-Following you can enter each audio section:
+Following you can check each audio section:
 - [[Music|Audio_Music]]
 - [[Voices|Audio_Voices]]
 - [[Effects|Audio_Effects]]
