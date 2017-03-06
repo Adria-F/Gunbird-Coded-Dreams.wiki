@@ -14,7 +14,7 @@ All these music tracks relate to its respective level, and as each of one appear
 - gunbird_011 [MUSIC] High Energy (Boss B) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhVEJmbjBnM0ptY1U) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhN2pvUDVTRTUyZTA) 
 - gunbird_012 [MUSIC] Reborn (Boss C vs Majin) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhcGktblE5NnFqdTQ) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhUE02eHBDMWVCaU0) 
 
-Along the whole game, main enemies challenge you to fight against them, that moment is when their faces appear in the middle of the screen. Is it known as "stage clear" because you are not doing nothing, just knowing something more about the story. 
+Along the whole game, The Trump challenge you to fight against them, that moment is when their faces appear in the middle of the screen. Is it known as "stage clear" because you are not doing nothing, just knowing something more about the story. 
 - gunbird_013 [MUSIC] Boss Pause (Stage Clear) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhVkJVTF9xdmkySWs) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhR2hMcjVJcXRKRmc)
 
 Here happens the same thing as the previous pause, but the music instead of being more "aggressive" is a victorious one because you have beat beaten the boss.
