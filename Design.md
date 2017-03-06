@@ -1,7 +1,7 @@
 ##Design
 | Image  | Name | Map | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-| ![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc) |Name: Balloon | Map: City, Fort, Mine, Sea,Forest | Hit points: 5 | Points: 500 |
+| ![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc) | Balloon | City, Fort, Mine, Sea,Forest | 5 | 500 |
 
 ###Characters
 Ash (アッシュ): A 28-year-old German man with a jet pack on his back, who in some of the scenes between battles is discovered to be an inventor, and when two players choose Marion and Ash as cooperative partners, he takes an unhealthy interest in her. Voiced by Ryōtarō Okiayu. 
