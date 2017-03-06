@@ -39,7 +39,7 @@ To analyze enemys hit points we used Marion with the shot level 1. As said in ga
 |![falling_dronev1](https://drive.google.com/uc?id=0B7JazfhllvycZ0REZlV3ZXNhOWM)|Falling Drone v.1|City, Mine, Sea|1|500|
 |![falling_drone2](https://drive.google.com/uc?id=0B7JazfhllvycZ25tNkl5UjFhQW8)|Falling Drone v.2|Forest|1|500|
 |![mineboss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycOFFuU3F2SDRzYkE)|Mine Boss Stage 1|Mine|140|8000|
-|![mineboss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycajlTZlBlOGU3c2M)|Mine Boss Stage 2|Mine|Unknow|15000|
+|![mineboss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycajlTZlBlOGU3c2M)|Mine Boss Stage 2|Mine|Unknown|15000|
 |![tank](https://drive.google.com/uc?id=0B7JazfhllvycYkhxM0p6dC15ZFk)|Tank|Mine|52|5000|
 |![anti_aircraft1](https://drive.google.com/uc?id=0B7JazfhllvycMUlJN2xSZDFGTGc)|Anti aircraft v.1|City, Fort|24|600|
 |![armor](https://drive.google.com/uc?id=0B7JazfhllvycRWFqR21iV0pieVE)|Armor|City, Fort, Forest|88|4000|
@@ -50,21 +50,21 @@ To analyze enemys hit points we used Marion with the shot level 1. As said in ga
 |![land_armor_soldier2](https://drive.google.com/uc?id=0B7JazfhllvycUTU1SS1PaDdpeUE)|Land Soldier 2 Armor|City, Fort|?|6000|
 |![flying_soldier1_armor](https://drive.google.com/uc?id=0B7JazfhllvyceTRRbzZDa3lfNzA)|Flying Soldier 1 Armor|Forest|?|?|
 |![land_soldier2_armor](https://drive.google.com/uc?id=0B7JazfhllvyccnZaMEE1YXZzd1k)|Land Soldier 2 Armor|City|?|6000|
-|![city_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycRTViU19JbkdQVEE)|City Boss Stage 2|City|Unknow|10000|
+|![city_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycRTViU19JbkdQVEE)|City Boss Stage 2|City|Unknown|10000|
 |![anti_aircraft5](https://drive.google.com/uc?id=0B7JazfhllvyccG5rOVNPekNYNUE)|Anti aircraft v.5|Forest|16|400|
 |![fly](https://drive.google.com/uc?id=0B7JazfhllvycYXhCZzcxLVhxbEU)|Fly|Forest|4|200|
 |![forest_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycUkc0Wm5qVHBEVDA)|Forest Boss Stage 1|Forest|120|4500|
-|![forest_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycR3RRQUJiSmQ1b3c)|Forest Boss Stage 2|Forest|Unknow|16000|
+|![forest_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycR3RRQUJiSmQ1b3c)|Forest Boss Stage 2|Forest|Unknown|16000|
 |![anti_aircraft6]( https://drive.google.com/uc?id=0B7Jazfhllvyca3hVRUVTR2R1RTg)|Anti aircraft v.6|Fort|20|4000|
 ![fort_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycWGlUU3NFVkdIcDg)|Fort Boss Stage 1|Fort|140|0|
-|![fort_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycX0tPNjFNaVZNV2c)|Fort Boss Stage 2|Fort|Unknow|25000|
+|![fort_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycX0tPNjFNaVZNV2c)|Fort Boss Stage 2|Fort|Unknown|25000|
 |![anti_aircraft7](https://drive.google.com/uc?id=0B7JazfhllvycZU91UEJjYnFDREk)|Anti aircraft v.7|Sea|?|2000|
 |![anti_aircraft8](https://drive.google.com/uc?id=0B7JazfhllvycczlqcE53RzZSRTA)|Anti aircraft v.8|Sea|?|2000|
 |![simple_turret](https://drive.google.com/uc?id=0B7JazfhllvycQm5UZW1OdGNsTTA)|Simple turret|Sea|?|400|
 |![flying_soldier2_armor](https://drive.google.com/uc?id=0B7JazfhllvycTTNNQzRyWUVnR2c)|Flying Soldier 2 Armor|Sea|?|?|
 |![ship](https://drive.google.com/uc?id=0B7JazfhllvycbTJUTHMzNzAxaEE)|Ship|Sea|?|1000|
 |![sea_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycVjBjWVU0YXVYREE)|Sea Boss Stage 1|Sea|?|0|
-|![sea_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycaFFuRnlhczV2SFU)|Sea Boss Stage 2|Sea|Unknow|10000|
+|![sea_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycaFFuRnlhczV2SFU)|Sea Boss Stage 2|Sea|Unknown|10000|
 |![flying_machine](https://drive.google.com/uc?id=0B4g7PPNTP7AvTzF3TkJmdkZyeWM)|Flying machine|Mine|?|?|
 
 ##Items
