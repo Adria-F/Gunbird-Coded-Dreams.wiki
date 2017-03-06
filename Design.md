@@ -62,7 +62,7 @@ To analyze enemys hit points we used Marion with the shot level 1. As said in ga
 |![anti_aircraft7](https://drive.google.com/uc?id=0B7JazfhllvycZU91UEJjYnFDREk)|Anti aircraft v.7|Sea|?|2000|
 |![anti_aircraft8](https://drive.google.com/uc?id=0B7JazfhllvycczlqcE53RzZSRTA)|Anti aircraft v.8|Sea|?|2000|
 |![simple_turret](https://drive.google.com/uc?id=0B7JazfhllvycQm5UZW1OdGNsTTA)|Simple turret|Sea|?|400|
-|![flying_soldier2_armor](https://drive.google.com/uc?id=0B7JazfhllvycTTNNQzRyWUVnR2c)|Flying Soldier 2 Armor|Sea|?|?|
+|![flying_soldier2_armor](https://drive.google.com/uc?id=0B7JazfhllvycTTNNQzRyWUVnR2c)|Flying Soldier 2 Armor|Sea|?|5000|
 |![ship](https://drive.google.com/uc?id=0B7JazfhllvycbTJUTHMzNzAxaEE)|Ship|Sea|?|1000|
 |![sea_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycVjBjWVU0YXVYREE)|Sea Boss Stage 1|Sea|?|0|
 |![sea_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycaFFuRnlhczV2SFU)|Sea Boss Stage 2|Sea|Unknown|10000|
