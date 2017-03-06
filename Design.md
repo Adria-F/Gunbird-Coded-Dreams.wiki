@@ -43,7 +43,7 @@ We have chosen the enemy's name to be as descriptive as possible
 |![armor](https://drive.google.com/uc?id=0B7JazfhllvycRWFqR21iV0pieVE)|Armor|City, Fort, Forest|88|4000|
 |![anti_aircraft2](https://drive.google.com/uc?id=0B7JazfhllvycT3pSVDBlRjR6dFk)|Anti aircraft v.2|City|8|700|
 |![anti_aircraft3](https://drive.google.com/uc?id=0B7JazfhllvycMDBIQUh6bThSS2s)|Anti aircraft v.3|City|12|200|
-|![anti_aircraft4](https://drive.google.com/uc?id=0B7JazfhllvycbmRqVG5CWmVQa2M)|Anti aircraft v.4|City|?|?|
+|![anti_aircraft4](https://drive.google.com/uc?id=0B7JazfhllvycbmRqVG5CWmVQa2M)|Anti aircraft v.4|City|?|400|
 |![land_boss_armor](https://drive.google.com/uc?id=0B7JazfhllvyccUxpd213SVp5Mlk)|Land Boss Armor|City, Forest|?|?|
 |![land_armor_soldier2](https://drive.google.com/uc?id=0B7JazfhllvycUTU1SS1PaDdpeUE)|Land Soldier 2 Armor|City, Fort|?|6000|
 |![flying_soldier1_armor](https://drive.google.com/uc?id=0B7JazfhllvyceTRRbzZDa3lfNzA)|Flying Soldier 1 Armor|Forest|?|?|
