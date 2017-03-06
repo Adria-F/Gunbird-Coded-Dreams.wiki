@@ -4,7 +4,7 @@ The opening warning messages are present in the Japanese and Korean version.
 
 The game start with a cinematic where all characters are presented with an overlaid UI with a message of “Game Over” and “Insert coins”. When the player inserts some coins “Insert Coins” message disappear and appear in the bottom of the screen “Credits:” with a counter of the inserted coins up to a maximum of 9.
 
-![G.O_Start](https://drive.google.com/open?id=0B8nRV9HPV2xcU0dWdVk0c2N0YzA)
+![G.O_Start](https://drive.google.com/uc?id=0B8nRV9HPV2xcU0dWdVk0c2N0YzA)
 
 If the player doesn't press start button after some time, a sequence of the game starts where you see how it looks like while playing: enemies, shots, abilities and the HUD.
 
