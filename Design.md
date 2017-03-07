@@ -29,6 +29,16 @@ We have chosen the enemys name to be as descriptive as possible
 
 To analyze enemys hit points we used Marion with the shot level 1. As said in gameplay part, bosses suicide after some time, so it is impossible for us to check their hit points with shot at level 1 due to their high hp.
 
+1. [[Sprites of Level 1|Design_Level1]]
+2. [[Sprites of Level 2|Design_Level2]]
+3. [[Sprites of Level 3|Design_Level3]]
+4. [[Sprites of Level 4|Design_Level4]]
+5. [[Sprites of Level 5|Design_Level5]]
+6. [[Sprites of Level 6|Design_Level6]]
+7. [[Sprites of Level 7|Design_Level7]]
+8. [[Sprites of Level 8|Design_Level8]]
+
+
 ##Enemies
 | Image  | Name | Map | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |------------- |
