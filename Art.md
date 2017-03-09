@@ -139,6 +139,76 @@ Example 1:
 
 
 
+Level 5: Temple 1
+
+This level starts in a temple, we can see a lot of pillars with canons on the top.The floor is brown and all the level will have similar colors, excepting enemy ships. When we advance, the floor becomes more black and we fight versus the boss. In this level we can see some exclusive structures (example 0), and the elements used in other levels are (example 1). You can check the background here.
+
+
+Example 0:
+                       Boss                   
+
+
+
+
+
+
+
+
+
+
+Example 1:
+
+
+
+
+
+
+
+
+
+
+
+
+
+Level 6: Temple 2
+
+In this level we also start in a temple, level 6 is very similar to level 5, they have the same palette of colors and both get darker when the level advance. But in this temple we will find more enemy structures following a old/futuristic art style, it reminds to Zelda Breath of the Wild tematic(Example 0). You can check the background here.
+
+
+Example 0:
+                                                Boss        
+    ------------------------------------------------------------------------
+
+
+                                                                                                                                   
+
+
+
+
+
+
+
+
+Level 7: Final level
+
+Final level, we are going to fight versus Gin, the final boss of the game. This level is also in a temple, it follows the general art style. There are some exclusive structures (Example 0), and the elements used in other levels are (Example 1). At the end of the level we will find Gin (final boss) and he will be in a platform floating in lava. In general, aggressive colors to give sensation of danger. You can see the background here.
+
+
+Example 0:
+                                                Boss        
+    -------------------------------------------------------------------
+
+
+                                                                                                                                   
+
+
+
+
+
+
+
+Example 1:
+
 
 
 
