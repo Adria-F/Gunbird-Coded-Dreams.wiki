@@ -70,106 +70,55 @@ In this level, we start in a city and we can see people walking on the street (E
 ![MINE](https://drive.google.com/uc?id=0B7JazfhllvycTGE1MW5WX19HdTA)
 ![MINE](https://drive.google.com/uc?id=0B7JazfhllvycWjV5OEh1YVZxVms)
 
+###Level 4: Sea
 
-####Example 2:
+This level starts in a beach, as we advance we will find enemies like small boats with turrets and other fighting structures. All the structures are metallic and we will always see the sea background in the borders. There are so many exclusive structures in this level, in general have marine thematic(Example 0). The elements used in other levels are (Example 1), and in this level, we won’t find any worker or passenger.
 
-
-
-
-
-
-
-
-
-
-
-
-Level 4: Sea
-
-This level starts in a beach, as we advance we will find enemies like small boats with turrets and other fighting structures. All the structures are metallic and we will always see the sea background in the borders. There are so many exclusive structures in this level, more futuristic than in the other levels (Example 0). The elements used in other levels are (Example 1), and in this level, we won’t find any worker or passenger.
-
-Example 0:
-                       Boss                   
+####Example 0:
+        Boss                   
+![MINE](https://drive.google.com/uc?id=0B7JazfhllvycaFFuRnlhczV2SFU)
+![MINE](https://drive.google.com/uc?id=0B7JazfhllvycTTNNQzRyWUVnR2c)
+![MINE](https://drive.google.com/uc?id=0B7JazfhllvycbTJUTHMzNzAxaEE)
+![MINE](https://drive.google.com/uc?id=0B7JazfhllvycZU91UEJjYnFDREk)
+![MINE](https://drive.google.com/uc?id=0B7JazfhllvycVU1DR3BySkMtcVE)
+![MINE](https://drive.google.com/uc?id=0B7JazfhllvycczlqcE53RzZSRTA)
+![MINE](https://drive.google.com/uc?id=0B7JazfhllvycQm5UZW1OdGNsTTA)
 
 
+####Example 1:
 
+![MINE](https://drive.google.com/uc?id=0B7JazfhllvycU3pBUmR0OUNTb0k)
+![MINE](https://drive.google.com/uc?id=0B7JazfhllvycTGE1MW5WX19HdTA)
+![MINE](https://drive.google.com/uc?id=0B7JazfhllvycWjV5OEh1YVZxVms)
 
-
-
-
-
-
-
-Example 1:
-
-
-
-
-
-
-
-
-
-
-Level 5: Temple 1
+###Level 5: Temple ruin
 
 This level starts in a temple, we can see a lot of pillars with canons on the top.The floor is brown and all the level will have similar colors, excepting enemy ships. When we advance, the floor becomes more black and we fight versus the boss. In this level we can see some exclusive structures (example 0), and the elements used in other levels are (example 1). You can check the background here.
 
 
-Example 0:
+####Example 0:
+
                        Boss                   
-
-
-
-
-
-
-
-
-
-
-Example 1:
-
-
-
-
-
-
-
-
-
-
+![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8rWFhsMTJuU2h2TGM)
 
 
 
-Level 6: Temple 2
+###Level 6: Dragon temple
 
-In this level we also start in a temple, level 6 is very similar to level 5, they have the same palette of colors and both get darker when the level advance. But in this temple we will find more enemy structures following a old/futuristic art style, it reminds to Zelda Breath of the Wild tematic(Example 0). You can check the background here.
-
-
-Example 0:
-                                                Boss        
-    ------------------------------------------------------------------------
+In this level we also start in a temple, level 6 is very similar to level 5, they have the same palette of colors and both get darker when the level advance. But in this temple we will find more enemy structures following a old/futuristic art style, it reminds to magic rune thematic used in games like Zelda(Example 0). You can check the background here.
 
 
-                                                                                                                                   
+####Example 0:
+  
+![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8rSXFkU2JuWE1kU28)
+                                                                 
 
-
-
-
-
-
-
-
-Level 7: Final level
+###Level 7: Final level
 
 Final level, we are going to fight versus Gin, the final boss of the game. This level is also in a temple, it follows the general art style. There are some exclusive structures (Example 0), and the elements used in other levels are (Example 1). At the end of the level we will find Gin (final boss) and he will be in a platform floating in lava. In general, aggressive colors to give sensation of danger. You can see the background here.
 
 
-Example 0:
-                                                Boss        
-    -------------------------------------------------------------------
-
+![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8rYmpmUG5kYVBlRlk)
 
                                                                                                                                    
 
@@ -179,7 +128,6 @@ Example 0:
 
 
 
-Example 1:
 
 
 
