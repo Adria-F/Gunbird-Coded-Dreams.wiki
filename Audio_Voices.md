@@ -38,7 +38,7 @@ When one fire ball hits the character dies sceaming.
 - gunbird_125 [VOICE] YUAN-NANG (Is Hit) “Aaa” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhS2J6UTRBM0pJeUE) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhbk50SzVGOXIwQnc)
 - gunbird_126 [VOICE] TETSU (Is Hit) “Waaa” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhbFNTYk1qOG96a1U) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhaVdjQ200SjROVFU)
 
-In this case, these audio are quite hidden because only appear when charging the simple attack (maintaining "ctrl" button pressed).
+In this case, these audios are quite hidden because only appear when charging the simple attack (maintaining "ctrl" button pressed).
 - gunbird_127 [VOICE] ASH (Charged Attack) “Hassha” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhVllyOHpudGRTV1k) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhaUhMMVYyYnYzZ2M)
 - gunbird_128 [VOICE] MARION (Charged Attack) “Ittekooi” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhZ1hEVVU4X2dxV1k) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhN2pzT2pLWjdRVVU)
 - gunbird_129 [VOICE] VALNUS (Charged Attack) “Roketto paanchi” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhSXNVRWZIUTVZdkU) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhdDZCQ1gyUFVpcE0)
