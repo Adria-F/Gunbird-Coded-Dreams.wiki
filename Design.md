@@ -80,15 +80,15 @@ We have organized enemies in tables for each map although some of them are repea
 ####Forest Map
 | Image  | Name | Map | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|City, Fort, Mine, Sea,Forest|20|500|
-|![falling_drone2](https://drive.google.com/uc?id=0B7JazfhllvycZ25tNkl5UjFhQW8)|Falling Drone v.2|Forest|1|500|
-|![fly](https://drive.google.com/uc?id=0B7JazfhllvycYXhCZzcxLVhxbEU)|Fly|Forest|4|200|
-|![anti_aircraft5](https://drive.google.com/uc?id=0B7JazfhllvyccG5rOVNPekNYNUE)|Anti aircraft v.5|Forest|16|400|
-|![flying_soldier1_armor](https://drive.google.com/uc?id=0B7JazfhllvyceTRRbzZDa3lfNzA)|Flying Soldier 1 Armor|Forest|?|5000|
-|![land_boss_armor](https://drive.google.com/uc?id=0B7JazfhllvyccUxpd213SVp5Mlk)|Land Boss Armor|City, Forest|?|6000|
-|![armor](https://drive.google.com/uc?id=0B7JazfhllvycRWFqR21iV0pieVE)|Armor|City, Fort, Forest|88|4000|
-|![forest_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycUkc0Wm5qVHBEVDA)|Forest Boss Stage 1|Forest|120|4500|
-|![forest_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycR3RRQUJiSmQ1b3c)|Forest Boss Stage 2|Forest|Unknown|16000|
+|![balloon](https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE)|Balloon|City, Fort, Mine, Sea,Forest|20|500|
+|![falling_drone2](https://drive.google.com/uc?id=0B5KMwLlGuvAgQU54bWNfZG91MUU)|Falling Drone v.2|Forest|1|500|
+|![fly](https://drive.google.com/uc?id=0B5KMwLlGuvAgY05NSlFBV1l6cG8)|Fly|Forest|4|200|
+|![anti_aircraft7](https://drive.google.com/uc?id=0B5KMwLlGuvAgN2x1OENVUlpHcGM)|Anti aircraft v.7|Forest|16|400|
+|![flying_claude_robot](https://drive.google.com/uc?id=0B5KMwLlGuvAgUzNaWUpSYUwtX2c)|Flying Claude Robot|Forest|?|5000|
+|![land_rogue_robot](https://drive.google.com/uc?id=0B5KMwLlGuvAgYkhTWndUdHltSnc)|Land Rogue Robot|City, Forest|?|6000|
+|![robot](https://drive.google.com/uc?id=0B5KMwLlGuvAgSXpua1lMRVZ6NEE)|Robot|City, Fort, Forest|88|4000|
+|![forest_boss_stage_1](https://drive.google.com/uc?id=0B5KMwLlGuvAgTDJmendUWER3YkE)|Forest Boss Stage 1|Forest|120|4500|
+|![forest_boss_stage_2](https://drive.google.com/uc?id=0B5KMwLlGuvAgcmd6ZThORzdYdXM)|Forest Boss Stage 2|Forest|Unknown|16000|
 ####Sea Map
 | Image  | Name | Map | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |------------- |
@@ -99,8 +99,8 @@ We have organized enemies in tables for each map although some of them are repea
 |![flying_soldier2_armor](https://drive.google.com/uc?id=0B7JazfhllvycTTNNQzRyWUVnR2c)|Flying Soldier 2 Armor|Sea|?|5000|
 |![ship](https://drive.google.com/uc?id=0B7JazfhllvycbTJUTHMzNzAxaEE)|Ship|Sea|?|1000|
 |![aquatic-turret](http://vignette4.wikia.nocookie.net/destinypedia/images/b/b9/Unknown_License.png/revision/latest?cb=20130810221651)|Aquatic Turret|Sea|?|?|
-|![anti_aircraft7](https://drive.google.com/uc?id=0B7JazfhllvycZU91UEJjYnFDREk)|Anti aircraft v.7|Sea|?|2000|
-|![anti_aircraft8](https://drive.google.com/uc?id=0B7JazfhllvycczlqcE53RzZSRTA)|Anti aircraft v.8|Sea|?|2000|
+|![anti_aircraft8](https://drive.google.com/uc?id=0B7JazfhllvycZU91UEJjYnFDREk)|Anti aircraft v.7|Sea|?|2000|
+|![anti_aircraft9](https://drive.google.com/uc?id=0B7JazfhllvycczlqcE53RzZSRTA)|Anti aircraft v.8|Sea|?|2000|
 |![sea_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycVjBjWVU0YXVYREE)|Sea Boss Stage 1|Sea|?|0|
 |![sea_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycaFFuRnlhczV2SFU)|Sea Boss Stage 2|Sea|Unknown|10000|
 ####Castle Map
@@ -111,8 +111,8 @@ We have organized enemies in tables for each map although some of them are repea
 |![drone](https://drive.google.com/uc?id=0B7JazfhllvycSFBvZnd2WTgxbkk)|Drone|City, Fort, Mine|1|200|
 |![armor](https://drive.google.com/uc?id=0B7JazfhllvycRWFqR21iV0pieVE)|Armor|City, Fort, Forest|88|4000|
 |![land_armor_soldier1](https://drive.google.com/uc?id=0B7JazfhllvycUTU1SS1PaDdpeUE)|Land Soldier 1 Armor|City, Fort|?|6000|
-|![anti_aircraft1](https://drive.google.com/uc?id=0B7JazfhllvycMUlJN2xSZDFGTGc)|Anti aircraft v.1|City, Fort|24|600|
-|![anti_aircraft6]( https://drive.google.com/uc?id=0B7Jazfhllvyca3hVRUVTR2R1RTg)|Anti aircraft v.6|Fort|20|4000|
+|![anti_aircraft10](https://drive.google.com/uc?id=0B7JazfhllvycMUlJN2xSZDFGTGc)|Anti aircraft v.1|City, Fort|24|600|
+|![anti_aircraft11]( https://drive.google.com/uc?id=0B7Jazfhllvyca3hVRUVTR2R1RTg)|Anti aircraft v.6|Fort|20|4000|
 ![fort_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycWGlUU3NFVkdIcDg)|Fort Boss Stage 1|Fort|140|0|
 |![fort_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycX0tPNjFNaVZNV2c)|Fort Boss Stage 2|Fort|Unknown|25000|
 ####Ruins 1 Map
