@@ -1,18 +1,18 @@
 ##Index
 [[1- Characters|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#characters]]  
-2- Narrative Structure  
-2.1- Single-Player Wishes  
-2.2- Two-Player Wishes  
-3- Level Analysis  
-3.1- Enemies  
-3.1.1- Mine Map  
-3.1.2- City Map  
-3.1.3- Forest Map  
-3.1.4- Castle Map  
-3.1.5- Sea Map  
-3.1.6- Ruins 1 Map  
-3.1.7- Ruins 2 Map  
-3.1.8- Ruins 3 Map
+[[2- Narrative Structure|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#narrative-structure]]  
+[[2.1- Single-Player Wishes|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#single-player-wishes]]  
+[[2.2- Two-Player Wishes|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#two-player-wishes]]  
+[[3- Level Analysis|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#level-analysis]]  
+[[3.1- Enemies|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#enemies]]  
+[[3.1.1- Mine Map|]]  
+[[3.1.2- City Map|]]  
+[[3.1.3- Forest Map|]]  
+[[3.1.4- Castle Map|]]  
+[[3.1.5- Sea Map|]]  
+[[3.1.6- Ruins 1 Map|]]  
+[[3.1.7- Ruins 2 Map|]]  
+[[3.1.8- Ruins 3 Map|]]
 ##Characters
 | Character | Information |
 | --------- | ------------- |
@@ -33,7 +33,7 @@
 
 ![coop_wish_log](https://drive.google.com/uc?id=0B7JazfhllvycU2EwYUJlTm1jYTQ)
 
-Analysis of each level
+##Level Analysis
 Items: Power Up, Bomb, Coins
 Difficulty: Bullet hell
 
@@ -53,7 +53,7 @@ To analyze enemys hit points we used Marion with the shot level 1. As said in ga
 8. [[Sprites of Level 8|Design_Level8]]
 
 
-##Enemies
+###Enemies
 | Image  | Name | Map | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 |![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|City, Fort, Mine, Sea,Forest|20|500|
