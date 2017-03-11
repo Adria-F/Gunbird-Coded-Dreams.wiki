@@ -1,5 +1,19 @@
-##Design
-###Characters
+##Index
+[[1- Characters|(https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#Characters)]]  
+2- Narrative Structure  
+2.1- Single-Player Wishes  
+2.2- Two-Player Wishes  
+3- Level Analysis  
+3.1- Enemies  
+3.1.1- Mine Map  
+3.1.2- City Map  
+3.1.3- Forest Map  
+3.1.4- Castle Map  
+3.1.5- Sea Map  
+3.1.6- Ruins 1 Map  
+3.1.7- Ruins 2 Map  
+3.1.8- Ruins 3 Map
+##Characters
 | Character | Information |
 | --------- | ------------- |
 |![ashe_profile] (https://drive.google.com/uc?id=0B1RZt-weSJJhdkdBQ2JtZllXWGM)|Ash (アッシュ): A 28-year-old German man with a jet pack on his back, who in some of the scenes between battles is discovered to be an inventor, and when two players choose Marion and Ash as cooperative partners, he takes an unhealthy interest in her. Voiced by Ryōtarō Okiayu. 
@@ -9,7 +23,7 @@
 |![tetsu_profile](https://drive.google.com/uc?id=0B1RZt-weSJJhVzNJWDVaRzlRWWM)|Tetsu (鉄): A strong, white-haired old man of 60 years. He is homosexual in a rather uncloseted manner and rides in a man-powered helicopter.
 |![trump_profile](https://drive.google.com/uc?id=0B1RZt-weSJJhZXNlQnRoVVF3c2s)|The Trump (トランプ): A group of sky pirates consist of Ace (voiced by Jōji Yanami), Claude (voiced by Kazuya Tatekabe), and their female leader Rouge (voiced by Noriko Ohara). They are not playable and serve as the players' rivals in the story.
 
-###Narrative Structure
+##Narrative Structure
 
 ####Single-player wishes
 
