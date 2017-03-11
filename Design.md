@@ -5,14 +5,14 @@
 [[2.2- Two-Player Wishes|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#two-player-wishes]]  
 [[3- Level Analysis|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#level-analysis]]  
 [[3.1- Enemies|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#enemies]]  
-[[3.1.1- Mine Map|]]  
-[[3.1.2- City Map|]]  
-[[3.1.3- Forest Map|]]  
-[[3.1.4- Sea Map|]]  
-[[3.1.5- Castle Map|]]  
-[[3.1.6- Ruins 1 Map|]]  
-[[3.1.7- Ruins 2 Map|]]  
-[[3.1.8- Ruins 3 Map|]]
+[[3.1.1- Mine Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#mine-map]]  
+[[3.1.2- City Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#city-map]]  
+[[3.1.3- Forest Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#forest-map]]  
+[[3.1.4- Sea Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#sea-map]]  
+[[3.1.5- Castle Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#castle-map]]  
+[[3.1.6- Ruins 1 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-1-map]]  
+[[3.1.7- Ruins 2 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-2-map]]  
+[[3.1.8- Ruins 3 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-3-map]]
 ##Characters
 | Character | Information |
 | --------- | ------------- |
@@ -63,6 +63,11 @@ We have organized enemies in tables for each map although some of them are repea
 |![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)|Mobile turret|City, Fort, Mine|2|500|
 |![torpedo](https://drive.google.com/uc?id=0B7JazfhllvycYzltQ2xySXhHNjA)|Torpedo|City, Mine, Sea|12|200|
 |![armor](https://drive.google.com/uc?id=0B7JazfhllvycRWFqR21iV0pieVE)|Armor|City, Fort, Forest|88|4000|
+|![anti_aircraft2](https://drive.google.com/uc?id=0B7JazfhllvycT3pSVDBlRjR6dFk)|Anti aircraft v.2|City|8|700|
+|![anti_aircraft2](https://drive.google.com/uc?id=0B7JazfhllvycT3pSVDBlRjR6dFk)|Anti aircraft v.2|City|8|700|
+|![anti_aircraft3](https://drive.google.com/uc?id=0B7JazfhllvycMDBIQUh6bThSS2s)|Anti aircraft v.3|City|12|200|
+|![anti_aircraft4](https://drive.google.com/uc?id=0B7JazfhllvycbmRqVG5CWmVQa2M)|Anti aircraft v.4|City|?|400|
+|![the-trump-robots](http://vignette4.wikia.nocookie.net/destinypedia/images/b/b9/Unknown_License.png/revision/latest?cb=20130810221651)|The Trump Robots|City|?|18000|
 ####Forest Map
 | Image  | Name | Map | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |------------- |
