@@ -63,18 +63,20 @@ We have organized enemies in tables for each map although some of them are repea
 ####City Map
 | Image  | Name | Map | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|City, Fort, Mine, Sea,Forest|20|500|
-|![drone](https://drive.google.com/uc?id=0B7JazfhllvycSFBvZnd2WTgxbkk)|Drone|City, Fort, Mine|1|200|
-|![falling_dronev1](https://drive.google.com/uc?id=0B7JazfhllvycZ0REZlV3ZXNhOWM)|Falling Drone v.1|City, Mine, Sea|1|500|
-|![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)|Mobile turret|City, Fort, Mine|2|500|
-|![torpedo](https://drive.google.com/uc?id=0B7JazfhllvycYzltQ2xySXhHNjA)|Torpedo|City, Mine, Sea|12|200|
-|![armor](https://drive.google.com/uc?id=0B7JazfhllvycRWFqR21iV0pieVE)|Armor|City, Fort, Forest|88|4000|
-|![anti_aircraft2](https://drive.google.com/uc?id=0B7JazfhllvycT3pSVDBlRjR6dFk)|Anti aircraft v.2|City|8|700|
-|![anti_aircraft2](https://drive.google.com/uc?id=0B7JazfhllvycT3pSVDBlRjR6dFk)|Anti aircraft v.2|City|8|700|
-|![anti_aircraft3](https://drive.google.com/uc?id=0B7JazfhllvycMDBIQUh6bThSS2s)|Anti aircraft v.3|City|12|200|
-|![anti_aircraft4](https://drive.google.com/uc?id=0B7JazfhllvycbmRqVG5CWmVQa2M)|Anti aircraft v.4|City|?|400|
-|![the-trump-robots](http://vignette4.wikia.nocookie.net/destinypedia/images/b/b9/Unknown_License.png/revision/latest?cb=20130810221651)|The Trump Robots|City|?|6000 each|
-|![city_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycRTViU19JbkdQVEE)|City Boss Stage 2|City|Unknown|10000|
+|![balloon](https://drive.google.com/uc?id=0B4g7PPNTP7AvS2Z0NDZzcG1TUHM)|Balloon|City, Fort, Mine, Sea,Forest|20|500|
+|![drone](https://drive.google.com/uc?id=0B4g7PPNTP7AvTHdjR0ZNUU50OVE)|Drone|City, Fort, Mine|1|200|
+|![falling_dronev1](https://drive.google.com/uc?id=0B4g7PPNTP7AvU1oyRDNSQmtsOUk)|Falling Drone v.1|City, Mine, Sea|1|500|
+|![mobile_turret](https://drive.google.com/uc?id=0B4g7PPNTP7AvUmFic3ZWdkN0SG8)|Mobile turret|City, Fort, Mine|2|500|
+|![torpedo](https://drive.google.com/uc?id=0B4g7PPNTP7AvaHBSWTFGa0R0MXc)|Torpedo|City, Mine, Sea|12|200|
+|![robot](https://drive.google.com/uc?id=0B4g7PPNTP7AvMkdTVlBnVDhtTlU)|Robot|City, Fort, Forest|88|4000|
+|![anti_aircraft1](https://drive.google.com/uc?id=0B4g7PPNTP7AvXzZhUDlPaHA2Y3c)|Anti aircraft v.2|City|8|700|
+|![anti_aircraft2](https://drive.google.com/uc?id=0B4g7PPNTP7AvMEhrLWl6aUpXS0k)|Anti aircraft v.2|City|8|700|
+|![anti_aircraft3](https://drive.google.com/uc?id=0B5KMwLlGuvAgVUw1R3NtSWpkQ1k)|Anti aircraft v.3|City|12|200|
+|![anti_aircraft4](https://drive.google.com/uc?id=0B5KMwLlGuvAgblFJa3pRSzd4QkE)|Anti aircraft v.4|City|?|400|
+|![anti_aircraft5](https://drive.google.com/uc?id=0B4g7PPNTP7AvbjM2aUNfN202TWM)|Anti aircraft v.5|City|?|?|
+|![anti_aircraft6](https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M)|Anti aircraft v.6|City|?|?|
+|![the-trump-robots](https://drive.google.com/uc?id=0B4g7PPNTP7AvcEtwTzUwai0xQ0k)|The Trump Robots|City|?|6000 each|
+|![city_boss](https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk)|City Boss|City|Unknown|10000|
 ####Forest Map
 | Image  | Name | Map | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |------------- |
