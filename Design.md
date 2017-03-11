@@ -1,22 +1,25 @@
 ##Index
-[[1- Characters|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#characters]]  
-[[2- Narrative Structure|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#narrative-structure]]  
-[[2.1- Single-Player Wishes|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#single-player-wishes]]  
-[[2.2- Two-Player Wishes|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#two-player-wishes]]  
-[[3- Level Analysis|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#level-analysis]]  
-[[3.1- Enemies|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#enemies]]  
-[[3.1.1- Mine Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#mine-map]]  
-[[3.1.2- City Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#city-map]]  
-[[3.1.3- Forest Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#forest-map]]  
-[[3.1.4- Sea Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#sea-map]]  
-[[3.1.5- Castle Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#castle-map]]  
-[[3.1.6- Ruins 1 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-1-map]]  
-[[3.1.7- Ruins 2 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-2-map]]  
-[[3.1.8- Ruins 3 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-3-map]]  
-[[3.2- Items|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#items]]  
-[[4- Gameplay|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#gameplay]]  
-[[5- Controls|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#controls]]
+
+1. [[Characters|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#characters]]  
+2. [[Narrative Structure|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#narrative-structure]]
+ - [[Single-Player Wishes|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#single-player-wishes]]  
+ - [[Two-Player Wishes|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#two-player-wishes]]  
+3. [[Level Analysis:|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#level-analysis]]  
+ - [[Enemies|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#enemies]]  
+  i. [[Mine Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#mine-map]]  
+  ii. [[City Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#city-map]]  
+  iii. [[Forest Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#forest-map]]  
+  iv. [[Sea Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#sea-map]]  
+  v. [[Castle Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#castle-map]]  
+  vi. [[Ruins 1 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-1-map]]  
+  vii. [[Ruins 2 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-2-map]]  
+  viii. [[Ruins 3 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-3-map]]  
+ - [[Items|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#items]]  
+4. [[Gameplay|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#gameplay]]  
+5. [[Controls|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#controls]]
+
 ##Characters
+
 | Character | Information |
 | --------- | ------------- |
 |![ashe_profile] (https://drive.google.com/uc?id=0B1RZt-weSJJhdkdBQ2JtZllXWGM)|Ash (アッシュ): A 28-year-old German man with a jet pack on his back, who in some of the scenes between battles is discovered to be an inventor, and when two players choose Marion and Ash as cooperative partners, he takes an unhealthy interest in her. Voiced by Ryōtarō Okiayu. 
