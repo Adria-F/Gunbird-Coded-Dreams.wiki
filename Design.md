@@ -8,8 +8,8 @@
 [[3.1.1- Mine Map|]]  
 [[3.1.2- City Map|]]  
 [[3.1.3- Forest Map|]]  
-[[3.1.4- Castle Map|]]  
-[[3.1.5- Sea Map|]]  
+[[3.1.4- Sea Map|]]  
+[[3.1.5- Castle Map|]]  
 [[3.1.6- Ruins 1 Map|]]  
 [[3.1.7- Ruins 2 Map|]]  
 [[3.1.8- Ruins 3 Map|]]
@@ -34,38 +34,60 @@
 ![coop_wish_log](https://drive.google.com/uc?id=0B7JazfhllvycU2EwYUJlTm1jYTQ)
 
 ##Level Analysis
-Items: Power Up, Bomb, Coins
-Difficulty: Bullet hell
 
-There are five possible maps to start randomly. We have called them: Mine, City, Forest, Sea and Fort. Each one has some unique enemies and some enemies that repeat in all maps.
-
-We have chosen the enemys name to be as descriptive as possible
-
-To analyze enemys hit points we used Marion with the shot level 1. As said in gameplay part, bosses suicide after some time, so it is impossible for us to check their hit points with shot at level 1 due to their high hp.
-
-1. [[Sprites of Level 1|Design_Level1]]
-2. [[Sprites of Level 2|Design_Level2]]
-3. [[Sprites of Level 3|Design_Level3]]
-4. [[Sprites of Level 4|Design_Level4]]
-5. [[Sprites of Level 5|Design_Level5]]
-6. [[Sprites of Level 6|Design_Level6]]
-7. [[Sprites of Level 7|Design_Level7]]
-8. [[Sprites of Level 8|Design_Level8]]
-
+There are five possible maps to start randomly. We have called them: Mine, City, Forest, Sea and Castle. Each one has some unique enemies and some enemies that repeat in all maps.
 
 ###Enemies
+
+We have chosen the enemys name to be as descriptive as possible  
+To analyze enemys hit points we used Marion with the shot level 1. As said in gameplay part, bosses suicide after some time(40 seconds), so it is impossible for us to check their hit points with shot at level 1 due to their high hp.  
+We have organized enemies in tables for each map although some of them are repeated.
+####Mine Map
 | Image  | Name | Map | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |------------- |
+|![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|City, Fort, Mine, Sea,Forest|20|500|
+|![drone](https://drive.google.com/uc?id=0B7JazfhllvycSFBvZnd2WTgxbkk)|Drone|City, Fort, Mine|1|200|
+|![falling_dronev1](https://drive.google.com/uc?id=0B7JazfhllvycZ0REZlV3ZXNhOWM)|Falling Drone v.1|City, Mine, Sea|1|500|
+|![flying_machine](https://drive.google.com/uc?id=0B4g7PPNTP7AvTzF3TkJmdkZyeWM)|Flying machine|Mine|?|200|
+|![tank](https://drive.google.com/uc?id=0B7JazfhllvycYkhxM0p6dC15ZFk)|Tank|Mine|52|5000|
+|![torpedo](https://drive.google.com/uc?id=0B7JazfhllvycYzltQ2xySXhHNjA)|Torpedo|City, Mine, Sea|12|200|
+|![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)|Mobile turret|City, Fort, Mine|2|500|
+|![mineboss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycOFFuU3F2SDRzYkE)|Mine Boss Stage 1|Mine|140|8000|
+|![mineboss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycajlTZlBlOGU3c2M)|Mine Boss Stage 2|Mine|Unknown|15000|
+####City Map
+| Image  | Name | Map | Hit points | Points |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+|![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|City, Fort, Mine, Sea,Forest|20|500|
+|![drone](https://drive.google.com/uc?id=0B7JazfhllvycSFBvZnd2WTgxbkk)|Drone|City, Fort, Mine|1|200|
+|![falling_dronev1](https://drive.google.com/uc?id=0B7JazfhllvycZ0REZlV3ZXNhOWM)|Falling Drone v.1|City, Mine, Sea|1|500|
+|![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)|Mobile turret|City, Fort, Mine|2|500|
+|![torpedo](https://drive.google.com/uc?id=0B7JazfhllvycYzltQ2xySXhHNjA)|Torpedo|City, Mine, Sea|12|200|
+|![armor](https://drive.google.com/uc?id=0B7JazfhllvycRWFqR21iV0pieVE)|Armor|City, Fort, Forest|88|4000|
+####Forest Map
+| Image  | Name | Map | Hit points | Points |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+####Sea Map
+| Image  | Name | Map | Hit points | Points |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+####Castle Map
+| Image  | Name | Map | Hit points | Points |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+####Ruins 1 Map
+| Image  | Name | Map | Hit points | Points |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+####Ruins 2 Map
+| Image  | Name | Map | Hit points | Points |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+####Ruins 3 Map
+| Image  | Name | Map | Hit points | Points |
+| ------------- | ------------- | ------------- | ------------- |------------- |
+
 |![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|City, Fort, Mine, Sea,Forest|20|500|
 |![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)|Mobile turret|City, Fort, Mine|2|500|
 |![torpedo](https://drive.google.com/uc?id=0B7JazfhllvycYzltQ2xySXhHNjA)|Torpedo|City, Mine, Sea|12|200|
 |![drone](https://drive.google.com/uc?id=0B7JazfhllvycSFBvZnd2WTgxbkk)|Drone|City, Fort, Mine|1|200|
 |![falling_dronev1](https://drive.google.com/uc?id=0B7JazfhllvycZ0REZlV3ZXNhOWM)|Falling Drone v.1|City, Mine, Sea|1|500|
 |![falling_drone2](https://drive.google.com/uc?id=0B7JazfhllvycZ25tNkl5UjFhQW8)|Falling Drone v.2|Forest|1|500|
-|![flying_machine](https://drive.google.com/uc?id=0B4g7PPNTP7AvTzF3TkJmdkZyeWM)|Flying machine|Mine|?|200|
-|![tank](https://drive.google.com/uc?id=0B7JazfhllvycYkhxM0p6dC15ZFk)|Tank|Mine|52|5000|
-|![mineboss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycOFFuU3F2SDRzYkE)|Mine Boss Stage 1|Mine|140|8000|
-|![mineboss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycajlTZlBlOGU3c2M)|Mine Boss Stage 2|Mine|Unknown|15000|
 |![anti_aircraft1](https://drive.google.com/uc?id=0B7JazfhllvycMUlJN2xSZDFGTGc)|Anti aircraft v.1|City, Fort|24|600|
 |![armor](https://drive.google.com/uc?id=0B7JazfhllvycRWFqR21iV0pieVE)|Armor|City, Fort, Forest|88|4000|
 |![anti_aircraft2](https://drive.google.com/uc?id=0B7JazfhllvycT3pSVDBlRjR6dFk)|Anti aircraft v.2|City|8|700|
