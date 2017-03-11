@@ -12,10 +12,10 @@
 [[3.1.5- Castle Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#castle-map]]  
 [[3.1.6- Ruins 1 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-1-map]]  
 [[3.1.7- Ruins 2 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-2-map]]  
-[[3.1.8- Ruins 3 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-3-map]]
-[[3.2- Items|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#items]]
-[[4- Gameplay|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#gameplay]]
-[[3.5- Controls|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#controls]]
+[[3.1.8- Ruins 3 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-3-map]]  
+[[3.2- Items|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#items]]  
+[[4- Gameplay|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#gameplay]]  
+[[5- Controls|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#controls]]
 ##Characters
 | Character | Information |
 | --------- | ------------- |
