@@ -1,5 +1,5 @@
 ##Index
-[[1- Characters|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#Characters]]  
+[[1- Characters|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design##Characters]]  
 2- Narrative Structure  
 2.1- Single-Player Wishes  
 2.2- Two-Player Wishes  
