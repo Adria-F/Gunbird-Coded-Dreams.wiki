@@ -41,12 +41,13 @@
 
 ##Level Analysis
 
-There are five possible maps to start randomly. We have called them: Mine, City, Forest, Sea and Castle. Each one has some unique enemies and some enemies that repeat in all maps.
+There are five possible maps to start randomly. We have called them: Mine, City, Forest, Sea and Castle. Each one has some unique enemies and some enemies that repeat in all maps. After completing the mirror, there are three more levels which are always the same and their enemies are exclusive for that map.
 
 ###Enemies
 
 We have chosen the enemys name to be as descriptive as possible  
-To analyze enemys hit points we used Marion with the shot level 1. As said in gameplay part, bosses suicide after some time(40 seconds), so it is impossible for us to check their hit points with shot at level 1 due to their high hp.  
+To analyze enemys hit points we used Marion with the shot level 1.  
+As said in gameplay part, bosses suicide after some time(40 seconds), so it is impossible for us to check their hit points with shot at level 1 due to their high hp.   
 We have organized enemies in tables for each map although some of them are repeated.
 ####Mine Map
 | Image  | Name | Hit points | Points | Also appears in |
@@ -116,14 +117,14 @@ We have organized enemies in tables for each map although some of them are repea
 ![fort_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycWGlUU3NFVkdIcDg)|Fort Boss Stage 1|140|0|-|
 |![fort_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycX0tPNjFNaVZNV2c)|Fort Boss Stage 2|Unknown|25000|-|
 ####Ruins 1 Map
-| Image  | Name | Hit points | Points | Also appears in |
-| ------------- | ------------- | ------------- | ------------- |------------- |
+| Image  | Name | Hit points | Points |
+| ------------- | ------------- | ------------- | ------------- |
 ####Ruins 2 Map
-| Image  | Name | Hit points | Points | Also appears in |
-| ------------- | ------------- | ------------- | ------------- |------------- |
+| Image  | Name | Hit points | Points |
+| ------------- | ------------- | ------------- | ------------- |
 ####Ruins 3 Map
-| Image  | Name | Hit points | Points | Also appears in |
-| ------------- | ------------- | ------------- | ------------- |------------- |
+| Image  | Name | Hit points | Points |
+| ------------- | ------------- | ------------- | ------------- |
 
 ##Items
 |Image|Name|Description|Points|
