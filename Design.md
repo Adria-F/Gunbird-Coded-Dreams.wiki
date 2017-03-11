@@ -49,80 +49,80 @@ We have chosen the enemys name to be as descriptive as possible
 To analyze enemys hit points we used Marion with the shot level 1. As said in gameplay part, bosses suicide after some time(40 seconds), so it is impossible for us to check their hit points with shot at level 1 due to their high hp.  
 We have organized enemies in tables for each map although some of them are repeated.
 ####Mine Map
-| Image  | Name | Map | Hit points | Points |
+| Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|City, Fort, Mine, Sea,Forest|20|500|
-|![drone](https://drive.google.com/uc?id=0B7JazfhllvycSFBvZnd2WTgxbkk)|Drone|City, Fort, Mine|1|200|
-|![falling_dronev1](https://drive.google.com/uc?id=0B7JazfhllvycZ0REZlV3ZXNhOWM)|Falling Drone v.1|City, Mine, Sea|1|500|
-|![flying_machine](https://drive.google.com/uc?id=0B4g7PPNTP7AvTzF3TkJmdkZyeWM)|Flying machine|Mine|?|200|
-|![tank](https://drive.google.com/uc?id=0B7JazfhllvycYkhxM0p6dC15ZFk)|Tank|Mine|52|5000|
-|![torpedo](https://drive.google.com/uc?id=0B7JazfhllvycYzltQ2xySXhHNjA)|Torpedo|City, Mine, Sea|12|200|
-|![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)|Mobile turret|City, Fort, Mine|2|500|
-|![mineboss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycOFFuU3F2SDRzYkE)|Mine Boss Stage 1|Mine|140|8000|
-|![mineboss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycajlTZlBlOGU3c2M)|Mine Boss Stage 2|Mine|Unknown|15000|
+|![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|20|500||City, Castle, Sea,Forest|
+|![drone](https://drive.google.com/uc?id=0B7JazfhllvycSFBvZnd2WTgxbkk)|Drone|1|200||City, Castle|
+|![falling_dronev1](https://drive.google.com/uc?id=0B7JazfhllvycZ0REZlV3ZXNhOWM)|Falling Drone v.1|1|500||City, Sea|
+|![flying_machine](https://drive.google.com/uc?id=0B4g7PPNTP7AvTzF3TkJmdkZyeWM)|Flying machine|?|200|-|
+|![tank](https://drive.google.com/uc?id=0B7JazfhllvycYkhxM0p6dC15ZFk)|Tank|52|5000|-|
+|![torpedo](https://drive.google.com/uc?id=0B7JazfhllvycYzltQ2xySXhHNjA)|Torpedo|12|200||City, Sea|
+|![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)|Mobile turret|2|500||City, Castle|
+|![mineboss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycOFFuU3F2SDRzYkE)|Mine Boss Stage 1|140|8000|-|
+|![mineboss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycajlTZlBlOGU3c2M)|Mine Boss Stage 2|Unknown|15000|-|
 ####City Map
-| Image  | Name | Map | Hit points | Points |
+| Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|![balloon](https://drive.google.com/uc?id=0B4g7PPNTP7AvS2Z0NDZzcG1TUHM)|Balloon|City, Fort, Mine, Sea,Forest|20|500|
-|![drone](https://drive.google.com/uc?id=0B4g7PPNTP7AvTHdjR0ZNUU50OVE)|Drone|City, Fort, Mine|1|200|
-|![falling_dronev1](https://drive.google.com/uc?id=0B4g7PPNTP7AvU1oyRDNSQmtsOUk)|Falling Drone v.1|City, Mine, Sea|1|500|
-|![mobile_turret](https://drive.google.com/uc?id=0B4g7PPNTP7AvUmFic3ZWdkN0SG8)|Mobile turret|City, Fort, Mine|2|500|
-|![torpedo](https://drive.google.com/uc?id=0B4g7PPNTP7AvaHBSWTFGa0R0MXc)|Torpedo|City, Mine, Sea|12|200|
-|![robot](https://drive.google.com/uc?id=0B4g7PPNTP7AvMkdTVlBnVDhtTlU)|Robot|City, Fort, Forest|88|4000|
-|![anti_aircraft1](https://drive.google.com/uc?id=0B4g7PPNTP7AvXzZhUDlPaHA2Y3c)|Anti aircraft v.2|City|8|700|
-|![anti_aircraft2](https://drive.google.com/uc?id=0B4g7PPNTP7AvMEhrLWl6aUpXS0k)|Anti aircraft v.2|City|8|700|
-|![anti_aircraft3](https://drive.google.com/uc?id=0B5KMwLlGuvAgVUw1R3NtSWpkQ1k)|Anti aircraft v.3|City|12|200|
-|![anti_aircraft4](https://drive.google.com/uc?id=0B5KMwLlGuvAgblFJa3pRSzd4QkE)|Anti aircraft v.4|City|?|400|
-|![anti_aircraft5](https://drive.google.com/uc?id=0B4g7PPNTP7AvbjM2aUNfN202TWM)|Anti aircraft v.5|City|?|?|
-|![anti_aircraft6](https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M)|Anti aircraft v.6|City|?|?|
-|![the-trump-robots](https://drive.google.com/uc?id=0B4g7PPNTP7AvcEtwTzUwai0xQ0k)|The Trump Robots|City|?|6000 each|
-|![city_boss](https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk)|City Boss|City|Unknown|10000|
+|![balloon](https://drive.google.com/uc?id=0B4g7PPNTP7AvS2Z0NDZzcG1TUHM)|Balloon|20|500||Castle, Mine, Sea, Forest|
+|![drone](https://drive.google.com/uc?id=0B4g7PPNTP7AvTHdjR0ZNUU50OVE)|Drone|1|200||Castle, Mine|
+|![falling_dronev1](https://drive.google.com/uc?id=0B4g7PPNTP7AvU1oyRDNSQmtsOUk)|Falling Drone v.1|1|500||Mine, Sea|
+|![mobile_turret](https://drive.google.com/uc?id=0B4g7PPNTP7AvUmFic3ZWdkN0SG8)|Mobile turret|2|500||Castle, Mine|
+|![torpedo](https://drive.google.com/uc?id=0B4g7PPNTP7AvaHBSWTFGa0R0MXc)|Torpedo|12|200||Mine, Sea|
+|![robot](https://drive.google.com/uc?id=0B4g7PPNTP7AvMkdTVlBnVDhtTlU)|Robot|88|4000||Castle, Forest|
+|![anti_aircraft1](https://drive.google.com/uc?id=0B4g7PPNTP7AvXzZhUDlPaHA2Y3c)|Anti aircraft v.2|8|700|-|
+|![anti_aircraft2](https://drive.google.com/uc?id=0B4g7PPNTP7AvMEhrLWl6aUpXS0k)|Anti aircraft v.2|8|700|-|
+|![anti_aircraft3](https://drive.google.com/uc?id=0B5KMwLlGuvAgVUw1R3NtSWpkQ1k)|Anti aircraft v.3|12|200|-|
+|![anti_aircraft4](https://drive.google.com/uc?id=0B5KMwLlGuvAgblFJa3pRSzd4QkE)|Anti aircraft v.4|?|400|-|
+|![anti_aircraft5](https://drive.google.com/uc?id=0B4g7PPNTP7AvbjM2aUNfN202TWM)|Anti aircraft v.5|?|?|-|
+|![anti_aircraft6](https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M)|Anti aircraft v.6|?|?|-|
+|![the-trump-robots](https://drive.google.com/uc?id=0B4g7PPNTP7AvcEtwTzUwai0xQ0k)|The Trump Robots|?|6000 each|-|
+|![city_boss](https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk)|City Boss|Unknown|10000|-|
 ####Forest Map
-| Image  | Name | Map | Hit points | Points |
+| Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|![balloon](https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE)|Balloon|City, Fort, Mine, Sea,Forest|20|500|
-|![falling_drone2](https://drive.google.com/uc?id=0B5KMwLlGuvAgQU54bWNfZG91MUU)|Falling Drone v.2|Forest|1|500|
-|![fly](https://drive.google.com/uc?id=0B5KMwLlGuvAgY05NSlFBV1l6cG8)|Fly|Forest|4|200|
-|![anti_aircraft7](https://drive.google.com/uc?id=0B5KMwLlGuvAgN2x1OENVUlpHcGM)|Anti aircraft v.7|Forest|16|400|
-|![flying_claude_robot](https://drive.google.com/uc?id=0B5KMwLlGuvAgUzNaWUpSYUwtX2c)|Flying Claude Robot|Forest|?|5000|
-|![land_rogue_robot](https://drive.google.com/uc?id=0B5KMwLlGuvAgYkhTWndUdHltSnc)|Land Rogue Robot|City, Forest|?|6000|
-|![robot](https://drive.google.com/uc?id=0B5KMwLlGuvAgSXpua1lMRVZ6NEE)|Robot|City, Fort, Forest|88|4000|
-|![forest_boss_stage_1](https://drive.google.com/uc?id=0B5KMwLlGuvAgTDJmendUWER3YkE)|Forest Boss Stage 1|Forest|120|4500|
-|![forest_boss_stage_2](https://drive.google.com/uc?id=0B5KMwLlGuvAgcmd6ZThORzdYdXM)|Forest Boss Stage 2|Forest|Unknown|16000|
+|![balloon](https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE)|Balloon|20|500||City, Mine, Sea, Castle|
+|![falling_drone2](https://drive.google.com/uc?id=0B5KMwLlGuvAgQU54bWNfZG91MUU)|Falling Drone v.2|1|500|-|
+|![fly](https://drive.google.com/uc?id=0B5KMwLlGuvAgY05NSlFBV1l6cG8)|Fly|4|200|-|
+|![anti_aircraft7](https://drive.google.com/uc?id=0B5KMwLlGuvAgN2x1OENVUlpHcGM)|Anti aircraft v.7|16|400|-|
+|![flying_claude_robot](https://drive.google.com/uc?id=0B5KMwLlGuvAgUzNaWUpSYUwtX2c)|Flying Claude Robot|?|5000|-|
+|![land_rogue_robot](https://drive.google.com/uc?id=0B5KMwLlGuvAgYkhTWndUdHltSnc)|Land Rogue Robot|?|6000||City|
+|![robot](https://drive.google.com/uc?id=0B5KMwLlGuvAgSXpua1lMRVZ6NEE)|Robot|88|4000||City, Castle|
+|![forest_boss_stage_1](https://drive.google.com/uc?id=0B5KMwLlGuvAgTDJmendUWER3YkE)|Forest Boss Stage 1|120|4500|-|
+|![forest_boss_stage_2](https://drive.google.com/uc?id=0B5KMwLlGuvAgcmd6ZThORzdYdXM)|Forest Boss Stage 2|Unknown|16000|-|
 ####Sea Map
-| Image  | Name | Map | Hit points | Points |
+| Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|City, Fort, Mine, Sea,Forest|20|500|
-|![torpedo](https://drive.google.com/uc?id=0B7JazfhllvycYzltQ2xySXhHNjA)|Torpedo|City, Mine, Sea|12|200|
-|![falling_dronev1](https://drive.google.com/uc?id=0B7JazfhllvycZ0REZlV3ZXNhOWM)|Falling Drone v.1|City, Mine, Sea|1|500|
-|![simple_turret](https://drive.google.com/uc?id=0B7JazfhllvycQm5UZW1OdGNsTTA)|Simple turret|Sea|?|400|
-|![flying_soldier2_armor](https://drive.google.com/uc?id=0B7JazfhllvycTTNNQzRyWUVnR2c)|Flying Soldier 2 Armor|Sea|?|5000|
-|![ship](https://drive.google.com/uc?id=0B7JazfhllvycbTJUTHMzNzAxaEE)|Ship|Sea|?|1000|
-|![aquatic-turret](http://vignette4.wikia.nocookie.net/destinypedia/images/b/b9/Unknown_License.png/revision/latest?cb=20130810221651)|Aquatic Turret|Sea|?|?|
-|![anti_aircraft8](https://drive.google.com/uc?id=0B7JazfhllvycZU91UEJjYnFDREk)|Anti aircraft v.7|Sea|?|2000|
-|![anti_aircraft9](https://drive.google.com/uc?id=0B7JazfhllvycczlqcE53RzZSRTA)|Anti aircraft v.8|Sea|?|2000|
-|![sea_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycVjBjWVU0YXVYREE)|Sea Boss Stage 1|Sea|?|0|
-|![sea_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycaFFuRnlhczV2SFU)|Sea Boss Stage 2|Sea|Unknown|10000|
+|![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|20|500||City, Castle, Mine, Forest|
+|![torpedo](https://drive.google.com/uc?id=0B7JazfhllvycYzltQ2xySXhHNjA)|Torpedo|12|200||City, Mine|
+|![falling_dronev1](https://drive.google.com/uc?id=0B7JazfhllvycZ0REZlV3ZXNhOWM)|Falling Drone v.1|1|500||City, Mine|
+|![simple_turret](https://drive.google.com/uc?id=0B7JazfhllvycQm5UZW1OdGNsTTA)|Simple turret|?|400|-|
+|![flying_soldier2_armor](https://drive.google.com/uc?id=0B7JazfhllvycTTNNQzRyWUVnR2c)|Flying Soldier 2 Armor|?|5000|-|
+|![ship](https://drive.google.com/uc?id=0B7JazfhllvycbTJUTHMzNzAxaEE)|Ship|?|1000|-|
+|![aquatic-turret](http://vignette4.wikia.nocookie.net/destinypedia/images/b/b9/Unknown_License.png/revision/latest?cb=20130810221651)|Aquatic Turret|?|?|-|
+|![anti_aircraft8](https://drive.google.com/uc?id=0B7JazfhllvycZU91UEJjYnFDREk)|Anti aircraft v.7|?|2000|-|
+|![anti_aircraft9](https://drive.google.com/uc?id=0B7JazfhllvycczlqcE53RzZSRTA)|Anti aircraft v.8|?|2000|-|
+|![sea_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycVjBjWVU0YXVYREE)|Sea Boss Stage 1|?|0|-|
+|![sea_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycaFFuRnlhczV2SFU)|Sea Boss Stage 2|Unknown|10000|-|
 ####Castle Map
-| Image  | Name | Map | Hit points | Points |
+| Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|City, Fort, Mine, Sea,Forest|20|500|
-|![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)|Mobile turret|City, Fort, Mine|2|500|
-|![drone](https://drive.google.com/uc?id=0B7JazfhllvycSFBvZnd2WTgxbkk)|Drone|City, Fort, Mine|1|200|
-|![armor](https://drive.google.com/uc?id=0B7JazfhllvycRWFqR21iV0pieVE)|Armor|City, Fort, Forest|88|4000|
-|![land_armor_soldier1](https://drive.google.com/uc?id=0B7JazfhllvycUTU1SS1PaDdpeUE)|Land Soldier 1 Armor|City, Fort|?|6000|
-|![anti_aircraft10](https://drive.google.com/uc?id=0B7JazfhllvycMUlJN2xSZDFGTGc)|Anti aircraft v.1|City, Fort|24|600|
-|![anti_aircraft11]( https://drive.google.com/uc?id=0B7Jazfhllvyca3hVRUVTR2R1RTg)|Anti aircraft v.6|Fort|20|4000|
-![fort_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycWGlUU3NFVkdIcDg)|Fort Boss Stage 1|Fort|140|0|
-|![fort_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycX0tPNjFNaVZNV2c)|Fort Boss Stage 2|Fort|Unknown|25000|
+|![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|20|500||City, Mine, Sea, Forest|
+|![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)|Mobile turret|2|500||City, Mine
+|![drone](https://drive.google.com/uc?id=0B7JazfhllvycSFBvZnd2WTgxbkk)|Drone|1|200||City, Mine|
+|![armor](https://drive.google.com/uc?id=0B7JazfhllvycRWFqR21iV0pieVE)|Armor|88|4000||City, Forest|
+|![land_armor_soldier1](https://drive.google.com/uc?id=0B7JazfhllvycUTU1SS1PaDdpeUE)|Land Soldier 1 Armor|?|6000||City|
+|![anti_aircraft10](https://drive.google.com/uc?id=0B7JazfhllvycMUlJN2xSZDFGTGc)|Anti aircraft v.1|24|600||City|
+|![anti_aircraft11]( https://drive.google.com/uc?id=0B7Jazfhllvyca3hVRUVTR2R1RTg)|Anti aircraft v.6|20|4000|-|
+![fort_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycWGlUU3NFVkdIcDg)|Fort Boss Stage 1|140|0|-|
+|![fort_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycX0tPNjFNaVZNV2c)|Fort Boss Stage 2|Unknown|25000|-|
 ####Ruins 1 Map
-| Image  | Name | Map | Hit points | Points |
+| Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 ####Ruins 2 Map
-| Image  | Name | Map | Hit points | Points |
+| Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 ####Ruins 3 Map
-| Image  | Name | Map | Hit points | Points |
+| Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 
 ##Items
