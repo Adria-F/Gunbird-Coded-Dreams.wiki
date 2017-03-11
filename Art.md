@@ -2,12 +2,12 @@
 ##Mood analysis 
 Sci-fi art style, it depends on the lvl. 
 
-This game is based on a sci-fi art 90’s art style, we can also see futuristic things like lasers or lightning bombs, but machines and ships are too different to say that is based on Steampunk style. All the levels have metallic looking enemies, without taking into account bosses and some structures that we will analyse.
+This game is based on a sci-fi art 90’s art style. We can also see futuristic things like lasers or lightning bombs, but machines and ships are too different to say that is based on Steampunk style. All the levels have metallic looking enemies, without taking into account bosses and some structures that we will analyse.
 
 ##Level art
 ###Level 1: Mine
 
-In this level, we start in a oxidized red metallic platform, during all the level we will have the same type of environment. The exclusive structures follow the main art style of the game (Example 0), but the enemy ships are used also in other levels (Example 1). Other elements that we can see are mineworkers (Example 2). You can see the background of the level here.
+In this level, we start with an oxidised red metallic platform, during all the level we will have the same type of environment. The exclusive structures follow the main art style of the game (Example 0), but the enemy ships are used also in other levels (Example 1). Other elements that we can see are mineworkers (Example 2). You can see the background of the level here.
 
 ####Example 0:
 
@@ -30,7 +30,7 @@ In this level, we start in a oxidized red metallic platform, during all the leve
 
 ###Level 2: Fort
 
-This level starts in a river with some grass, when we pass the river, we will fly over a castle till the end. Map won’t have color or environment changes, we will see a map based on green and blue colors. In this level we can see that some structures are used also in different levels but have different colors (Example 0). The elements used in other levels are (Example 1), and we will see some soldiers at the beginning of the map (Example 2). To see the background press here.
+This level starts in a river with some grass, when we pass the river, we will fly over a castle until the end. The map won’t have colour or environment changes, we will see a map based on green and blue colours. In this level, we can see that some structures are used also in different levels but have different colours (Example 0). The elements used in other levels are (Example 1), and we will see some soldiers at the beginning of the map (Example 2). To see the background press here.
 
 ####Example 0:
 
@@ -53,7 +53,7 @@ This level starts in a river with some grass, when we pass the river, we will fl
 
 ###Level 3: City
 
-In this level, we start in a city and we can see people walking on the street (Example 2), and when we advance, the buildings will have canons. We will left the city and the enemies will be on a train, boss is also on a train. Exclusive structures are only canons and guns, placed in trains and buildings (Example 0). The elements used in other levels are (Example 1), to see the background, press here.
+In this level, we start in a city and we can see people walking on the street (Example 2), and when we advance, the buildings will have canons. We will leave the city and the enemies will be on a train, a boss is also on a train. Exclusive structures are only canons and guns, placed in trains and buildings (Example 0). The elements used in other levels are (Example 1), to see the background, press here.
 
 ####Example 0:
 
@@ -72,7 +72,7 @@ In this level, we start in a city and we can see people walking on the street (E
 
 ###Level 4: Sea
 
-This level starts in a beach, as we advance we will find enemies like small boats with turrets and other fighting structures. All the structures are metallic and we will always see the sea background in the borders. There are so many exclusive structures in this level, in general have marine thematic(Example 0). The elements used in other levels are (Example 1), and in this level, we won’t find any worker or passenger.
+This level starts on a beach, as we advance we will find enemies like small boats with turrets and other fighting structures. All the structures are metallic and we will always see the sea background in the borders. There are so many exclusive structures at this level, in general, have marine thematic(Example 0). The elements used in other levels are (Example 1), and in this level, we won’t find any worker or passenger.
 
 ####Example 0:
         Boss                   
@@ -93,7 +93,7 @@ This level starts in a beach, as we advance we will find enemies like small boat
 
 ###Level 5: Temple ruin
 
-This level starts in a temple, we can see a lot of pillars with canons on the top.The floor is brown and all the level will have similar colors, excepting enemy ships. When we advance, the floor becomes more black and we fight versus the boss. In this level we can see some exclusive structures (example 0), and the elements used in other levels are (example 1). You can check the background here.
+This level starts in a temple, we can see a lot of pillars with cannons on the top.The floor is brown and all the level will have similar colours, excepting enemy ships. When we advance, the floor becomes more black and we fight versus the boss. In this level, we can see some exclusive structures (example 0), and the elements used in other levels are (example 1). You can check the background here.
 
 
 ####Example 0:
@@ -105,7 +105,7 @@ This level starts in a temple, we can see a lot of pillars with canons on the to
 
 ###Level 6: Dragon temple
 
-In this level we also start in a temple, level 6 is very similar to level 5, they have the same palette of colors and both get darker when the level advance. But in this temple we will find more enemy structures following a old/futuristic art style, it reminds to magic rune thematic used in games like Zelda(Example 0). You can check the background here.
+In this level we also start in a temple, level 6 is very similar to level 5, they have the same palette of colours and both get darker when the level advance. But in this temple we will find more enemy structures following an old/futuristic art style, it reminds to magic rune thematic used in games like Zelda(Example 0). You can check the background here.
 
 
 ####Example 0:
@@ -115,7 +115,7 @@ In this level we also start in a temple, level 6 is very similar to level 5, the
 
 ###Level 7: Final level
 
-Final level, we are going to fight versus Gin, the final boss of the game. This level is also in a temple, it follows the general art style. There are some exclusive structures (Example 0), and the elements used in other levels are (Example 1). At the end of the level we will find Gin (final boss) and he will be in a platform floating in lava. In general, aggressive colors to give sensation of danger. You can see the background here.
+The final level, we are going to fight versus Gin, the final boss of the game. This level is also in a temple, it follows the general art style. There are some exclusive structures (Example 0), and the elements used in other levels are (Example 1). At the end of the level, we will find Gin (final boss) and he will be on a platform floating in lava. In general, aggressive colours to give the sensation of danger. You can see the background here.
 
 
 ![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8rYmpmUG5kYVBlRlk)
