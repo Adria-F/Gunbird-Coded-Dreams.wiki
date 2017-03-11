@@ -14,7 +14,7 @@ In this screen, you can see some splash art of each character, a portrait, the s
 ![Select_Player](https://drive.google.com/uc?id=0B8nRV9HPV2xcQlJUbHozaVBVWm8)
 
 The different parts of the HUD are:
-Number of the player in the top.
+A number of the player in the top.
 A number of icons of the player representing the number of lives left of the player.
 The number of bombs in the bottom.                       
 The points of the player in the top next to the player number.
