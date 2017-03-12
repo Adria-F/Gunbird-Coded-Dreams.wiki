@@ -55,7 +55,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgLWNCX3Q3UGYwR1k" height="150" width="150">|Balloon|20|500|City, Castle, Sea,Forest|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgM3V0THk2cXJ6d2c" height="175" width="150">|Drone|1|200|City, Castle|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgR3BBOW85X3BfWFE" height="150" width="150">|Falling Drone v.1|1|500|City, Sea|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWTJka25nVnI5dFE" height="140" width="150">|Flying machine|?|200|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWTJka25nVnI5dFE" height="140" width="150">|Flying machine|90|5000|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgRmFCSTdBek9sUGc" height="75" width="150">|Tank|52|5000|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSUk5ek0ycWZyaE0" height="175" width="150">|Torpedo|12|200||City, Sea|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgX1lyXzZORlUtYTg" height="175" width="150">|Mobile turret|2|500|City, Castle|
@@ -73,11 +73,11 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvXzZhUDlPaHA2Y3c" height="150" width="150">|Anti aircraft v.2|8|700|-|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMEhrLWl6aUpXS0k" height="150" width="150">|Anti aircraft v.2|8|700|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgVUw1R3NtSWpkQ1k" height="150" width="150">|Anti aircraft v.3|12|200|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgblFJa3pRSzd4QkE" height="150" width="150">|Anti aircraft v.4|?|400|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbjM2aUNfN202TWM" height="150" width="150">|Anti aircraft v.5|?|?|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M" height="300" width="150">|Anti aircraft v.6|?|?|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcEtwTzUwai0xQ0k" height="300" width="150">|The Trump Robots|?|6000 each|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk" height="145" width="150">|City Boss|Unknown|10000|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgblFJa3pRSzd4QkE" height="150" width="150">|Anti aircraft v.4|5|200|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbjM2aUNfN202TWM" height="150" width="150">|Anti aircraft v.5|10|200|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M" height="300" width="150">|Anti aircraft v.6||150|1000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcEtwTzUwai0xQ0k" height="300" width="150">|The Trump Robots|116 each|6000 each|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk" height="145" width="150">|City Boss|300|10000|-|
 ####Forest Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
@@ -85,28 +85,28 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgQU54bWNfZG91MUU" height="200" width="150">)|Falling Drone v.2|1|500|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgY05NSlFBV1l6cG8" height="150" width="150">|Fly|4|200|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgN2x1OENVUlpHcGM" height="210" width="150">|Anti aircraft v.7|16|400|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgUzNaWUpSYUwtX2c" height="150" width="150">|Flying Claude Robot|?|5000|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgYkhTWndUdHltSnc" height="160" width="150">|Land Rogue Robot|?|6000|City|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgUzNaWUpSYUwtX2c" height="150" width="150">|Flying Claude Robot|92|5000|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgYkhTWndUdHltSnc" height="160" width="150">|Land Rogue Robot|92|6000|City|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSXpua1lMRVZ6NEE" height="150" width="150">|Robot|88|4000|City, Castle|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgTDJmendUWER3YkE" height="150" width="150">|Forest Boss Stage 1|120|4500|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgcmd6ZThORzdYdXM" height="150" width="150">|Forest Boss Stage 2|Unknown|16000|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgcmd6ZThORzdYdXM" height="150" width="150">|Forest Boss Stage 2|245|16000|-|
 ####Sea Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaDBCX1hwU0wydG8" height="150" width="150">|Balloon|20|500|City, Castle, Mine, Forest|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvdUJ5anhHbEZlZTg" height="175" width="150">|Torpedo|12|200|City, Mine|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMGwtbWdudU44MXM" height="175" width="150">|Falling Drone v.1|1|500|City, Mine|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSG13VUFYdFE4Y2M" height="150" width="150">|Simple turret|?|400|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgS1M4a1JPbklaVmM" height="150" width="150">|Flying Ace Robot|?|5000|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvenA0WlliZklHN1k" height="200" width="150">|Ship|?|1000|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbE5ubGktUUhwR2s" height="135" width="150">|Aquatic Turret|?|?|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWnVFMTJJS1pFcU0" height="160" width="150">|Anti aircraft v.2(recolor)|?|2000|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWV8wTVZta2ptRXc" height="300" width="150">|Anti aircraft v.8|?|2000|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTFp1bnd4QXlaaXc" height="300" width="150">|Anti aircraft v.9|?|?|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTXZGM3FxR0wweFE" height="350" width="150">|Pier Building|?|?|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgVVFyY0loY1p4ZGs" height="70" width="150">|Sea Boss Stage 1.1|?|?|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekhqeTR6Z3p6Ulk" height="70" width="150">|Sea Boss Stage 1.2|?|?|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgb3hGeTNWRWdFWDA" height="100" width="150">|Sea Boss Stage 2|Unknown|10000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSG13VUFYdFE4Y2M" height="150" width="150">|Simple turret|15|400|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgS1M4a1JPbklaVmM" height="150" width="150">|Flying Ace Robot|92|5400|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvenA0WlliZklHN1k" height="200" width="150">|Ship|60|1000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbE5ubGktUUhwR2s" height="135" width="150">|Aquatic Turret|2|500|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWnVFMTJJS1pFcU0" height="160" width="150">|Anti aircraft v.2(recolor)|30|800|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWV8wTVZta2ptRXc" height="300" width="150">|Anti aircraft v.8|48|2000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTFp1bnd4QXlaaXc" height="300" width="150">|Anti aircraft v.9|28|2000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTXZGM3FxR0wweFE" height="350" width="150">|Pier Building|55|800|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgVVFyY0loY1p4ZGs" height="70" width="150">|Sea Boss Stage 1.1|165|5000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekhqeTR6Z3p6Ulk" height="70" width="150">|Sea Boss Stage 1.2|275|10000|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgb3hGeTNWRWdFWDA" height="100" width="150">|Sea Boss Stage 2|370|10000|-|
 ####Castle Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
@@ -114,14 +114,14 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZG5qRGhRVGVpaTg" height="175" width="150">|Mobile turret(recolor)|2|500|City, Mine
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRUpuRU9vLTB4WW8" height="100" width="150">|Drone|1|200|City, Mine|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgRGN6cHFDX25NODA" height="150" width="150">|Robot|88|4000|City, Forest|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgYWVzQkVUV3JPaG8" height="150" width="150">|Land Claude Robot|?|6000|City|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgYWVzQkVUV3JPaG8" height="150" width="150">|Land Claude Robot|90|6000|City|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZV93LVNLSTZqR2M" height="150" width="150">|Anti aircraft v.10|24|600|City|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgUkkwaXhqRG9Sbnc" height="150" width="150">|Anti aircraft v.2(recolor)|20|4000|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekVEMWYxX0ZZSVk" height="175" width="150">|Castle Tower|?|?|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvdkRaVkpra3d2X28" height="160" width="150">|Castle Building|?|?|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQy15UnpoR2ZvbTg" height="180" width="150">|Vase|?|?|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWGkxSW5Hd3E5cUE" height="200" width="150">|Fort Boss Stage 1|140|0|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgOV9CMG1JWjJWUG8" height="200" width="150">|Fort Boss Stage 2|Unknown|25000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekVEMWYxX0ZZSVk" height="175" width="150">|Castle Tower|10|3000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvdkRaVkpra3d2X28" height="160" width="150">|Castle Building|25|3000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQy15UnpoR2ZvbTg" height="180" width="150">|Vase|12|0|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWGkxSW5Hd3E5cUE" height="200" width="150">|Castle Boss Stage 1|396|0|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgOV9CMG1JWjJWUG8" height="200" width="150">|Fort Boss Stage 2|347|25000|-|
 ####Ruins 1 Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
