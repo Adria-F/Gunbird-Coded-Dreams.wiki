@@ -13,7 +13,7 @@
   V. [[Castle Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#castle-map]]  
   VI. [[Temple Ruin Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#temple-ruin-map]]  
   VII. [[Dragon Temple Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#dragon-temple-map]]  
-  VIII. [[Atler's Temple Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#atler's-temple-map]]  
+  VIII. [[Atler's Temple Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#atlers-temple-map]]  
  - [[Items|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#items]]  
 4. [[Gameplay|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#gameplay]]  
 5. [[Controls|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#controls]]
@@ -42,7 +42,7 @@
 
 ##Level Analysis
 
-There are five possible maps to start randomly. We have called them: Mine, City, Forest, Sea and Castle. Each one has some unique enemies and some enemies that repeat in all maps. After completing the mirror, there are three more levels which are always the same and their enemies are exclusive for that map. We have called them: Temple Ruin, Dragon Temple, Final Level.
+There are five possible maps to start randomly. We have called them: Mine, City, Forest, Sea and Castle. Each one has some unique enemies and some enemies that repeat in all maps. After completing the mirror, there are three more levels which are always the same and their enemies are exclusive for that map. We have called them: Temple Ruin, Dragon Temple and Atler's Temple.
 
 ###Enemies
 
