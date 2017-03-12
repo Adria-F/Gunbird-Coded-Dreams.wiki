@@ -140,9 +140,10 @@ This level starts in a temple, we can see a lot of pillars with cannons on the t
 ####Example 0:
 
                        Boss                   
-![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8rWFhsMTJuU2h2TGM)
-
-
+![boss1](https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM)
+![boss2](https://drive.google.com/uc?id=0B4g7PPNTP7AvY0JaSXcwQ2hGQjQ)
+![pilar1](https://drive.google.com/uc?id=0B4g7PPNTP7AvRWNqcWxlOXVBanM)
+![rougemissile](https://drive.google.com/open?id=0B4g7PPNTP7AvWHBjWTlmSmdHOU0)
 
 
 [[Go Top|Art]]
