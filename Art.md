@@ -69,10 +69,10 @@ In this level, we start in a city and we can see people walking on the street (E
 
 ####Example 0:Boss      
              
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycRTViU19JbkdQVEE)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycT3pSVDBlRjR6dFk)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycMDBIQUh6bThSS2s)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycbmRqVG5CWmVQa2M)
+![city7 boss](https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk)
+![antiarcraft2](https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M)
+![citystruc](https://drive.google.com/uc?id=0B4g7PPNTP7AvbjM2aUNfN202TWM)
+![MINE](https://drive.google.com/uc?id=0B5KMwLlGuvAgVUw1R3NtSWpkQ1k)
 
 ####Example 1:
 
