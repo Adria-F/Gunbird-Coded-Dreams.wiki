@@ -29,17 +29,17 @@
 
 ##Mood Analysis 
 
-This game is based on a sci-fi art 90’s art style. We can also see futuristic things like lasers or lightning bombs, but machines and ships are too different to say that is based on Steampunk style. All the levels have a metallic looking theme, without taking into account bosses and some structures that we will analyse.
+This game is based on a sci-fi art 90’s art style. We can also see futuristic things like lasers or lightning bombs, but machines and ships are too different to say that is based on Steampunk style. All the levels have a metallic looking theme, without taking into account bosses and some structures that we will analyze.
 
 ##Level Art
 ###Level 1: Mine
 
-In this level, we start with an oxidised red metallic platform, during all the level we will have the same type of environment. The exclusive structures follow the main art style of the game (Example 0), but the enemy ships are also used in other levels (Example 1). Other elements that we can see are mineworkers (Example 2). You can see the background of the level:
+In this level, we start with an oxidized red metallic platform, during all the level we will have the same type of environment. The exclusive structures follow the main art style of the game (Example 0), but the enemy ships are also used in other levels (Example 1). Other elements that we can see are mineworkers (Example 2). You can see the background of the level:
 
 <img src="https://drive.google.com/uc?id=0B7JazfhllvycTGJYUWRzZVVucFE" width="200">
 <img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSlRIQ0hnSmlYUk0" width="200">
 
-####Example 0: Boss
+####Example 0:
 <img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgMjdtaHZVcGs3ZnM" width="200">
 
 ####Example 1:
@@ -57,20 +57,18 @@ This level starts in a river with some grass, when we pass the river, we will fl
 
 <img src="https://drive.google.com/uc?id=0B822cAZrlZ8rQXctRThsTWJvT2c" width="200">
 
-####Example 0: Boss
+####Example 0:
 <img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWGkxSW5Hd3E5cUE" width="200">
-<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgOV9CMG1JWjJWUG8" width="200">
-<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZG5qRGhRVGVpaTg" width="200">
-<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZV93LVNLSTZqR2M>
-<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgUkkwaXhqRG9Sbnc>
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgOV9CMG1JWjJWUG8" height="264" width="200">
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZG5qRGhRVGVpaTg" height="264" width="200">
 
 ####Example 1:
 
-![baloon](https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE)
-![drone1](https://drive.google.com/uc?id=0B4g7PPNTP7AvRUpuRU9vLTB4WW8)
-![maquinararaveix](https://drive.google.com/uc?id=0B5KMwLlGuvAgYWVzQkVUV3JPaG8)
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE" height="254" width="200">
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRUpuRU9vLTB4WW8" height="254" width="200">
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgYWVzQkVUV3JPaG8" height="254" width="200">
 
-####Example 2: Soldier
+####Example 2:
 
 <img src="https://drive.google.com/uc?id=0B822cAZrlZ8reUd1T1lMQVJ6alk" width="200">
 
