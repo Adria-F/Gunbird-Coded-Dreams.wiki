@@ -145,7 +145,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvYWV6QkU1dllqaEE" height="200" width="150">|Pillar Trio|211|2000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvREdDYm5XUkY1dHM" height="300" width="150">|Pillar v.2|33|2000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvanFkTVdzMWZNR0E" height="125" width="150">|Coffin|60|0|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvYXpRUDdVckY2cTA" height="275" width="150">|Fire Skull|137|8000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUzF6U19BYkZuQ2M" height="275" width="150">|Fire Skull|137|8000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvVlRMaVRUNjJRMnc" height="150" width="150">|Egg|10|800|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRS1ReWpKS0plSGc" height="150" width="150">|Antiaricraft v.13|12|800|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZE5iSHhlZjlFR3c" height="150" width="150">|Dragon Head|?|5200|
