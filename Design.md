@@ -60,7 +60,7 @@ We have organized enemies in tables for each map although some of them are repea
 |![torpedo](https://drive.google.com/uc?id=0B7JazfhllvycYzltQ2xySXhHNjA)|Torpedo|12|200||City, Sea|
 |![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)|Mobile turret|2|500|City, Castle|
 |![mineboss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycOFFuU3F2SDRzYkE)|Mine Boss Stage 1|140|8000|-|
-|![mineboss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycajlTZlBlOGU3c2M)|Mine Boss Stage 2|Unknown|15000|-|
+|![mineboss_stage_2](<img src="https://drive.google.com/uc?id=0B822cAZrlZ8rRmlxWXRSd2R6ajQ" height="100" width="100" >)|Mine Boss Stage 2|Unknown|15000|-|
 ####City Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
