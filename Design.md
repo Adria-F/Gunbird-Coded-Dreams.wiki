@@ -66,122 +66,122 @@ We have organized enemies in tables for each map although some of them are repea
 ####City Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS2Z0NDZzcG1TUHM" height="150" width="150">|Balloon|20|500|Castle, Mine, Sea, Forest|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTHdjR0ZNUU50OVE" height="150" width="150">|Drone|1|200||Castle, Mine|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvU1oyRDNSQmtsOUk" height="200" width="150">|Falling Drone v.1|1|500|Mine, Sea|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUmFic3ZWdkN0SG8" height="200" width="150">|Mobile turret|2|500|Castle, Mine|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaHBSWTFGa0R0MXc" height="200" width="150">|Torpedo|12|200|Mine, Sea|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMkdTVlBnVDhtTlU" height="150" width="150">|Robot|88|4000|Castle, Forest|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvXzZhUDlPaHA2Y3c" height="150" width="150">|Anti aircraft v.2|8|700|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMEhrLWl6aUpXS0k" height="150" width="150">|Anti aircraft v.2|8|700|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgVUw1R3NtSWpkQ1k" height="150" width="150">|Anti aircraft v.3|12|200|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgblFJa3pRSzd4QkE" height="150" width="150">|Anti aircraft v.4|5|200|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbjM2aUNfN202TWM" height="150" width="150">|Anti aircraft v.5|10|200|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M" height="300" width="150">|Anti aircraft v.6|150|1000|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcEtwTzUwai0xQ0k" height="300" width="150">|The Trump Robots|116 each|6000 each|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk" height="145" width="150">|City Boss|300|10000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS2Z0NDZzcG1TUHM" width="150">|Balloon|20|500|Castle, Mine, Sea, Forest|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTHdjR0ZNUU50OVE" width="150">|Drone|1|200||Castle, Mine|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvU1oyRDNSQmtsOUk" width="150">|Falling Drone v.1|1|500|Mine, Sea|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUmFic3ZWdkN0SG8" width="150">|Mobile turret|2|500|Castle, Mine|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaHBSWTFGa0R0MXc" width="150">|Torpedo|12|200|Mine, Sea|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMkdTVlBnVDhtTlU" width="150">|Robot|88|4000|Castle, Forest|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvXzZhUDlPaHA2Y3c" width="150">|Anti aircraft v.2|8|700|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMEhrLWl6aUpXS0k" width="150">|Anti aircraft v.2|8|700|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgVUw1R3NtSWpkQ1k" width="150">|Anti aircraft v.3|12|200|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgblFJa3pRSzd4QkE" width="150">|Anti aircraft v.4|5|200|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbjM2aUNfN202TWM" width="150">|Anti aircraft v.5|10|200|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M" width="150">|Anti aircraft v.6|150|1000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcEtwTzUwai0xQ0k" width="150">|The Trump Robots|116 each|6000 each|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk" width="150">|City Boss|300|10000|-|
 [[Go Top|Design]]
 ####Forest Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE" height="175" width="150">|Balloon|20|500|City, Mine, Sea, Castle|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgQU54bWNfZG91MUU" height="200" width="150">|Falling Drone v.2|1|500|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgY05NSlFBV1l6cG8" height="150" width="150">|Fly|4|200|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgN2x1OENVUlpHcGM" height="210" width="150">|Anti aircraft v.7|16|400|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgUzNaWUpSYUwtX2c" height="150" width="150">|Flying Claude Robot|92|5000|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgYkhTWndUdHltSnc" height="160" width="150">|Land Rogue Robot|92|6000|City|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSXpua1lMRVZ6NEE" height="150" width="150">|Robot|88|4000|City, Castle|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgTDJmendUWER3YkE" height="150" width="150">|Forest Boss Stage 1|120|4500|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgcmd6ZThORzdYdXM" height="150" width="150">|Forest Boss Stage 2|245|16000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE" width="150">|Balloon|20|500|City, Mine, Sea, Castle|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgQU54bWNfZG91MUU" width="150">|Falling Drone v.2|1|500|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgY05NSlFBV1l6cG8" width="150">|Fly|4|200|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgN2x1OENVUlpHcGM" width="150">|Anti aircraft v.7|16|400|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgUzNaWUpSYUwtX2c" width="150">|Flying Claude Robot|92|5000|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgYkhTWndUdHltSnc" width="150">|Land Rogue Robot|92|6000|City|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSXpua1lMRVZ6NEE" width="150">|Robot|88|4000|City, Castle|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgTDJmendUWER3YkE" width="150">|Forest Boss Stage 1|120|4500|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgcmd6ZThORzdYdXM" width="150">|Forest Boss Stage 2|245|16000|-|
 [[Go Top|Design]]
 ####Sea Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaDBCX1hwU0wydG8" height="150" width="150">|Balloon|20|500|City, Castle, Mine, Forest|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvdUJ5anhHbEZlZTg" height="175" width="150">|Torpedo|1|200|City, Mine|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMGwtbWdudU44MXM" height="175" width="150">|Falling Drone v.1|1|500|City, Mine|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSG13VUFYdFE4Y2M" height="150" width="150">|Simple turret|15|400|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgS1M4a1JPbklaVmM" height="150" width="150">|Flying Ace Robot|92|5400|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvenA0WlliZklHN1k" height="200" width="150">|Ship|60|1000|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbE5ubGktUUhwR2s" height="135" width="150">|Aquatic Turret|2|500|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWnVFMTJJS1pFcU0" height="160" width="150">|Anti aircraft v.2(recolor)|30|800|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWV8wTVZta2ptRXc" height="300" width="150">|Anti aircraft v.8|48|2000|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTFp1bnd4QXlaaXc" height="300" width="150">|Anti aircraft v.9|28|2000|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTXZGM3FxR0wweFE" height="350" width="150">|Pier Building|55|800|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgVVFyY0loY1p4ZGs" height="70" width="150">|Sea Boss Stage 1.1|165|5000|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekhqeTR6Z3p6Ulk" height="70" width="150">|Sea Boss Stage 1.2|275|10000|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgb3hGeTNWRWdFWDA" height="100" width="150">|Sea Boss Stage 2|370|10000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaDBCX1hwU0wydG8" width="150">|Balloon|20|500|City, Castle, Mine, Forest|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvdUJ5anhHbEZlZTg" width="150">|Torpedo|1|200|City, Mine|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMGwtbWdudU44MXM" width="150">|Falling Drone v.1|1|500|City, Mine|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSG13VUFYdFE4Y2M" width="150">|Simple turret|15|400|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgS1M4a1JPbklaVmM" width="150">|Flying Ace Robot|92|5400|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvenA0WlliZklHN1k" width="150">|Ship|60|1000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbE5ubGktUUhwR2s" width="150">|Aquatic Turret|2|500|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWnVFMTJJS1pFcU0" width="150">|Anti aircraft v.2(recolor)|30|800|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWV8wTVZta2ptRXc" width="150">|Anti aircraft v.8|48|2000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTFp1bnd4QXlaaXc" width="150">|Anti aircraft v.9|28|2000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTXZGM3FxR0wweFE" width="150">|Pier Building|55|800|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgVVFyY0loY1p4ZGs" width="150">|Sea Boss Stage 1.1|165|5000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekhqeTR6Z3p6Ulk" width="150">|Sea Boss Stage 1.2|275|10000|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgb3hGeTNWRWdFWDA" width="150">|Sea Boss Stage 2|370|10000|-|
 [[Go Top|Design]]
 ####Castle Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgZ0VQTWhkUU84RVE" height="175" width="150">|Balloon|20|500|City, Mine, Sea, Forest|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZG5qRGhRVGVpaTg" height="175" width="150">|Mobile turret(recolor)|2|500|City, Mine
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRUpuRU9vLTB4WW8" height="100" width="150">|Drone|1|200|City, Mine|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgRGN6cHFDX25NODA" height="150" width="150">|Robot|88|4000|City, Forest|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgYWVzQkVUV3JPaG8" height="150" width="150">|Land Claude Robot|90|6000|City|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZV93LVNLSTZqR2M" height="150" width="150">|Anti aircraft v.10|24|600|City|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgUkkwaXhqRG9Sbnc" height="150" width="150">|Anti aircraft v.2(recolor)|20|4000|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekVEMWYxX0ZZSVk" height="175" width="150">|Castle Tower|10|3000|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvdkRaVkpra3d2X28" height="160" width="150">|Castle Building|25|3000|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQy15UnpoR2ZvbTg" height="180" width="150">|Vase|12|0|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWGkxSW5Hd3E5cUE" height="200" width="150">|Castle Boss Stage 1|396|0|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgOV9CMG1JWjJWUG8" height="200" width="150">|Fort Boss Stage 2|347|25000|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgZ0VQTWhkUU84RVE" width="150">|Balloon|20|500|City, Mine, Sea, Forest|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZG5qRGhRVGVpaTg" width="150">|Mobile turret(recolor)|2|500|City, Mine
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRUpuRU9vLTB4WW8" width="150">|Drone|1|200|City, Mine|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgRGN6cHFDX25NODA" width="150">|Robot|88|4000|City, Forest|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgYWVzQkVUV3JPaG8" width="150">|Land Claude Robot|90|6000|City|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZV93LVNLSTZqR2M" width="150">|Anti aircraft v.10|24|600|City|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgUkkwaXhqRG9Sbnc" width="150">|Anti aircraft v.2(recolor)|20|4000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekVEMWYxX0ZZSVk" width="150">|Castle Tower|10|3000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvdkRaVkpra3d2X28" width="150">|Castle Building|25|3000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQy15UnpoR2ZvbTg" width="150">|Vase|12|0|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWGkxSW5Hd3E5cUE" width="150">|Castle Boss Stage 1|396|0|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgOV9CMG1JWjJWUG8" width="150">|Fort Boss Stage 2|347|25000|-|
 [[Go Top|Design]]
 ####Temple Ruin Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTzdFd2N6Vk9BbGc" height="215" width="150">|Atler Statue|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRWNqcWxlOXVBanM" height="275" width="150">|Circular Pillar|18|800|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRFlGei11Mmo5QjQ" height="150" width="150">|Antiaircraft v.11|10|1000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLTFwMjFIMDItTG8" height="150" width="150">|Claude Updated Robot|Unknown|5000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvT01LbXRLRTF1a3c" height="150" width="150">|Ace Updated Robot|Unknown|5000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avd1BBMVlUUW9ENms" height="140" width="150">|Rouge Updated Robot|Unknown|5000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWHBjWTlmSmdHOU0" height="250" width="150">|Rogue Missile|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0JaSXcwQ2hGQjQ" height="150" width="150">|Temple Ruin Boss Stage 1|Unknown|10000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNUdNWktCSU9xSTA" height="160" width="150">|Temple Ruin Boss Small Clone|Unknown|7000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM" height="150" width="150">|Temple Ruin Boss Stage 2|Unknown|10000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN0dJcFh2TlJuM2s" height="150" width="150">|Temple Ruin Boss Projectile|20|500|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTzdFd2N6Vk9BbGc" width="150">|Atler Statue|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRWNqcWxlOXVBanM" width="150">|Circular Pillar|18|800|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRFlGei11Mmo5QjQ" width="150">|Antiaircraft v.11|10|1000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLTFwMjFIMDItTG8" width="150">|Claude Updated Robot|Unknown|5000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvT01LbXRLRTF1a3c" width="150">|Ace Updated Robot|Unknown|5000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avd1BBMVlUUW9ENms" width="150">|Rouge Updated Robot|Unknown|5000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWHBjWTlmSmdHOU0" width="150">|Rogue Missile|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0JaSXcwQ2hGQjQ" width="150">|Temple Ruin Boss Stage 1|Unknown|10000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNUdNWktCSU9xSTA" width="150">|Temple Ruin Boss Small Clone|Unknown|7000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM" width="150">|Temple Ruin Boss Stage 2|Unknown|10000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN0dJcFh2TlJuM2s" width="150">|Temple Ruin Boss Projectile|20|500|
 [[Go Top|Design]]
 ####Dragon Temple Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMklVcW1rRHVWdDA" height="130" width="150">|Antiaircraft v.12|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUXFMTFpUM0k2QVU" height="300" width="150">|Pillar|8|1000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvYWV6QkU1dllqaEE" height="200" width="150">|Pillar Trio|211|2000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvREdDYm5XUkY1dHM" height="300" width="150">|Pillar v.2|33|2000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvanFkTVdzMWZNR0E" height="125" width="150">|Coffin|60|0|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUzF6U19BYkZuQ2M" height="275" width="150">|Fire Skull|137|8000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvVlRMaVRUNjJRMnc" height="150" width="150">|Egg|10|800|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRS1ReWpKS0plSGc" height="150" width="150">|Antiaricraft v.13|12|800|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZE5iSHhlZjlFR3c" height="150" width="150">|Dragon Head|Unknown|5200|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUGpEVFQzUGI4MG8" height="150" width="150">|Dragon Temple Boss Stage 1 (Fish Form)|Unknown|7900|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDFyX25PUEtIZm8" height="150" width="150">|Fish Projectiles|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcDNPRUJ2QnM5TnM" height="150" width="150">|Dragon Temple Boss Stage 1 (Sphere Form)|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvX1ZuV1drSFVfRE0" height="150" width="150">|Sphere Projectile|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR0hSWlVPR3lxS2c" height="150" width="150">|Dragon Temple Boss Stage 1 (Eye Form)|Unknown|10000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTnFZUkhoVjdwbE0" height="150" width="150">|Dragon Temple Boss Stage 1 (Armor Form)|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaHJyVkNCc1Z4NXc" height="200" width="150">|Dragon Temple Boss Stage 2 (Skull Form)|Unknown|6000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOUpYTXBvUmtGM2M" height="150" width="150">|Skull Projectiles|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS3d0VTVULWoxRlU" height="150" width="150">|Dragon Temple Boss Stage 2 (Tanookie Form)|Unknown|12000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOHJuWkI4OWtTdjQ" height="150" width="150">|Dragon Temple Boss Stage 3|Unknown|10000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMklVcW1rRHVWdDA" width="150">|Antiaircraft v.12|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUXFMTFpUM0k2QVU" width="150">|Pillar|8|1000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvYWV6QkU1dllqaEE" width="150">|Pillar Trio|211|2000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvREdDYm5XUkY1dHM" width="150">|Pillar v.2|33|2000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvanFkTVdzMWZNR0E" width="150">|Coffin|60|0|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUzF6U19BYkZuQ2M" width="150">|Fire Skull|137|8000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvVlRMaVRUNjJRMnc" width="150">|Egg|10|800|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRS1ReWpKS0plSGc" width="150">|Antiaricraft v.13|12|800|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZE5iSHhlZjlFR3c" width="150">|Dragon Head|Unknown|5200|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUGpEVFQzUGI4MG8" width="150">|Dragon Temple Boss Stage 1 (Fish Form)|Unknown|7900|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDFyX25PUEtIZm8" width="150">|Fish Projectiles|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcDNPRUJ2QnM5TnM" width="150">|Dragon Temple Boss Stage 1 (Sphere Form)|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvX1ZuV1drSFVfRE0" width="150">|Sphere Projectile|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR0hSWlVPR3lxS2c" width="150">|Dragon Temple Boss Stage 1 (Eye Form)|Unknown|10000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTnFZUkhoVjdwbE0" idth="150">|Dragon Temple Boss Stage 1 (Armor Form)|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaHJyVkNCc1Z4NXc" width="150">|Dragon Temple Boss Stage 2 (Skull Form)|Unknown|6000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOUpYTXBvUmtGM2M" width="150">|Skull Projectiles|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS3d0VTVULWoxRlU" width="150">|Dragon Temple Boss Stage 2 (Tanookie Form)|Unknown|12000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOHJuWkI4OWtTdjQ" width="150">|Dragon Temple Boss Stage 3|Unknown|10000|
 [[Go Top|Design]]
 ####Atler's Temple Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvV0kxTlo4Y3BUczg" height="150" width="150">|Spiked Ball|4|500|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbUJNYmR4SmFpQ1k" height="150" width="150">|Statue|78|2000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQ0w2OWVlck0yQ3M" height="150" width="150">|Frisbee|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTWRIRFVmcVZZU28" height="150" width="150">|Atler's Temple Boss Stage 1|60|5000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avb21qMXJJWHJpUkE" height="150" width="150">|Atler's Temple Boss Stage 2|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0lRWUlObGY3TTg" height="100" width="150">|Atler's Temple Boss Stage 3|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLUxSM2NsMUxRR0U" height="150" width="150">|Atler's Temple Boss Stage 4|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZzZweXljY3ZXU1U" height="100" width="150">|Atler's Temple Boss Stage 5|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZ1pabkljYkpDZnc" height="150" width="150">|Pillar Boss|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUlBza0g4WFcxU0E" height="150" width="150">|Atler (Final Boss)|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSmxFb0lSUFA3eEU" height="150" width="150">|Electric Spiked Ball|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUnNxOWQwbDAzSXc" height="250" width="150">|Summoned Pillar|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDVkQzdMVkZSRUU" height="150" width="150">|Fairy|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvV0kxTlo4Y3BUczg" width="150">|Spiked Ball|4|500|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbUJNYmR4SmFpQ1k" width="150">|Statue|78|2000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQ0w2OWVlck0yQ3M" width="150">|Frisbee|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTWRIRFVmcVZZU28" width="150">|Atler's Temple Boss Stage 1|60|5000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avb21qMXJJWHJpUkE" width="150">|Atler's Temple Boss Stage 2|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0lRWUlObGY3TTg" width="150">|Atler's Temple Boss Stage 3|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLUxSM2NsMUxRR0U" width="150">|Atler's Temple Boss Stage 4|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZzZweXljY3ZXU1U" width="150">|Atler's Temple Boss Stage 5|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZ1pabkljYkpDZnc" width="150">|Pillar Boss|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUlBza0g4WFcxU0E" width="150">|Atler (Final Boss)|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSmxFb0lSUFA3eEU" width="150">|Electric Spiked Ball|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUnNxOWQwbDAzSXc" width="150">|Summoned Pillar|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDVkQzdMVkZSRUU" width="150">|Fairy|Unknown|?|
 [[Go Top|Design]]
 
 ##Items
