@@ -1,6 +1,5 @@
 #ART
 ##Mood analysis 
-Sci-fi art style, it depends on the lvl. 
 
 This game is based on a sci-fi art 90’s art style. We can also see futuristic things like lasers or lightning bombs, but machines and ships are too different to say that is based on Steampunk style. All the levels have a metallic looking theme, without taking into account bosses and some structures that we will analyse.
 
@@ -16,9 +15,9 @@ In this level, we start with an oxidised red metallic platform, during all the l
 
                         Boss
 
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycajlTZlBlOGU3c2M)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycOFFuU3F2SDRzYkE)
-![MINE](https://drive.google.com/uc?id=0B4g7PPNTP7AvTzF3TkJmdkZyeWM)  
+![boss1mine](https://drive.google.com/uc?id=0B5KMwLlGuvAgMjdtaHZVcGs3ZnM)
+![boss2mine](https://drive.google.com/uc?id=0B5KMwLlGuvAgSGZtNExIMEdfT00)
+![flying machine](https://drive.google.com/uc?id=0B5KMwLlGuvAgWTJka25nVnI5dFE)  
           
 ####Example 1:
 
@@ -77,7 +76,33 @@ In this level, we start in a city and we can see people walking on the street (E
 ![MINE](https://drive.google.com/uc?id=0B7JazfhllvycTGE1MW5WX19HdTA)
 ![MINE](https://drive.google.com/uc?id=0B7JazfhllvycWjV5OEh1YVZxVms)
 
-###Level 4: Sea
+
+###Level 4: Forest
+
+During all this level we will be flying over a forest, in the beginning of the level we will only see trees and enemies, but when we advance more we will find a enemy base. There are workers walking on the base (Example 2) and we can see the stage one of the boss. We can see specific structures and enemies like enemy ships with bee form or the final boss that seems like a very big insect (Example 0), and we also can see some general enemies and structures (Example 1). And the background:
+
+![background forest](https://drive.google.com/uc?id=0B7JazfhllvycdlpCRUplMVlzem8)
+
+####Example 0:
+
+![boss1forest](https://drive.google.com/uc?id=0B5KMwLlGuvAgTDJmendUWER3YkE)
+![boss2forest](https://drive.google.com/uc?id=0B5KMwLlGuvAgcmd6ZThORzdYdXM)
+![bee](https://drive.google.com/uc?id=0B5KMwLlGuvAgY05NSlFBV1l6cG8)
+
+####Example 1:
+
+![baloon](https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE)
+![drone2](https://drive.google.com/uc?id=0B5KMwLlGuvAgQU54bWNfZG91MUU)
+![maquinachunga](https://drive.google.com/uc?id=0B5KMwLlGuvAgUzNaWUpSYUwtX2c)
+![maquinachunga2](https://drive.google.com/uc?id=0B4g7PPNTP7AvZ0pOdEQ5Wm96UkU)
+![maquinachunga3](https://drive.google.com/uc?id=0B5KMwLlGuvAgYkhTWndUdHltSnc)
+####Example 2:
+
+
+![mineworker/forest](https://drive.google.com/uc?id=0B822cAZrlZ8rYXk4ZXRXeC1kZEU)
+
+
+###Level 5: Sea
 
 This level starts on a beach, as we advance we will find enemies like small boats with turrets and other fighting structures. All the structures are metallic and we will always see the sea background in the borders. There are so many exclusive structures at this level, in general, have marine thematic(Example 0). The elements used in other levels are (Example 1), and in this level, we won’t find any worker or passenger. The background is:
 
@@ -101,7 +126,7 @@ This level starts on a beach, as we advance we will find enemies like small boat
 ![MINE](https://drive.google.com/uc?id=0B7JazfhllvycTGE1MW5WX19HdTA)
 ![MINE](https://drive.google.com/uc?id=0B7JazfhllvycWjV5OEh1YVZxVms)
 
-###Level 5: Temple ruin
+###Level 6: Temple ruin
 
 This level starts in a temple, we can see a lot of pillars with cannons on the top.The floor is brown and all the level will have similar colours, excepting enemy ships. When we advance, the floor becomes more black and we fight versus the boss. In this level, we can see some exclusive structures (example 0), and the elements used in other levels are (example 1). You can check the background:
 
@@ -115,7 +140,7 @@ This level starts in a temple, we can see a lot of pillars with cannons on the t
 
 
 
-###Level 6: Dragon temple
+###Level 7: Dragon temple
 
 In this level we also start in a temple, level 6 is very similar to level 5, they have the same palette of colours and both get darker when the level advance. But in this temple we will find more enemy structures following an old/futuristic art style, it reminds to magic rune thematic used in games like Zelda(Example 0). You can check the background 
 
@@ -127,7 +152,7 @@ In this level we also start in a temple, level 6 is very similar to level 5, the
 ![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8rSXFkU2JuWE1kU28)
                                                                  
 
-###Level 7: Final level
+###Level 8: Final level
 
 The final level, we are going to fight versus Atler, the final boss of the game. This level is also in a temple, it follows the general art style. There are some exclusive structures (Example 0), and the elements used in other levels are (Example 1). At the end of the level, we will find Gin (final boss) and he will be on a platform floating in lava. In general, aggressive colours to give the sensation of danger. You can see the background:
 
