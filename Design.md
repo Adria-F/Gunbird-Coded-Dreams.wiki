@@ -48,7 +48,7 @@ There are five possible maps to start randomly. We have called them: Mine, City,
 
 We have chosen the enemy's name to be as descriptive as possible  
 To analyse enemy's hit points we used Marion with the shot level 1.  
-As said in gameplay part, bosses suicide after some time(40 seconds), so it is impossible for us to check their hit points with a shot at level 1 due to their high hp.   
+As said in gameplay part, bosses suicide after some time(40 seconds), so it is impossible for us to check the hit points of some bosses in ruins map with a shot at level 1 due to their high hp. We set their hit points as Unknown. 
 We have organized enemies in tables for each map although some of them are repeated.
 ####Mine Map
 | Image  | Name | Hit points | Points | Also appears in |
@@ -129,13 +129,13 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTzdFd2N6Vk9BbGc" height="215" width="150">|Atler Statue|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRWNqcWxlOXVBanM" height="275" width="150">|Circular Pillar|18|800|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRFlGei11Mmo5QjQ" height="150" width="150">|Antiaircraft v.11|10|1000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLTFwMjFIMDItTG8" height="150" width="150">|Claude Updated Robot|?|5000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvT01LbXRLRTF1a3c" height="150" width="150">|Ace Updated Robot|?|5000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avd1BBMVlUUW9ENms" height="140" width="150">|Rouge Updated Robot|?|5000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLTFwMjFIMDItTG8" height="150" width="150">|Claude Updated Robot|Unknown|5000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvT01LbXRLRTF1a3c" height="150" width="150">|Ace Updated Robot|Unknown|5000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avd1BBMVlUUW9ENms" height="140" width="150">|Rouge Updated Robot|Unknown|5000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWHBjWTlmSmdHOU0" height="250" width="150">|Rogue Missile|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0JaSXcwQ2hGQjQ" height="150" width="150">|Ruins 1 Boss Stage 1|?|10000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNUdNWktCSU9xSTA" height="160" width="150">|Ruins 1 Boss Small Clone|?|7000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM" height="150" width="150">|Ruins 1 Boss Stage 2|?|10000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0JaSXcwQ2hGQjQ" height="150" width="150">|Ruins 1 Boss Stage 1|Unknown|10000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNUdNWktCSU9xSTA" height="160" width="150">|Ruins 1 Boss Small Clone|Unknown|7000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM" height="150" width="150">|Ruins 1 Boss Stage 2|Unknown|10000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN0dJcFh2TlJuM2s" height="150" width="150">|Ruins 1 Boss Projectile|20|500|
 ####Ruins 2 Map
 | Image  | Name | Hit points | Points |
@@ -148,17 +148,17 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUzF6U19BYkZuQ2M" height="275" width="150">|Fire Skull|137|8000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvVlRMaVRUNjJRMnc" height="150" width="150">|Egg|10|800|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRS1ReWpKS0plSGc" height="150" width="150">|Antiaricraft v.13|12|800|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZE5iSHhlZjlFR3c" height="150" width="150">|Dragon Head|?|5200|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUGpEVFQzUGI4MG8" height="150" width="150">|Ruins 2 Boss Stage 1 (Fish Form)|?|7900|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZE5iSHhlZjlFR3c" height="150" width="150">|Dragon Head|Unknown|5200|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUGpEVFQzUGI4MG8" height="150" width="150">|Ruins 2 Boss Stage 1 (Fish Form)|Unknown|7900|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDFyX25PUEtIZm8" height="150" width="150">|Fish Projectiles|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcDNPRUJ2QnM5TnM" height="150" width="150">|Ruins 2 Boss Stage 1 (Sphere Form)|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcDNPRUJ2QnM5TnM" height="150" width="150">|Ruins 2 Boss Stage 1 (Sphere Form)|Unknown|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvX1ZuV1drSFVfRE0" height="150" width="150">|Sphere Projectile|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR0hSWlVPR3lxS2c" height="150" width="150">|Ruins 2 Boss Stage 1 (Eye Form)|?|10000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTnFZUkhoVjdwbE0" height="150" width="150">|Ruins 2 Boss Stage 1 (Armor Form)|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaHJyVkNCc1Z4NXc" height="200" width="150">|Ruins 2 Boss Stage 2 (Skull Form)|?|6000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR0hSWlVPR3lxS2c" height="150" width="150">|Ruins 2 Boss Stage 1 (Eye Form)|Unknown|10000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTnFZUkhoVjdwbE0" height="150" width="150">|Ruins 2 Boss Stage 1 (Armor Form)|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaHJyVkNCc1Z4NXc" height="200" width="150">|Ruins 2 Boss Stage 2 (Skull Form)|Unknown|6000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOUpYTXBvUmtGM2M" height="150" width="150">|Skull Projectiles|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS3d0VTVULWoxRlU" height="150" width="150">|Ruins 2 Boss Stage 2 (Tanookie Form)|?|12000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOHJuWkI4OWtTdjQ" height="150" width="150">|Ruins 2 Boss Stage 3|?|10000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS3d0VTVULWoxRlU" height="150" width="150">|Ruins 2 Boss Stage 2 (Tanookie Form)|Unknown|12000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOHJuWkI4OWtTdjQ" height="150" width="150">|Ruins 2 Boss Stage 3|Unknown|10000|
 
 ####Ruins 3 Map
 | Image  | Name | Hit points | Points |
@@ -167,15 +167,15 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbUJNYmR4SmFpQ1k" height="150" width="150">|Statue|78|2000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQ0w2OWVlck0yQ3M" height="150" width="150">|Frisbee|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTWRIRFVmcVZZU28" height="150" width="150">|Ruins 3 Boss Stage 1|60|5000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avb21qMXJJWHJpUkE" height="150" width="150">|Ruins 3 Boss Stage 2|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0lRWUlObGY3TTg" height="100" width="150">|Ruins 3 Boss Stage 3|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLUxSM2NsMUxRR0U" height="150" width="150">|Ruins 3 Boss Stage 4|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZzZweXljY3ZXU1U" height="100" width="150">|Ruins 3 Boss Stage 5|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZ1pabkljYkpDZnc" height="150" width="150">|Pillar Boss|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUlBza0g4WFcxU0E" height="150" width="150">|Atler (Final Boss)|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSmxFb0lSUFA3eEU" height="150" width="150">|Electric Spiked Ball|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUnNxOWQwbDAzSXc" height="250" width="150">|Summoned Pillar|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDVkQzdMVkZSRUU" height="150" width="150">|Fairy|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avb21qMXJJWHJpUkE" height="150" width="150">|Ruins 3 Boss Stage 2|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0lRWUlObGY3TTg" height="100" width="150">|Ruins 3 Boss Stage 3|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLUxSM2NsMUxRR0U" height="150" width="150">|Ruins 3 Boss Stage 4|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZzZweXljY3ZXU1U" height="100" width="150">|Ruins 3 Boss Stage 5|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZ1pabkljYkpDZnc" height="150" width="150">|Pillar Boss|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUlBza0g4WFcxU0E" height="150" width="150">|Atler (Final Boss)|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSmxFb0lSUFA3eEU" height="150" width="150">|Electric Spiked Ball|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUnNxOWQwbDAzSXc" height="250" width="150">|Summoned Pillar|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDVkQzdMVkZSRUU" height="150" width="150">|Fairy|Unknown|?|
 
 ##Items
 |Image|Name|Description|Points|
