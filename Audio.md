@@ -3,7 +3,6 @@
 2. [[Voices|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#voices]]
 3. [[Effects|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#effects]]
 
-
 In order to get the audio we have used the program Bridgem1; this one uses MAME’s rooms to detect audio samples. Nevertheless, concrete arcade games are supported by the software. In this case, the program lets us record music and voices.
 
 To extract music and voices we used FL Studio (a music production program) to edit and optimize uselessly white noise and finally extract to .wav and .ogg format. However, the effects had to be recorded physically from the current game. To get the best quality of it, they were recorded with the computer audio system called Audacity and edit it with FL Studio.
@@ -46,6 +45,7 @@ About the voices, each current character has its own voice sample depending on a
 When starting the game, the first voice sample sounds when introducing coins. 
 - gunbird_101 [VOICE] Coin (Credit Inserted) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhd09Wa2pzMEhGMms) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhNFp4UmRIbDFId28)
 
+###Character selection and restart
 Each character has its own "introduction" when it is selected. Moreover, during gameplay if you are hit, they say it again  when they come back into play.
 - gunbird_102 [VOICE] ASH (Selected - Restart) “Let’s Go!“ [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhTnJoRUtaOE5fbkk) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJha0d4VFl0VjVsNmM)
 - gunbird_103 [VOICE] MARION (Selected - Restart) “Marion hasshin!” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhVXpwWDZaU2pCM3M) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJheEVXYWY0Y0dlYlE)
@@ -54,11 +54,11 @@ Each character has its own "introduction" when it is selected. Moreover, during 
 - gunbird_106 [VOICE] TETSU (Selected - Restart) “Jijii kenzan!” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhT2t1dUQwZS1HS2s) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhc1lPNDVxSDZjZTg)
 
 All characters shoot differently with their normal attacks and special attacks and bombs. This sound pops-out when using one bomb.
-- gunbird_107 [VOICE] ASH (Special Attack - Bomb) Bomber” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJha0FMTUhIbEVHVk0) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhenZVa2NOQ3I2eVU)
-- gunbird_108 [VOICE] MARION (Special Attack - Bomb) “Wind shaver” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhdkpzREpYTTA4UkE) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhSHRkek9TNHZtd1U)
-- gunbird_109 [VOICE] VALNUS (Special Attack - Bomb) “Valnus baster” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhdTliQVNSWDVPMnc) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhZmtHbFdVOXhDcjA)
-- gunbird_110 [VOICE] YUAN-NANG (Special Attack - Bomb) “Bunshiin” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhdkpvTm13WnYtR2s) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhZks5d01XRld5ckk)
-- gunbird_111 [VOICE] TETSU (Special Attack - Bomb) “Kuraiyagare” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhSzF2eExfb1pfOWs) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhWURyQzdNTHZMcVU)
+- gunbird_107 [VOICE] ASH (Bomb Attack) Bomber” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJha0FMTUhIbEVHVk0) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhenZVa2NOQ3I2eVU)
+- gunbird_108 [VOICE] MARION (Bomb Attack) “Wind shaver” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhdkpzREpYTTA4UkE) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhSHRkek9TNHZtd1U)
+- gunbird_109 [VOICE] VALNUS (Bomb Attack) “Valnus baster” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhdTliQVNSWDVPMnc) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhZmtHbFdVOXhDcjA)
+- gunbird_110 [VOICE] YUAN-NANG (Bomb Attack) “Bunshiin” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhdkpvTm13WnYtR2s) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhZks5d01XRld5ckk)
+- gunbird_111 [VOICE] TETSU (Bomb Attack) “Kuraiyagare” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhSzF2eExfb1pfOWs) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhWURyQzdNTHZMcVU)
 
 To improve your attack you have to pick up "power ups". Each character has its sound when collecting one. This audio is repeated until the forth level of power.
 - gunbird_112 [VOICE] ASH (Power Up) “Pawaa appu da” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhS3lZalRVVm9QR0U) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhV0RqajBFdmlwdGc)
@@ -82,11 +82,11 @@ When one fire ball hits the character dies screaming:
 - gunbird_126 [VOICE] TETSU (Is Hit) “Waaa” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhbFNTYk1qOG96a1U) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhaVdjQ200SjROVFU)
 
 In this case, these audios are quite hidden because they only appear when charging the simple attack (maintaining "ctrl" button pressed).
-- gunbird_127 [VOICE] ASH (Charged Attack) “Hassha” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhVllyOHpudGRTV1k) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhaUhMMVYyYnYzZ2M)
-- gunbird_128 [VOICE] MARION (Charged Attack) “Ittekooi” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhZ1hEVVU4X2dxV1k) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhN2pzT2pLWjdRVVU)
-- gunbird_129 [VOICE] VALNUS (Charged Attack) “Roketto paanchi” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhSXNVRWZIUTVZdkU) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhdDZCQ1gyUFVpcE0)
-- gunbird_130 [VOICE] YUAN-NANG (Charged Attack) “Yaa” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhLWd5OUpMTTlCYk0) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhUVd6MHVzMkVoaFU)
-- gunbird_131 [VOICE] TETSU (Charged Attack) “Midareuchi dei!” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhZGZoOWE5dC1Ea3c) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhQnAtN0dDdHhtNlk)
+- gunbird_127 [VOICE] ASH (Special Attack) “Hassha” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhVllyOHpudGRTV1k) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhaUhMMVYyYnYzZ2M)
+- gunbird_128 [VOICE] MARION (Special Attack) “Ittekooi” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhZ1hEVVU4X2dxV1k) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhN2pzT2pLWjdRVVU)
+- gunbird_129 [VOICE] VALNUS (Special Attack) “Roketto paanchi” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhSXNVRWZIUTVZdkU) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhdDZCQ1gyUFVpcE0)
+- gunbird_130 [VOICE] YUAN-NANG (Special Attack) “Yaa” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhLWd5OUpMTTlCYk0) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhUVd6MHVzMkVoaFU)
+- gunbird_131 [VOICE] TETSU (Special Attack) “Midareuchi dei!” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhZGZoOWE5dC1Ea3c) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhQnAtN0dDdHhtNlk)
 
 ##Effects
 Effects, however, weren't detected by the program Bridgem1 so they needed to be recorded manually from the current game. Some of them sound good enough, but others interfere with the background music.
