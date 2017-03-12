@@ -132,14 +132,13 @@ This level starts on a beach, as we advance we will find enemies like small boat
 
 ![bg_sea](https://drive.google.com/uc?id=0B822cAZrlZ8rNWdycWN3bzNfWHM)
 
-
 ####Example 0:
             
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekhqeTR6Z3p6Ulk" width="200">  
-<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgb3hGeTNWRWdFWDA" width="200">
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvenA0WlliZklHN1k" width="200">
 <img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWV8wTVZta2ptRXc" width="200">
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbE5ubGktUUhwR2s" width="200">
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgb3hGeTNWRWdFWDA" width="200">
 
 ####Example 1:
 
