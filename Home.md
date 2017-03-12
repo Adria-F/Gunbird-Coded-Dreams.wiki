@@ -2,9 +2,10 @@
 
 ![logo_codedreams](https://drive.google.com/uc?id=0B5KMwLlGuvAgNkFDdk05VVJXUVk)
 
+##Game 
+
 ![gunbird_logo](http://vignette2.wikia.nocookie.net/logopedia/images/c/ca/Gunbird_Logo_1_a.gif/revision/latest?cb=20140222000741)
 
-##Game 
 Gunbird is the third game released by the game studio Psikyo. It's a shoot 'em up aimed for the arcades machines. The difficulty and the urge to keep playing is one of the main characteristics of the game.
 
 The plot is based off a set of characters that want to recollect all the pieces of a mirror in order to make a wish.
