@@ -13,7 +13,7 @@
   V. [[Castle Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#castle-map]]  
   VI. [[Temple Ruin Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#temple-ruin-map]]  
   VII. [[Dragon Temple Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#dragon-temple-map]]  
-  VIII. [[Atler Temple Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#atler-temple-map]]  
+  VIII. [[Atler's Temple Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#atler's-temple-map]]  
  - [[Items|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#items]]  
 4. [[Gameplay|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#gameplay]]  
 5. [[Controls|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#controls]]
@@ -166,17 +166,17 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS3d0VTVULWoxRlU" height="150" width="150">|Dragon Temple Boss Stage 2 (Tanookie Form)|Unknown|12000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOHJuWkI4OWtTdjQ" height="150" width="150">|Dragon Temple Boss Stage 3|Unknown|10000|
 [[Go Top|Design]]
-####Atler Temple Map
+####Atler's Temple Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvV0kxTlo4Y3BUczg" height="150" width="150">|Spiked Ball|4|500|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbUJNYmR4SmFpQ1k" height="150" width="150">|Statue|78|2000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQ0w2OWVlck0yQ3M" height="150" width="150">|Frisbee|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTWRIRFVmcVZZU28" height="150" width="150">|Atler Temple Boss Stage 1|60|5000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avb21qMXJJWHJpUkE" height="150" width="150">|Atler Temple Boss Stage 2|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0lRWUlObGY3TTg" height="100" width="150">|Atler Temple Boss Stage 3|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLUxSM2NsMUxRR0U" height="150" width="150">|Atler Temple Boss Stage 4|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZzZweXljY3ZXU1U" height="100" width="150">|Atler Temple Boss Stage 5|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTWRIRFVmcVZZU28" height="150" width="150">|Atler's Temple Boss Stage 1|60|5000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avb21qMXJJWHJpUkE" height="150" width="150">|Atler's Temple Boss Stage 2|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0lRWUlObGY3TTg" height="100" width="150">|Atler's Temple Boss Stage 3|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLUxSM2NsMUxRR0U" height="150" width="150">|Atler's Temple Boss Stage 4|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZzZweXljY3ZXU1U" height="100" width="150">|Atler's Temple Boss Stage 5|Unknown|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZ1pabkljYkpDZnc" height="150" width="150">|Pillar Boss|Unknown|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUlBza0g4WFcxU0E" height="150" width="150">|Atler (Final Boss)|Unknown|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSmxFb0lSUFA3eEU" height="150" width="150">|Electric Spiked Ball|Unknown|?|
