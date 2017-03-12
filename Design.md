@@ -110,7 +110,7 @@ We have organized enemies in tables for each map although some of them are repea
 ####Castle Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgZ0VQTWhkUU84RVE" height="190" width="150">|Balloon|20|500|City, Mine, Sea, Forest|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgZ0VQTWhkUU84RVE" height="175" width="150">|Balloon|20|500|City, Mine, Sea, Forest|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZG5qRGhRVGVpaTg" height="175" width="150">|Mobile turret(recolor)|2|500|City, Mine
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRUpuRU9vLTB4WW8" height="100" width="150">|Drone|1|200|City, Mine|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgRGN6cHFDX25NODA" height="150" width="150">|Robot|88|4000|City, Forest|
@@ -174,4 +174,4 @@ The game had cooperative mode so the controls were doubled as seen in the follow
 ![arcade_machine](https://drive.google.com/uc?id=0B8nRV9HPV2xcX3ZrdG1GejRid2c)
 
 
-[[Go Back|Home]]
+[[Return Home|Home]]
