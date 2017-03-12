@@ -81,17 +81,19 @@ In this level, we start in a city and we can see people walking on the street (E
 <img src="https://drive.google.com/uc?id=0B822cAZrlZ8rVlRHSXB1VEI4Wjg" width="200">
 
 ####Example 0:Boss      
-             
-![city7 boss](https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk)
-![antiarcraft2](https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M)
-![citystruc](https://drive.google.com/uc?id=0B4g7PPNTP7AvbjM2aUNfN202TWM)
-![MINE](https://drive.google.com/uc?id=0B5KMwLlGuvAgVUw1R3NtSWpkQ1k)
+
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk" width="200">             
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M" width="200">   
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M" width="200">   
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbjM2aUNfN202TWM" width="200"> 
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgVUw1R3NtSWpkQ1k" width="200"> 
 
 ####Example 1:
 
-![baloon](https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE)
-![drone1](https://drive.google.com/uc?id=0B4g7PPNTP7AvRUpuRU9vLTB4WW8)
-![torpedo](https://drive.google.com/uc?id=0B4g7PPNTP7AvaHBSWTFGa0R0MXc)
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE" width="200"> 
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE" width="200"> 
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRUpuRU9vLTB4WW8" width="200"> 
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaHBSWTFGa0R0MXc" width="200"> 
 
 [[Go Top|Art]]
 
@@ -103,17 +105,18 @@ During all this level we will be flying over a forest, in the beginning of the l
 
 ####Example 0:
 
-![boss1forest](https://drive.google.com/uc?id=0B5KMwLlGuvAgTDJmendUWER3YkE)
-![boss2forest](https://drive.google.com/uc?id=0B5KMwLlGuvAgcmd6ZThORzdYdXM)
-![bee](https://drive.google.com/uc?id=0B5KMwLlGuvAgY05NSlFBV1l6cG8)
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgTDJmendUWER3YkE" width="200"> 
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgcmd6ZThORzdYdXM" width="200"> 
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgY05NSlFBV1l6cG8" width="200"> 
 
 ####Example 1:
 
-![baloon](https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE)
-![drone2](https://drive.google.com/uc?id=0B5KMwLlGuvAgQU54bWNfZG91MUU)
-![maquinachunga](https://drive.google.com/uc?id=0B5KMwLlGuvAgUzNaWUpSYUwtX2c)
-![maquinachunga2](https://drive.google.com/uc?id=0B4g7PPNTP7AvZ0pOdEQ5Wm96UkU)
-![maquinachunga3](https://drive.google.com/uc?id=0B5KMwLlGuvAgYkhTWndUdHltSnc)
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE" width="200"> 
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgQU54bWNfZG91MUU" width="200"> 
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgUzNaWUpSYUwtX2c" width="200"> 
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZ0pOdEQ5Wm96UkU" width="200"> 
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgYkhTWndUdHltSnc" width="200"> 
+
 ####Example 2:
 
 ![mineworker/forest](https://drive.google.com/uc?id=0B822cAZrlZ8rYXk4ZXRXeC1kZEU)
@@ -128,8 +131,9 @@ This level starts on a beach, as we advance we will find enemies like small boat
 
 
 ####Example 0:
-        Boss                   
-![boss1](https://drive.google.com/uc?id=0B4g7PPNTP7AvekhqeTR6Z3p6Ulk)
+        Boss                  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekhqeTR6Z3p6Ulk" width="200">  
+
 ![boss2](https://drive.google.com/uc?id=0B5KMwLlGuvAgb3hGeTNWRWdFWDA)
 ![ship](https://drive.google.com/uc?id=0B4g7PPNTP7AvenA0WlliZklHN1k)
 ![canon](https://drive.google.com/uc?id=0B5KMwLlGuvAgWV8wTVZta2ptRXc)
