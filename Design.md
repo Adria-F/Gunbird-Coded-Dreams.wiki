@@ -53,15 +53,15 @@ We have organized enemies in tables for each map although some of them are repea
 ####Mine Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgLWNCX3Q3UGYwR1k" height="150" width="150">|Balloon|20|500|City, Castle, Sea,Forest|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgM3V0THk2cXJ6d2c" height="175" width="150">|Drone|1|200|City, Castle|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgR3BBOW85X3BfWFE" height="150" width="150">|Falling Drone v.1|1|500|City, Sea|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWTJka25nVnI5dFE" height="140" width="150">|Flying machine|90|5000|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgRmFCSTdBek9sUGc" height="75" width="150">|Tank|52|5000|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSUk5ek0ycWZyaE0" height="175" width="150">|Torpedo|12|200||City, Sea|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgX1lyXzZORlUtYTg" height="175" width="150">|Mobile turret|2|500|City, Castle|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgMjdtaHZVcGs3ZnM" height="150" width="150">|Mine Boss Stage 1|140|8000|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSGZtNExIMEdfT00" height="125" width="150">|Mine Boss Stage 2|469|15000|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgLWNCX3Q3UGYwR1k" width="150">|Balloon|20|500|City, Castle, Sea,Forest|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgM3V0THk2cXJ6d2c" width="150">|Drone|1|200|City, Castle|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgR3BBOW85X3BfWFE" width="150">|Falling Drone v.1|1|500|City, Sea|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWTJka25nVnI5dFE" width="150">|Flying machine|90|5000|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgRmFCSTdBek9sUGc" width="150">|Tank|52|5000|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSUk5ek0ycWZyaE0" width="150">|Torpedo|12|200||City, Sea|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgX1lyXzZORlUtYTg" width="150">|Mobile turret|2|500|City, Castle|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgMjdtaHZVcGs3ZnM" width="150">|Mine Boss Stage 1|140|8000|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSGZtNExIMEdfT00" width="150">|Mine Boss Stage 2|469|15000|-|
 [[Go Top|Design]]
 ####City Map
 | Image  | Name | Hit points | Points | Also appears in |
