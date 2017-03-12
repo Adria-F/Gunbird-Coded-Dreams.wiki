@@ -125,7 +125,7 @@ We have organized enemies in tables for each map although some of them are repea
 ####Ruins 1 Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRDI2bTF6VkY0WjQ" height="200" width="150">|Atler Statue|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRUg4d2NYV1FDY28" height="200" width="150">|Atler Statue|?|?|
 |<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
 |<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
 |<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
