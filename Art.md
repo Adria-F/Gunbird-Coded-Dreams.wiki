@@ -7,7 +7,7 @@ This game is based on a sci-fi art 90’s art style. We can also see futuristic 
 ##Level art
 ###Level 1: Mine
 
-In this level, we start with an oxidised red metallic platform, during all the level we will have the same type of environment. The exclusive structures follow the main art style of the game (Example 0), but the enemy ships are also used in other levels (Example 1). Other elements that we can see are mineworkers (Example 2). You can see the background of the level [here](https://drive.google.com/uc?id=0B7JazfhllvycTGJYUWRzZVVucFE) and [here](https://drive.google.com/open?id=0B5KMwLlGuvAgSlRIQ0hnSmlYUk0)
+In this level, we start with an oxidised red metallic platform, during all the level we will have the same type of environment. The exclusive structures follow the main art style of the game (Example 0), but the enemy ships are also used in other levels (Example 1). Other elements that we can see are mineworkers (Example 2). You can see the background of the level ![bg_mine](https://drive.google.com/uc?id=0B7JazfhllvycTGJYUWRzZVVucFE) and [here](https://drive.google.com/open?id=0B5KMwLlGuvAgSlRIQ0hnSmlYUk0)
 
 ####Example 0:
 
