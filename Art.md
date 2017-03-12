@@ -173,7 +173,7 @@ In this level we also start in a temple, level 6 is very similar to level 5, the
 
 ####Example 0:
 
-<img src="https://drive.google.com/uc?id=0B822cAZrlZ8rZ0RTeTBwU1ZHUHc" width="200">  
+<img src="https://drive.google.com/uc?id=0B822cAZrlZ8rZ0RTeTBwU1ZHUHc" width="1000">  
                                                                   
 [[Go Top|Art]]
 
@@ -184,7 +184,7 @@ The final level, we are going to fight versus Atler, the final boss of the game.
 
 ![bg_fin](https://drive.google.com/uc?id=0B822cAZrlZ8rVTdMeWI0Yy1BNE0)
 
-<img src="https://drive.google.com/uc?id=0B822cAZrlZ8rNExxR21jUURMSFU" width="200">  
+<img src="https://drive.google.com/uc?id=0B822cAZrlZ8rNExxR21jUURMSFU" width="1000">  
 
 ##Sprite Sheets
 ###Characters
