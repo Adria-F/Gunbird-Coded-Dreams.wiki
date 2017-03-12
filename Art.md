@@ -160,7 +160,7 @@ In this level we also start in a temple, level 6 is very similar to level 5, the
 
 ####Example 0:
   
-![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8rSXFkU2JuWE1kU28)
+![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8rZ0RTeTBwU1ZHUHc)
                                                                  
 [[Go Top|Art]]
 
