@@ -157,10 +157,10 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZE5iSHhlZjlFR3c" width="150">|Dragon Head|Unknown|5200|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUGpEVFQzUGI4MG8" width="150">|Dragon Temple Boss Stage 1 (Fish Form)|Unknown|7900|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDFyX25PUEtIZm8" width="150">|Fish Projectiles|Unknown|Unknown|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcDNPRUJ2QnM5TnM" width="150">|Dragon Temple Boss Stage 1 (Sphere Form)|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcDNPRUJ2QnM5TnM" width="150">|Dragon Temple Boss Stage 1 (Sphere Form)|Unknown|Unknown|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvX1ZuV1drSFVfRE0" width="150">|Sphere Projectile|Unknown|Unknown|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR0hSWlVPR3lxS2c" width="150">|Dragon Temple Boss Stage 1 (Eye Form)|Unknown|10000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTnFZUkhoVjdwbE0" idth="150">|Dragon Temple Boss Stage 1 (Armor Form)|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTnFZUkhoVjdwbE0" idth="150">|Dragon Temple Boss Stage 1 (Armor Form)|Unknown|Unknown|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaHJyVkNCc1Z4NXc" width="150">|Dragon Temple Boss Stage 2 (Skull Form)|Unknown|6000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOUpYTXBvUmtGM2M" width="150">|Skull Projectiles|Unknown|Unknown|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS3d0VTVULWoxRlU" width="150">|Dragon Temple Boss Stage 2 (Tanookie Form)|Unknown|12000|
