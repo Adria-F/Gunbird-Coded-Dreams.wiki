@@ -115,7 +115,7 @@ During all this level we will be flying over a forest, in the beginning of the l
 
 This level starts on a beach, as we advance we will find enemies like small boats with turrets and other fighting structures. All the structures are metallic and we will always see the sea background in the borders. There are so many exclusive structures at this level, in general, have marine thematic(Example 0). The elements used in other levels are (Example 1), and in this level, we won’t find any worker or passenger. The background is:
 
-![bg_sea](https://drive.google.com/uc?id=0B822cAZrlZ8rNWdycWN3bzNfWHM)
+<img src="https://drive.google.com/uc?id=0B822cAZrlZ8rNWdycWN3bzNfWHM" width="200">
 
 ####Example 0:
             
@@ -137,8 +137,7 @@ This level starts on a beach, as we advance we will find enemies like small boat
 
 This level starts in a temple, we can see a lot of pillars with cannons on the top.The floor is brown and all the level will have similar colours, excepting enemy ships. When we advance, the floor becomes more black and we fight versus the boss. In this level, we can see some exclusive structures (example 0), you can check the background:
 
-![bg_temple](https://drive.google.com/uc?id=0B822cAZrlZ8rOXJBUE1ndFZGS1U).
-
+<img src="https://drive.google.com/uc?id=0B822cAZrlZ8rOXJBUE1ndFZGS1U" width="200">
 
 ####Example 0:
 
@@ -153,8 +152,7 @@ This level starts in a temple, we can see a lot of pillars with cannons on the t
 
 In this level we also start in a temple, level 6 is very similar to level 5, they have the same palette of colours and both get darker when the level advance. But in this temple we will find more enemy structures following an old/futuristic art style, it reminds to magic rune thematic used in games like Zelda(Example 0). You can check the background 
 
-![bg_dragon](https://drive.google.com/uc?id=0B822cAZrlZ8rOGpTcFBIcF9PT3M)
-
+<img src="https://drive.google.com/uc?id=0B822cAZrlZ8rOGpTcFBIcF9PT3M" width="200">
 
 ####Example 0:
 
