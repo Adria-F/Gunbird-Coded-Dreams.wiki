@@ -1,6 +1,6 @@
 ##Game Analysis
 ###Game Classification
-Gunbird 1 also known as Mobile Light Force released on Steam, is a shoot ‘em up in a subcategory of vertically scrolling shooter game. The modern games that are similar to the shoot ‘em up nowadays are being called bullet hell. Similar games are Raiden, Commando, Ikari Warriors, R-Type or Metal Slug.
+Gunbird 1 also known as Mobile Light Force released on Steam, is a shoot ‘em up in a subcategory of vertically scrolling shooter game. The modern games that are similar to the shoot ‘em up nowadays are being called bullet hell. Similar games are Raiden, Commando, Ikari Warriors or R-Type.
 
 ###Technical Profile
 ####Psikyo 1st Generation Hardware
