@@ -192,14 +192,14 @@ We have organized enemies in tables for each map although some of them are repea
 |![Coin](https://drive.google.com/uc?id=0B4g7PPNTP7AvblhiS2plWFAwTVE)|Coin|Give extra points|200|
 
 ##Gameplay
-Go from area to area, destroying minor enemies, minor bosses, and finally, some interesting major bosses, the map is not infinite the player is in constant movement, enemies would disappear and some bosses would suicide without giving points if the player stays there without hitting them passed 40 seconds. Also if the player is hit by a falling enemy that does not shoot he loses a power-up. When the player has overcome successfully the random levels has to play three levels in the ruins. Initially fights against a ball, an eye, a fish or a soldier, only appears one of them randomly, then the participant fights facing a skull or a tanookie, finally it is counter a dragon.  Each character has a different attack and bombing style of their own. Power-ups happen very quickly. Enemy shots are plentiful, and the environment is target-rich.
+Go from area to area, destroying minor enemies, minor bosses, and finally, some interesting major bosses, the map is not infinite the player is in constant movement, enemies would disappear and some bosses would suicide without giving points if the player stays there without hitting them passed 40 seconds. Also if the player is hit by a falling enemy that does not shoot he loses a power-up. When the player has overcome successfully the random levels has to play three levels in the ruins. Initially fights against a ball, an eye, a fish or a soldier, only appears one of them randomly, then the player fights facing a skull or a tanooki and encounters a dragon at the end.  Each character has a different attack and bombing style of their own. Power-ups happen very quickly. Enemy shots are plentiful, and the environment is target-rich.
 This game offers a selection of five characters to choose from. You may hold down the fire button for a few seconds, after which, a low-grade special attack will be released upon getting off of the button. 
 
 There is a great deal of variety (tradeoffs) between characters. Marion (the young witch) has normal, but weak, forward shots, with homing stars, with a medium spread. Her bomb looks similar to sixteen boomerangs which move out at eight directions (45-degree angles). Her special attack is a concentrated magic blast that moves forward and causes damage until it runs out of energy or leaves the screen. (It is similar to Ash's special attack, except his will fragment upon hitting the first object.) A great 'defensive' player that you can let sit at the bottom of the screen, fire away, and dodge bullets. But she's not all that good against bosses.
 
 <img src="https://drive.google.com/uc?id=0B8nRV9HPV2xccmVEZDY3NHJfblk" width="550">
 
-Valnus has powerful forward shots and a laser that arcs to the sides of the shots. His bomb is lasers going out all four directions, or 90 degrees, but has very poor maneuverability while using it. His special attack is a powerful extension of his hands, able to destroy minor bosses.
+Valnus has powerful forward shots and a laser that arcs to the sides of the shots. His bomb is lasers going out all four directions, or 90 degrees, but has very poor manoeuvrability while using it. His special attack is a powerful extension of his hands, able to destroy minor bosses.
 
 ![Valnus_Shoot](https://drive.google.com/uc?id=0B8nRV9HPV2xcN0xlTTRZemF5SzA)
 
@@ -213,7 +213,7 @@ Finally, Yuan Nang seems to has a balance of concentrated shots, with two outsid
 
 Tetsu and Marion make a great two-player combination for their ability to deal with both a single large boss and a large number of smaller enemies. 
 
-Once the whole game has conquered it restarts with difficulty added and all textures have a color filter over it to distinguish that.
+Once the whole game has conquered it restarts with difficulty added and all textures have a colour filter over it to distinguish that.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/HBxy6UnFpDU" frameborder="0" allowfullscreen></iframe>
 
