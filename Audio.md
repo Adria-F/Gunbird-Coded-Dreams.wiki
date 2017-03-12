@@ -18,7 +18,7 @@
  - [[Explosions|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#explosions]]
  - [[Character Shots|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#character-shots]]
 
-In order to get the audio we have used the program [Bridgem1](http://rbelmont.mameworld.info/?page_id=223); this one uses MAME’s rooms to detect audio samples. Nevertheless, concrete arcade games are supported by the software. In this case, the program lets us record music and voices.
+In order to get the audio we have used the program [BridgeM1](http://rbelmont.mameworld.info/?page_id=223); this one uses MAME’s rooms to detect audio samples. Nevertheless, concrete arcade games are supported by the software. In this case, the program lets us record music and voices.
 
 To extract music and voices we used FL Studio (a music production program) to edit and optimize uselessly white noise and finally extract to .wav and .ogg format. However, the effects had to be recorded physically from the current game. To get the best quality of it, they were recorded with the computer audio system called Audacity and edit it with FL Studio.
 
