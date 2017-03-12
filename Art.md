@@ -38,7 +38,7 @@ In this level, we start with an oxidised red metallic platform, during all the l
 
 This level starts in a river with some grass, when we pass the river, we will fly over a castle until the end. The map won’t have colour or environment changes, we will see a map based on green and blue colours. In this level, we can see that some structures are also used in different levels but have different colours (Example 0). The elements used in other levels are (Example 1), and we will see some soldiers at the beginning of the map (Example 2). You can see the background of the level:
 
-![bg_fort](https://drive.google.com/uc?id=0B822cAZrlZ8rQXctRThsTWJvT2c)
+<img src="https://drive.google.com/uc?id=0B822cAZrlZ8rQXctRThsTWJvT2c" width="200">
 
 ####Example 0: Boss
 
@@ -53,8 +53,7 @@ This level starts in a river with some grass, when we pass the river, we will fl
 ![MINE](https://drive.google.com/uc?id=0B7JazfhllvycTGxCcVlleFlDVW8)
 
 ####Example 2: Soldier
-
-![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8reUd1T1lMQVJ6alk)
+<img src="https://drive.google.com/uc?id=0B822cAZrlZ8reUd1T1lMQVJ6alk" width="200">
 
 [[Go Top|Art]]
 
@@ -62,16 +61,14 @@ This level starts in a river with some grass, when we pass the river, we will fl
 
 In this level, we start in a city and we can see people walking on the street (Example 2). As we keep moving forward, the buildings will have canons. We will leave the city and the enemies will be on a train, the boss is also on a train. Exclusive structures are only canons and guns, placed in trains and buildings (Example 0). The elements used in other levels are (Example 1), and the background:
 
-![bg_city](https://drive.google.com/uc?id=0B822cAZrlZ8rVlRHSXB1VEI4Wjg)
+<img src="https://drive.google.com/uc?id=0B822cAZrlZ8rVlRHSXB1VEI4Wjg" width="200">
 
-####Example 0:
-
-                    Boss                   
+####Example 0:Boss      
+             
 ![MINE](https://drive.google.com/uc?id=0B7JazfhllvycRTViU19JbkdQVEE)
 ![MINE](https://drive.google.com/uc?id=0B7JazfhllvycT3pSVDBlRjR6dFk)
 ![MINE](https://drive.google.com/uc?id=0B7JazfhllvycMDBIQUh6bThSS2s)
 ![MINE](https://drive.google.com/uc?id=0B7JazfhllvycbmRqVG5CWmVQa2M)
-
 
 ####Example 1:
 
@@ -85,7 +82,7 @@ In this level, we start in a city and we can see people walking on the street (E
 
 During all this level we will be flying over a forest, in the beginning of the level we will only see trees and enemies, but when we advance more we will find a enemy base. There are workers walking on the base (Example 2) and we can see the stage one of the boss. We can see specific structures and enemies like enemy ships with bee form or the final boss that seems like a very big insect (Example 0), and we also can see some general enemies and structures (Example 1). And the background:
 
-![background forest](https://drive.google.com/uc?id=0B7JazfhllvycdlpCRUplMVlzem8)
+<img src="https://drive.google.com/uc?id=0B7JazfhllvycdlpCRUplMVlzem8" width="200">
 
 ####Example 0:
 
