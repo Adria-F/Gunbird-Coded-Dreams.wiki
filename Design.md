@@ -6,14 +6,14 @@
  - [[Two-Player Wishes|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#two-player-wishes]]  
 3. [[Level Analysis:|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#level-analysis]]  
  - [[Enemies|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#enemies]]  
-  i. [[Mine Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#mine-map]]  
-  ii. [[City Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#city-map]]  
-  iii. [[Forest Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#forest-map]]  
-  iv. [[Sea Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#sea-map]]  
-  v. [[Castle Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#castle-map]]  
-  vi. [[Ruins 1 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-1-map]]  
-  vii. [[Ruins 2 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-2-map]]  
-  viii. [[Ruins 3 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-3-map]]  
+  I. [[Mine Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#mine-map]]  
+  II. [[City Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#city-map]]  
+  III. [[Forest Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#forest-map]]  
+  IV. [[Sea Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#sea-map]]  
+  V. [[Castle Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#castle-map]]  
+  VI. [[Ruins 1 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-1-map]]  
+  VII. [[Ruins 2 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-2-map]]  
+  VIII. [[Ruins 3 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-3-map]]  
  - [[Items|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#items]]  
 4. [[Gameplay|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#gameplay]]  
 5. [[Controls|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#controls]]
@@ -52,15 +52,15 @@ We have organized enemies in tables for each map although some of them are repea
 ####Mine Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|20|500|City, Castle, Sea,Forest|
-|![drone](https://drive.google.com/uc?id=0B7JazfhllvycSFBvZnd2WTgxbkk)|Drone|1|200|City, Castle|
-|![falling_dronev1](https://drive.google.com/uc?id=0B7JazfhllvycZ0REZlV3ZXNhOWM)|Falling Drone v.1|1|500|City, Sea|
-|![flying_machine](https://drive.google.com/uc?id=0B4g7PPNTP7AvTzF3TkJmdkZyeWM)|Flying machine|?|200|-|
-|![tank](https://drive.google.com/uc?id=0B7JazfhllvycYkhxM0p6dC15ZFk)|Tank|52|5000|-|
-|![torpedo](https://drive.google.com/uc?id=0B7JazfhllvycYzltQ2xySXhHNjA)|Torpedo|12|200||City, Sea|
-|![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)|Mobile turret|2|500|City, Castle|
-|![mineboss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycOFFuU3F2SDRzYkE)|Mine Boss Stage 1|140|8000|-|
-|![mineboss_stage_2]()|Mine Boss Stage 2|Unknown|15000|-|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Balloon|20|500|City, Castle, Sea,Forest|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Drone|1|200|City, Castle|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Falling Drone v.1|1|500|City, Sea|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Flying machine|?|200|-|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Tank|52|5000|-|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Torpedo|12|200||City, Sea|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Mobile turret|2|500|City, Castle|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Mine Boss Stage 1|140|8000|-|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Mine Boss Stage 2|Unknown|15000|-|
 ####City Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
@@ -93,32 +93,33 @@ We have organized enemies in tables for each map although some of them are repea
 ####Sea Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|20|500|City, Castle, Mine, Forest|
-|![torpedo](https://drive.google.com/uc?id=0B7JazfhllvycYzltQ2xySXhHNjA)|Torpedo|12|200|City, Mine|
-|![falling_dronev1](https://drive.google.com/uc?id=0B7JazfhllvycZ0REZlV3ZXNhOWM)|Falling Drone v.1|1|500|City, Mine|
-|![simple_turret](https://drive.google.com/uc?id=0B7JazfhllvycQm5UZW1OdGNsTTA)|Simple turret|?|400|-|
-|![flying_soldier2_armor](https://drive.google.com/uc?id=0B7JazfhllvycTTNNQzRyWUVnR2c)|Flying Soldier 2 Armor|?|5000|-|
-|![ship](https://drive.google.com/uc?id=0B7JazfhllvycbTJUTHMzNzAxaEE)|Ship|?|1000|-|
-|![aquatic-turret](http://vignette4.wikia.nocookie.net/destinypedia/images/b/b9/Unknown_License.png/revision/latest?cb=20130810221651)|Aquatic Turret|?|?|-|
-|![anti_aircraft8](https://drive.google.com/uc?id=0B7JazfhllvycZU91UEJjYnFDREk)|Anti aircraft v.7|?|2000|-|
-|![anti_aircraft9](https://drive.google.com/uc?id=0B7JazfhllvycczlqcE53RzZSRTA)|Anti aircraft v.8|?|2000|-|
-|![sea_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycVjBjWVU0YXVYREE)|Sea Boss Stage 1|?|0|-|
-|![sea_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycaFFuRnlhczV2SFU)|Sea Boss Stage 2|Unknown|10000|-|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Balloon|20|500|City, Castle, Mine, Forest|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Torpedo|12|200|City, Mine|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Falling Drone v.1|1|500|City, Mine|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Simple turret|?|400|-|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Flying Soldier 2 Armor|?|5000|-|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Ship|?|1000|-|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Aquatic Turret|?|?|-|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Anti aircraft v.7|?|2000|-|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Anti aircraft v.8|?|2000|-|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Sea Boss Stage 1|?|0|-|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Sea Boss Stage 2|Unknown|10000|-|
 ####Castle Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|![balloon](https://drive.google.com/uc?id=0B7JazfhllvycR0tjREVIQklycmc)|Balloon|20|500|City, Mine, Sea, Forest|
-|![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)|Mobile turret|2|500|City, Mine
-|![drone](https://drive.google.com/uc?id=0B7JazfhllvycSFBvZnd2WTgxbkk)|Drone|1|200|City, Mine|
-|![armor](https://drive.google.com/uc?id=0B7JazfhllvycRWFqR21iV0pieVE)|Armor|88|4000|City, Forest|
-|![land_armor_soldier1](https://drive.google.com/uc?id=0B7JazfhllvycUTU1SS1PaDdpeUE)|Land Soldier 1 Armor|?|6000|City|
-|![anti_aircraft10](https://drive.google.com/uc?id=0B7JazfhllvycMUlJN2xSZDFGTGc)|Anti aircraft v.1|24|600|City|
-|![anti_aircraft11]( https://drive.google.com/uc?id=0B7Jazfhllvyca3hVRUVTR2R1RTg)|Anti aircraft v.6|20|4000|-|
-![fort_boss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycWGlUU3NFVkdIcDg)|Fort Boss Stage 1|140|0|-|
-|![fort_boss_stage_2](https://drive.google.com/uc?id=0B7JazfhllvycX0tPNjFNaVZNV2c)|Fort Boss Stage 2|Unknown|25000|-|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Balloon|20|500|City, Mine, Sea, Forest|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Mobile turret|2|500|City, Mine
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Drone|1|200|City, Mine|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Armor|88|4000|City, Forest|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Land Soldier 1 Armor|?|6000|City|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Anti aircraft v.1|24|600|City|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Anti aircraft v.6|20|4000|-|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Fort Boss Stage 1|140|0|-|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Fort Boss Stage 2|Unknown|25000|-|
 ####Ruins 1 Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||||
 ####Ruins 2 Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
