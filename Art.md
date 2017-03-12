@@ -187,6 +187,9 @@ The final level, we are going to fight versus Atler, the final boss of the game.
 <img src="https://drive.google.com/uc?id=0B822cAZrlZ8rNExxR21jUURMSFU" width="1000">  
 
 ##Sprite Sheets
+
+[Sprites](https://github.com/Adria-F/Gunbird-Coded-Dreams/tree/master/Sprite%20Sheets)
+
 ###Characters
 Ash  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvT1FERk1iNzFyYzQ">  
