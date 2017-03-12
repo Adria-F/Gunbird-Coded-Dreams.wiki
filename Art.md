@@ -2,7 +2,7 @@
 
 1. [[Mood Analysis|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#mood-analysis]]
 2. [[Level Art|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#level-art]]
- - [[Level 1: Mine|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#level-1:mine]]
+ - [[Level 1: Mine|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#level-1-mine]]
  - [[Level 2: Castle|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#level-2:-castle]]
  - [[Level 3: City|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#level-3:-city]]
  - [[Level 4: Forest|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#level-4:-forest]]
