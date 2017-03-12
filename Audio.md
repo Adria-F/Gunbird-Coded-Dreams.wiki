@@ -12,7 +12,7 @@
  - [[Character Selection|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#character-selection]]
  - [[Impacts|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#impacts]]
  - [[Explosions|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#explosions]]
- - [[Character's Shots|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#character-s-shots]]
+ - [[Character Shots|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#character-shots]]
 
 In order to get the audio we have used the program Bridgem1; this one uses MAME’s rooms to detect audio samples. Nevertheless, concrete arcade games are supported by the software. In this case, the program lets us record music and voices.
 
@@ -129,7 +129,7 @@ Following, each enemy explodes differently depending on their size.
 - gunbird_207 [EFFECT] Medium Explosion [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhX1dfYWRSeVY0U00) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhYUNPdTZpY0lfelk)
 - gunbird_208 [EFFECT] Big Explosion [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhS0JVRGxQYTAtQTA) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhazI2SjNiV0pFSEE)
 
-###Character's Shots
+###Character Shots
 Finally, and one of the most characteristic sounds are each character's shooting sounds. Those varies to two different sample per character, in other words, one sound equates two different weapon improvements.
 - gunbird_209 [EFFECT] ASH (Shots Level 1 & 2) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhMmduT0Y0dk5oSWM) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhd3FoaXBiaW5fZTQ)
 - gunbird_210 [EFFECT] ASH (Shots Level 3 & 4) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhM3Zma0JWMGEyQUU) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhU3RldUNlTDU3RVk)
