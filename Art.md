@@ -133,17 +133,16 @@ This level starts on a beach, as we advance we will find enemies like small boat
 ####Example 0:
         Boss                  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekhqeTR6Z3p6Ulk" width="200">  
-
-![boss2](https://drive.google.com/uc?id=0B5KMwLlGuvAgb3hGeTNWRWdFWDA)
-![ship](https://drive.google.com/uc?id=0B4g7PPNTP7AvenA0WlliZklHN1k)
-![canon](https://drive.google.com/uc?id=0B5KMwLlGuvAgWV8wTVZta2ptRXc)
-![acuatic turret](https://drive.google.com/uc?id=0B4g7PPNTP7AvbE5ubGktUUhwR2s)
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgb3hGeTNWRWdFWDA" width="200">
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvenA0WlliZklHN1k" width="200">
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWV8wTVZta2ptRXc" width="200">
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbE5ubGktUUhwR2s" width="200">
 
 ####Example 1:
 
-![baloon](https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE)
-![drone2](https://drive.google.com/uc?id=0B5KMwLlGuvAgQU54bWNfZG91MUU)
-![turretblue](https://drive.google.com/uc?id=0B4g7PPNTP7AvSG13VUFYdFE4Y2M)
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE" width="200">  
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgQU54bWNfZG91MUU" width="200">  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSG13VUFYdFE4Y2M" width="200">  
 
 [[Go Top|Art]]
 
@@ -156,12 +155,11 @@ This level starts in a temple, we can see a lot of pillars with cannons on the t
 
 ####Example 0:
 
-                       Boss                   
-![boss1](https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM)
-![boss2](https://drive.google.com/uc?id=0B4g7PPNTP7AvY0JaSXcwQ2hGQjQ)
-![pilar1](https://drive.google.com/uc?id=0B4g7PPNTP7AvRWNqcWxlOXVBanM)
-![rougemissile](https://drive.google.com/uc?id=0B4g7PPNTP7AvWHBjWTlmSmdHOU0)
-
+                       Boss 
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM" width="200">  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0JaSXcwQ2hGQjQ" width="200">                  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRWNqcWxlOXVBanM" width="200">  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWHBjWTlmSmdHOU0" width="200">  
 
 [[Go Top|Art]]
 
@@ -173,9 +171,9 @@ In this level we also start in a temple, level 6 is very similar to level 5, the
 
 
 ####Example 0:
-  
-![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8rZ0RTeTBwU1ZHUHc)
-                                                                 
+
+<img src="https://drive.google.com/uc?id=0B822cAZrlZ8rZ0RTeTBwU1ZHUHc" width="200">  
+                                                                  
 [[Go Top|Art]]
 
 ###Level 8: Atler's Temple
@@ -185,7 +183,7 @@ The final level, we are going to fight versus Atler, the final boss of the game.
 
 ![bg_fin](https://drive.google.com/uc?id=0B822cAZrlZ8rVTdMeWI0Yy1BNE0)
 
-![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8rNExxR21jUURMSFU)
+<img src="https://drive.google.com/uc?id=0B822cAZrlZ8rNExxR21jUURMSFU" width="200">  
 
 ##Sprite Sheets
 ###Characters
