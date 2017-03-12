@@ -77,7 +77,7 @@ We have organized enemies in tables for each map although some of them are repea
 |![anti_aircraft5](https://drive.google.com/uc?id=0B4g7PPNTP7AvbjM2aUNfN202TWM)|Anti aircraft v.5|?|?|-|
 |![anti_aircraft6](https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M)|Anti aircraft v.6|?|?|-|
 |![the-trump-robots](https://drive.google.com/uc?id=0B4g7PPNTP7AvcEtwTzUwai0xQ0k)|The Trump Robots|?|6000 each|-|
-|![city_boss]<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk" height="100" width="100" >|City Boss|Unknown|10000|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk" height="100" width="100" >|City Boss|Unknown|10000|-|
 ####Forest Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
