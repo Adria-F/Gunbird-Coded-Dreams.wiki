@@ -84,7 +84,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE" height="175" width="150">|Balloon|20|500|City, Mine, Sea, Castle|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgQU54bWNfZG91MUU" height="200" width="150">)|Falling Drone v.2|1|500|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgY05NSlFBV1l6cG8" height="150" width="150">|Fly|4|200|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgN2x1OENVUlpHcGM" height="200" width="150">|Anti aircraft v.7|16|400|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgN2x1OENVUlpHcGM" height="210" width="150">|Anti aircraft v.7|16|400|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgUzNaWUpSYUwtX2c" height="150" width="150">|Flying Claude Robot|?|5000|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgYkhTWndUdHltSnc" height="160" width="150">|Land Rogue Robot|?|6000|City|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSXpua1lMRVZ6NEE" height="150" width="150">|Robot|88|4000|City, Castle|
