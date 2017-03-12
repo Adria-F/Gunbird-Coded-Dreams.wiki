@@ -1,6 +1,6 @@
 #Gunbird Wiki
 
-![logo_codedreams](https://drive.google.com/uc?id=0B7JazfhllvyccHRBNDJWUW1LS28)
+![logo_codedreams](https://drive.google.com/uc?id=0B5KMwLlGuvAgV3B2MWZUWTlUeEk)
 
 ![gunbird_logo](http://vignette2.wikia.nocookie.net/logopedia/images/c/ca/Gunbird_Logo_1_a.gif/revision/latest?cb=20140222000741)
 
