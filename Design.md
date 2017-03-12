@@ -174,7 +174,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZ1pabkljYkpDZnc" height="150" width="150">|Pillar Boss|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUlBza0g4WFcxU0E" height="150" width="150">|Atler (Final Boss)|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSmxFb0lSUFA3eEU" height="150" width="150">|Electric Spiked Ball|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUnNxOWQwbDAzSXc" height="200" width="150">|Summoned Pillar|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUnNxOWQwbDAzSXc" height="250" width="150">|Summoned Pillar|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDVkQzdMVkZSRUU" height="150" width="150">|Fairy|?|?|
 
 ##Items
