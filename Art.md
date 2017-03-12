@@ -26,10 +26,10 @@ In this level, we start with an oxidised red metallic platform, during all the l
 ####Example 0: Boss
 <img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgMjdtaHZVcGs3ZnM" width="200">
 
-####Example 1: Ship
+####Example 1:
 <img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWTJka25nVnI5dFE" height = "187" width="200">
 
-####Example 2: Mineworker
+####Example 2:
 
 ![mineworker/forest](https://drive.google.com/uc?id=0B822cAZrlZ8rYXk4ZXRXeC1kZEU)
 
@@ -51,11 +51,12 @@ This level starts in a river with some grass, when we pass the river, we will fl
 
 ####Example 1:
 
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycTGE1MW5WX19HdTA)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycWjV5OEh1YVZxVms)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycTGxCcVlleFlDVW8)
+![baloon](https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE)
+![drone1](https://drive.google.com/uc?id=0B4g7PPNTP7AvRUpuRU9vLTB4WW8)
+![maquinararaveix](https://drive.google.com/uc?id=0B5KMwLlGuvAgYWVzQkVUV3JPaG8)
 
 ####Example 2: Soldier
+
 <img src="https://drive.google.com/uc?id=0B822cAZrlZ8reUd1T1lMQVJ6alk" width="200">
 
 [[Go Top|Art]]
