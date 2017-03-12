@@ -141,7 +141,7 @@ We have organized enemies in tables for each map although some of them are repea
 | ------------- | ------------- | ------------- | ------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMklVcW1rRHVWdDA" height="130" width="150">|Antiaircraft v.12|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUXFMTFpUM0k2QVU" height="300" width="150">|Pillar|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvYWV6QkU1dllqaEE" height="150" width="150">|Pillar Trio|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvYWV6QkU1dllqaEE" height="200" width="150">|Pillar Trio|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvREdDYm5XUkY1dHM" height="300" width="150">|Pillar v.2|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvanFkTVdzMWZNR0E" height="125" width="150">|Coffin|?|?|
 |<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
