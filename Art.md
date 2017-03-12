@@ -27,7 +27,7 @@ In this level, we start with an oxidised red metallic platform, during all the l
 <img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgMjdtaHZVcGs3ZnM" width="200">
 
 ####Example 1:
-<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWTJka25nVnI5dFE" height = "187" width="200">
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWTJka25nVnI5dFE" width="200">
 
 ####Example 2:
 
@@ -42,11 +42,15 @@ This level starts in a river with some grass, when we pass the river, we will fl
 <img src="https://drive.google.com/uc?id=0B822cAZrlZ8rQXctRThsTWJvT2c" width="200">
 
 ####Example 0: Boss
-
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWGkxSW5Hd3E5cUE" width="200">
 ![boss1](https://drive.google.com/uc?id=0B5KMwLlGuvAgWGkxSW5Hd3E5cUE)
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgOV9CMG1JWjJWUG8" width="200">
 ![boss2](https://drive.google.com/uc?id=0B5KMwLlGuvAgOV9CMG1JWjJWUG8)
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZG5qRGhRVGVpaTg" width="200">
 ![recolored](https://drive.google.com/uc?id=0B4g7PPNTP7AvZG5qRGhRVGVpaTg)
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZV93LVNLSTZqR2M>
 ![antiaircraft](https://drive.google.com/uc?id=0B4g7PPNTP7AvZV93LVNLSTZqR2M)
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgUkkwaXhqRG9Sbnc>
 ![antiaircraft](https://drive.google.com/uc?id=0B5KMwLlGuvAgUkkwaXhqRG9Sbnc)
 
 ####Example 1:
