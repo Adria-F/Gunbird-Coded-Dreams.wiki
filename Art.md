@@ -171,7 +171,7 @@ The final level, we are going to fight versus Atler, the final boss of the game.
 
 ![bg_fin](https://drive.google.com/uc?id=0B822cAZrlZ8rVTdMeWI0Yy1BNE0)
 
-![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8rYmpmUG5kYVBlRlk)
+![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8rNExxR21jUURMSFU)
 
                                                                                                                                    
 [[Return Home|Home]] | [[Next|Audio]]
