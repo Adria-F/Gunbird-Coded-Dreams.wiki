@@ -35,7 +35,7 @@ In this level, we start with an oxidised red metallic platform, during all the l
 
 This level starts in a river with some grass, when we pass the river, we will fly over a castle until the end. The map won’t have colour or environment changes, we will see a map based on green and blue colours. In this level, we can see that some structures are also used in different levels but have different colours (Example 0). The elements used in other levels are (Example 1), and we will see some soldiers at the beginning of the map (Example 2). You can see the background of the level:
 
-![bg_fort](https://drive.google.com/open?id=0B822cAZrlZ8rQXctRThsTWJvT2c).
+![bg_fort](https://drive.google.com/open?id=0B822cAZrlZ8rQXctRThsTWJvT2c)
 
 ####Example 0:
 
@@ -60,7 +60,7 @@ This level starts in a river with some grass, when we pass the river, we will fl
 
 In this level, we start in a city and we can see people walking on the street (Example 2). As we keep moving forward, the buildings will have canons. We will leave the city and the enemies will be on a train, the boss is also on a train. Exclusive structures are only canons and guns, placed in trains and buildings (Example 0). The elements used in other levels are (Example 1), and the background:
 
-![bg_city](https://drive.google.com/open?id=0B822cAZrlZ8rVlRHSXB1VEI4Wjg).
+![bg_city](https://drive.google.com/open?id=0B822cAZrlZ8rVlRHSXB1VEI4Wjg)
 
 ####Example 0:
 
