@@ -115,7 +115,7 @@ In this level we also start in a temple, level 6 is very similar to level 5, the
 
 ###Level 7: Final level
 
-The final level, we are going to fight versus Gin, the final boss of the game. This level is also in a temple, it follows the general art style. There are some exclusive structures (Example 0), and the elements used in other levels are (Example 1). At the end of the level, we will find Gin (final boss) and he will be on a platform floating in lava. In general, aggressive colours to give the sensation of danger. You can see the background [here](https://drive.google.com/open?id=0B822cAZrlZ8rVTdMeWI0Yy1BNE0).
+The final level, we are going to fight versus Atler, the final boss of the game. This level is also in a temple, it follows the general art style. There are some exclusive structures (Example 0), and the elements used in other levels are (Example 1). At the end of the level, we will find Gin (final boss) and he will be on a platform floating in lava. In general, aggressive colours to give the sensation of danger. You can see the background [here](https://drive.google.com/open?id=0B822cAZrlZ8rVTdMeWI0Yy1BNE0).
 
 
 ![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8rYmpmUG5kYVBlRlk)
