@@ -167,4 +167,4 @@ The game had cooperative mode so the controls were doubled as seen in the follow
 ![arcade_machine](https://drive.google.com/uc?id=0B8nRV9HPV2xcX3ZrdG1GejRid2c)
 
 
-[[Go Back|Welcome Page]]
+[[Go Back|Home]]
