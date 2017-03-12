@@ -60,7 +60,7 @@ We have organized enemies in tables for each map although some of them are repea
 |![torpedo](https://drive.google.com/uc?id=0B7JazfhllvycYzltQ2xySXhHNjA)|Torpedo|12|200||City, Sea|
 |![mobile_turret](https://drive.google.com/uc?id=0B7JazfhllvycNFIxV2hIeTIwSzg)|Mobile turret|2|500|City, Castle|
 |![mineboss_stage_1](https://drive.google.com/uc?id=0B7JazfhllvycOFFuU3F2SDRzYkE)|Mine Boss Stage 1|140|8000|-|
-|![mineboss_stage_2](<img src="https://drive.google.com/uc?id=0B822cAZrlZ8rRmlxWXRSd2R6ajQ" height="100" width="100" >)|Mine Boss Stage 2|Unknown|15000|-|
+|![mineboss_stage_2]()|Mine Boss Stage 2|Unknown|15000|-|
 ####City Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
@@ -77,7 +77,7 @@ We have organized enemies in tables for each map although some of them are repea
 |![anti_aircraft5](https://drive.google.com/uc?id=0B4g7PPNTP7AvbjM2aUNfN202TWM)|Anti aircraft v.5|?|?|-|
 |![anti_aircraft6](https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M)|Anti aircraft v.6|?|?|-|
 |![the-trump-robots](https://drive.google.com/uc?id=0B4g7PPNTP7AvcEtwTzUwai0xQ0k)|The Trump Robots|?|6000 each|-|
-|![city_boss](https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk)|City Boss|Unknown|10000|-|
+|![city_boss](<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk" height="100" width="100" >)|City Boss|Unknown|10000|-|
 ####Forest Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
