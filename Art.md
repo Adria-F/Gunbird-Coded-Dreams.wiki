@@ -174,5 +174,218 @@ The final level, we are going to fight versus Atler, the final boss of the game.
 
 ![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8rNExxR21jUURMSFU)
 
+##Sprite Sheets
+###Characters
+Ash  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvT1FERk1iNzFyYzQ”>
+Marion  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN2p0Yzl6U3dZbDQ”>
+Valnus  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTVBKMVB0ek81ck0”>
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSmN3WVpnUjdqME0”>
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avb3JPaGlRM0JYZnc”>
+Yuan Nang  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUWQyS2V2OXR5Ym8”>
+Tetsu  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvYnpqTFIwbTJoNG8”>
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvME5DRDhDRm9OU2M”>
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcFZvcHY2RU1VRVE”>
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOUhnZktEU1VvLTQ”>
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNWZNU0JkYm1RYzA”>
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvelBRQXh5UTRiS2s”>
+
+###User Interface
+Background  
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgUjJzWGM3eGlVcVU”>
+Types  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRDFfOGd3cldkTWc”>
+Photos and names  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvM2YwRmZpeHRaWjQ”>
+Character pick animations  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvV2Ztdkp1bWFDX1k”>
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQTBlczRxRDBPV28”>
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZzYwTXZxZHlsU0k”>
+
+###Items
+Power Up  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWGlaaHdSX2xqOWM”>
+Bomb  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN3dpZmtmdlNsR1E”>
+Mirror  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNXdiOGFfbllib0U”>
+Coin  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRW5oYzZLSThjODg”>
+
+###Enemies
+####General
+Balloon  
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgMmRsbHdVUlBrdHc”>
+Drone  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWVFuMVptZ19wYmc”>
+Falling Drone  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avc3JCRjE3OE5OMkE”>
+Torpedo & Castle Mortar
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvVkQ1aklhWVlMa1k”>
+Mobile Turret  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS0ZwR0w0aGoyVXM”>
+
+####Mine
+Tank  
+<img src=”https://drive.google.com/uc?id=0B4g7PPNTP7AvRU1OdG1MOTNMZGc”>
+Barrel
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNmxWbV9QamRxc28”>
+Disk  
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgUWc2V2lpcmpqa3c”>
+Robot  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZzFQUUN6WHBjYkE”>
+Boss Stage 1  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AveGFQbk81ZHdMaEE”>
+Boss Stage 2  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNm1OVld1bENpUVk”>
+
+####Castle
+Structures  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN1RQdlNCb1Nld0E”>
+Boss Stage 1
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avb3J5cElHSFBuRW8”>
+Boss Stage 2
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avc3RjWEVldUdtUUU”>
+
+####City
+Window Canon
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvdEpUSmFrTi1DREU”>
+Rooftop Two-Canon Turret 
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avd0E1TXZGeVA4NW8”>
+Rooftop  Four-Canon Turret
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWjhNNGhlek00RHM”>
+Humanoide Robot  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaHZsOFJfSEJkMkU”>
+Train Boss  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLVNFck5FU2xtcHc”>
+
+####Forest
+Antiaircraft  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avc1ctSUt0SENRbDA”>
+Bosses
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNUxVbFVmUDRzR3c”>
+Fly 
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0xia05IZ2JQRDQ”>
+Flying Claude Robot  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTFhuTWtHQVRrVVU”>
+Flying Claude Robot-Lookside  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQm80cm9kRXVGM1E”>
+Flying Claude Robot-Raise Arms  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTnZiUkVWVWgxVFU”>
+Land Rogue Robot  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSzhyUHl2NUJDM1E”>
+Shooting Fan  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRnU2UVFBcTZLMGM”>
+
+####Sea
+Simple Turret
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSWExdE1xSzlpbEE”>
+Aquatic Turret
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcjZoZUQ4bGZhcms”>
+Flying Ace Robot
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQVVZLXBhMnFySEE”>
+Ship
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQ2pBczdheEZhcEE”>
+Boss Stage 1
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaDdpNGNVZk5WclU”>
+Boss Stage 2 Appear
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcExOSllhcTdZWHc”>
+Boss Stage 2
+<img src="https://drive.google.com/open?id=0B4g7PPNTP7AvMHhfNFlpNFJfWmM”>
+
+
+
+####Temple Ruin
+Robots  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Ava3NsSjlEZU95VEU”>
+Circular Pillar  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUUpnT3ZTU2kyRXc”>
+Boss Stage 1  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWXFRSjFNUHRUaU0”>
+Boss Small Clone  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvdURxSnhBX0YyOGc”>
+Boss Stage 2  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSkdwS3hFVGVMZU0”>
+
+####Dragon Temple
+Coffin  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNjJYSVJyRXRidkU”>
+Pillar v.2  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTG85c0ZVRktQNEU”>
+Skull Explosion  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcTJTeU9hdGlLMFU”>
+Pillar Trio  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaW9Kb0pvTW1KU1U”>
+Dragon Temple Armor  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTkdzS2tmdnJ6WWM”>
+Egg  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvYVZxMHhZZkYwWVU”>
+Electric 1  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQmhGdllfRG5WOXc”>
+Electric 2  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvVnFSQW56eDU3MUE”>
+Drake Flip  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMF90YW85MUJlOUE”>
+Drake  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMHUwbDhuMGlyQVk”>
+Drake Spawn  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMTdqUUFtOWFHWFk”>
+Drake Explosion  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZkxZYlFkYmJ1Q0E”>
+Boss Fish  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQWtiSGM1WW5hMHM”>
+
+####Atler's Temple
+Spiked Ball
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbWpZdkZacTBqd0k”>
+Boss Robot  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvdVJ3MnJqcTZ4cTQ”>
+Pillar boss  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvVXUwTlVpeks4MG8”>
+Alter  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUmlXMHpfRzNGeGM”>
+
+###OTHERS
+The Trump  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNHNsbDFSNFhfOFE”>
+Mineworker  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvYzZuR3ByNldiWUE”>
+Soldier  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQkRhVjlONEx3RXc”>
+Particles  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOUd4c2RjRjNqWUk”>
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZDA0SWVRZXEwOVE”>
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvM3VwYW1pTGkzaUk”>
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMGJEVXdpNTZzTzg”>
+Ruins  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMkJMYVdmQ2VOUTA”>
+Castle Bridge
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AveHJGLU0xZXRrQk0”>
+
+###Color Palette
+Mine  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZXBFb3ZjRVZoaDA”>
+City  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNVBCVDZfSTRzclk”>
+Forest  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvX2UwU3dFaDNVQUU”>
+Castle  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvVWltWS1NXy1KYTA”>
+Sea  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUlJIYVk1aUxNMGM”>
+Temple Ruin  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avb05BSjdMYWpja0U”>
+Dragon Temple  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvYk03eGppX25GejQ”>
+Atler’s Temple  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWGlSdVAyT1FiOWs”>
+Character Selection  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AveUdBUk52YkhVa0k”>
+Log In Screen  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvYWNSemNBZWpVdmc”>
                                                                                                                                    
 [[Return Home|Home]] | [[Next|Audio]]
