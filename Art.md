@@ -116,20 +116,17 @@ This level starts on a beach, as we advance we will find enemies like small boat
 
 ####Example 0:
         Boss                   
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycaFFuRnlhczV2SFU)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycTTNNQzRyWUVnR2c)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycbTJUTHMzNzAxaEE)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycZU91UEJjYnFDREk)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycVU1DR3BySkMtcVE)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycczlqcE53RzZSRTA)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycQm5UZW1OdGNsTTA)
-
+![boss1](https://drive.google.com/uc?id=0B4g7PPNTP7AvekhqeTR6Z3p6Ulk)
+![boss2](https://drive.google.com/uc?id=0B5KMwLlGuvAgb3hGeTNWRWdFWDA)
+![ship](https://drive.google.com/uc?id=0B4g7PPNTP7AvenA0WlliZklHN1k)
+![canon](https://drive.google.com/uc?id=0B5KMwLlGuvAgWV8wTVZta2ptRXc)
+![acuatic turret](https://drive.google.com/uc?id=0B4g7PPNTP7AvbE5ubGktUUhwR2s)
 
 ####Example 1:
 
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycU3pBUmR0OUNTb0k)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycTGE1MW5WX19HdTA)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycWjV5OEh1YVZxVms)
+![baloon](https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE)
+![drone2](https://drive.google.com/uc?id=0B5KMwLlGuvAgQU54bWNfZG91MUU)
+![turretblue](https://drive.google.com/uc?id=0B4g7PPNTP7AvSG13VUFYdFE4Y2M)
 
 [[Go Top|Art]]
 
