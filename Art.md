@@ -145,9 +145,6 @@ This level starts in a temple, we can see a lot of pillars with cannons on the t
 ![pilar1](https://drive.google.com/uc?id=0B4g7PPNTP7AvRWNqcWxlOXVBanM)
 ![rougemissile](https://drive.google.com/uc?id=0B4g7PPNTP7AvWHBjWTlmSmdHOU0)
 
-####Example 1:
-
-
 
 [[Go Top|Art]]
 
