@@ -212,6 +212,9 @@ Finally, Yuan Nang seems to has a balance of concentrated shots, with two outsid
 <img src="https://drive.google.com/uc?id=0B8nRV9HPV2xca2FFUmVwTUpSRjg" width="275">
 
 Tetsu and Marion make a great two-player combination for their ability to deal with both a single large boss and a large number of smaller enemies.  
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/HBxy6UnFpDU" frameborder="0" allowfullscreen></iframe>
+
 [[Go Top|Design]]
 
 ##Controls:
