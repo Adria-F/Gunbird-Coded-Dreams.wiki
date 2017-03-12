@@ -11,21 +11,6 @@
  - [[Level 7: Dragon Temple|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#level-7-dragon-temple]]  
  - [[Level 8: Atler's Temple|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#level-8-atlers-temple]]  
 3. [[Sprite Sheets|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#sprite-sheets]]  
- - [[Characters|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#characters]]  
- - [[User Intrface|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#user-interface]]  
- - [[Items|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#items]]  
- - [[Enemies|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#enemies]]  
-  I. [[General|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#general]]  
-  II. [[Mine|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#mine]]  
-  III. [[Castle|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#castle]]  
-  IV. [[City|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#city]]  
-  V. [[Forest|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#forest]]  
-  VI. [[Sea|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#sea]]  
-  VII. [[Temple Ruin|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#temple-ruin]]  
-  VIII. [[Dragon Temple|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#dragon-temple]]  
-  IX. [[Atler's Temple|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#atlers-temple]]  
- - [[Others|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#others]]  
- - [[Color Palette|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#color-palette]]
 
 ##Mood Analysis 
 
@@ -186,6 +171,8 @@ The final level, we are going to fight versus Atler, the final boss of the game.
 
 <img src="https://drive.google.com/uc?id=0B822cAZrlZ8rNExxR21jUURMSFU" width="1000">  
 
+##Sprites
 
+To check all the sprites of the game, press [here](https://github.com/Adria-F/Gunbird-Coded-Dreams/tree/master/Sprite%20Sheets).
                                                                                                                                    
 [[Return Home|Home]] | [[Next|Audio]]
