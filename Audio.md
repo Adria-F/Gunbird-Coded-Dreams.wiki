@@ -1,7 +1,7 @@
 ##Index
 1. [[Music|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#music]]
 2. [[Voices|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#voices]]
- - [[Selected - Restart|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#selected - restart]]
+ - [[Selected - Restart|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#selected-restart]]
 3. [[Effects|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#effects]]
 
 In order to get the audio we have used the program Bridgem1; this one uses MAME’s rooms to detect audio samples. Nevertheless, concrete arcade games are supported by the software. In this case, the program lets us record music and voices.
