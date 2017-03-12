@@ -140,4 +140,4 @@ The final level, we are going to fight versus Gin, the final boss of the game. T
 
 
 
-[[Go Back|Welcome Page]]
+[[Go Back|Home]]
