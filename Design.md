@@ -28,6 +28,7 @@
 |![yuan_profile](https://drive.google.com/uc?id=0B1RZt-weSJJhZGJwc1AtX0pCOTA)|Yuan Nang (ヤンニャン): A strong-willed and courageous woman whose character design is highly influenced by that of Sun Wukong from the Chinese classic story Journey to the West, including a cloud-somersault parody, Ruyi Jingu Bang, and the size-changing headband that was used by the monk Xuánzàng. Voiced by Naoko Matsui.
 |![tetsu_profile](https://drive.google.com/uc?id=0B1RZt-weSJJhVzNJWDVaRzlRWWM)|Tetsu (鉄): A strong, white-haired old man of 60 years. He is homosexual in a rather uncloseted manner and rides in a man-powered helicopter.
 |![trump_profile](https://drive.google.com/uc?id=0B1RZt-weSJJhZXNlQnRoVVF3c2s)|The Trump (トランプ): A group of sky pirates consist of Ace (voiced by Jōji Yanami), Claude (voiced by Kazuya Tatekabe), and their female leader Rouge (voiced by Noriko Ohara). They are not playable and serve as the players' rivals in the story.
+|![Alter_profile](https://drive.google.com/uc?id=0B4g7PPNTP7AvUlBza0g4WFcxU0E)|Is the Genie of the mirror shards that the characters obtain. He can grant a wish to the people who can defeat him. He is the Final Boss in the game.
 
 ##Narrative Structure
 
