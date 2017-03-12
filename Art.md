@@ -172,9 +172,9 @@ The final level, we are going to fight versus Atler, the final boss of the game.
 ##Sprite Sheets
 ###Characters
 Ash  
-<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvT1FERk1iNzFyYzQ”>
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvT1FERk1iNzFyYzQ">
 Marion  
-<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN2p0Yzl6U3dZbDQ”>
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN2p0Yzl6U3dZbDQ">
 Valnus  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTVBKMVB0ek81ck0”>
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSmN3WVpnUjdqME0”>
