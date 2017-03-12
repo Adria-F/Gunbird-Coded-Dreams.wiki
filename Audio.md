@@ -1,5 +1,9 @@
 ##Index
 1. [[Music|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#music]]
+ - [[Levels|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#levels]]
+ - [[Stage Clear|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#stage-clear]]
+ - [[Endings|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#endings]]
+ - [[Name Regist|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#name-regist]]
 2. [[Voices|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#voices]]
  - [[Selected - Restart|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#selected---restart]]
  - [[Bomb Attack|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#bomb-attack]]
@@ -19,6 +23,8 @@ In order to get the audio we have used the program Bridgem1; this one uses MAME�
 To extract music and voices we used FL Studio (a music production program) to edit and optimize uselessly white noise and finally extract to .wav and .ogg format. However, the effects had to be recorded physically from the current game. To get the best quality of it, they were recorded with the computer audio system called Audacity and edit it with FL Studio.
 
 ##Music
+
+###Levels
 This track song sounds just at the beginning of the game, including the coin insertion, character selection and also the next level, in this case, the Castle.
 - gunbird_001 [MUSIC] Backstar’s Fortress (Title - Castle) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhallhOE1PbXVMQTA) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhRklpZzQyaHdaSDA)
 
@@ -35,18 +41,21 @@ These music tracks are related to its respective level, and as each of one appea
 - gunbird_011 [MUSIC] High Energy (Boss B) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhVEJmbjBnM0ptY1U) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhN2pvUDVTRTUyZTA) 
 - gunbird_012 [MUSIC] Reborn (Boss C vs Majin) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhcGktblE5NnFqdTQ) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhUE02eHBDMWVCaU0) 
 
-Along the whole game, the Trump challenge you to fight against them, that moment is when their faces appear in the middle of the screen. Is it known as "stage clear" because it is related to the boss encountºer.
+###Stage Clear
+Along the whole game, the Trump challenge you to fight against them, that moment is when their faces appear in the middle of the screen. Is it known as "stage clear" because it is related to the boss encounter.
 - gunbird_013 [MUSIC] Boss Pause (Stage Clear) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhVkJVTF9xdmkySWs) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhR2hMcjVJcXRKRmc)
 
 Here happens the same thing as the previous pause, but the music instead of being more "aggressive" is a victorious one because you have beaten the boss.
 - gunbird_014 [MUSIC] We Did It (Stage Clear) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhb1d4cnRkT3JQOXc) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhVzRQMk5rdzVGX2M)
 
+###Endings
 As we know, Gunbird can have different ends depending on your character selection either if you play alone or coop. These are the four different tracks.
 - gunbird_015 [MUSIC] The Ending of Gunbird A (Ending A) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhRWFDbEFUejFQelE) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhS0FOd2Z6aFNCSkk)
 - gunbird_016 [MUSIC] The Ending of Gunbird B (Ending B) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhR2JCMHBEYjNwdGs) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhRndheFFDczNOTDA)
 - gunbird_017 [MUSIC] The Ending of Gunbird C (Ending C) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhN2JXaUtETHhFd0U) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhcGlQMmtFNVFEcHc)
 - gunbird_018 [MUSIC] The Ending of Gunbird D (Ending D) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJham9xR0lBQXQtUVU) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhX0FOUlBaTnhHeFU)
 
+###Name Regist
 The last music track sounds when you have finished the playing session. 
 - gunbird_019 [MUSIC] Dreamin’ Again (Name Regist) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhaHVSS2d1ZlIwRGM) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhSGk0a19oMU9ScjA)
 
