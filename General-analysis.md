@@ -50,6 +50,8 @@ The game was released on various platforms:
  - North America July 17, 2015
 
 ##Creators
-The original creator of the game is the studio Psikyo. There is a special Edition of gunbird that is included in his sequel Gunbird 2 that was only released on PlayStation 2.
+The original creator of the game is the studio Psikyo. Psikyo is a Japanese studio created in 1992
+
+ There is a special Edition of gunbird that is included in his sequel Gunbird 2 that was only released on PlayStation 2.
 
 [[Go Back|Welcome Page]]
