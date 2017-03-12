@@ -31,7 +31,7 @@ In this level, we start with an oxidised red metallic platform, during all the l
 ![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8rRmlxWXRSd2R6ajQ)
 
 
-###Level 2: Fort
+###Level 2: Castle
 
 This level starts in a river with some grass, when we pass the river, we will fly over a castle until the end. The map won’t have colour or environment changes, we will see a map based on green and blue colours. In this level, we can see that some structures are also used in different levels but have different colours (Example 0). The elements used in other levels are (Example 1), and we will see some soldiers at the beginning of the map (Example 2). You can see the background of the level:
 
