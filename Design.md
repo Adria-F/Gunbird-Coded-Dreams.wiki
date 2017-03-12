@@ -110,8 +110,8 @@ We have organized enemies in tables for each map although some of them are repea
 ####Castle Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgZ0VQTWhkUU84RVE" height="200" width="150">|Balloon|20|500|City, Mine, Sea, Forest|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZG5qRGhRVGVpaTg" height="200" width="150">|Mobile turret(recolor)|2|500|City, Mine
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgZ0VQTWhkUU84RVE" height="190" width="150">|Balloon|20|500|City, Mine, Sea, Forest|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZG5qRGhRVGVpaTg" height="175" width="150">|Mobile turret(recolor)|2|500|City, Mine
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRUpuRU9vLTB4WW8" height="100" width="150">|Drone|1|200|City, Mine|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgRGN6cHFDX25NODA" height="150" width="150">|Robot|88|4000|City, Forest|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgYWVzQkVUV3JPaG8" height="150" width="150">|Land Claude Robot|?|6000|City|
@@ -119,9 +119,9 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgUkkwaXhqRG9Sbnc" height="150" width="150">|Anti aircraft v.2(recolor)|20|4000|-|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekVEMWYxX0ZZSVk" height="175" width="150">|Castle Tower|?|?|-|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvdkRaVkpra3d2X28" height="160" width="150">|Castle Building|?|?|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQy15UnpoR2ZvbTg" height="200" width="150">|Vase|?|?|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWGkxSW5Hd3E5cUE" height="220" width="150">|Fort Boss Stage 1|140|0|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgOV9CMG1JWjJWUG8" height="220" width="150">|Fort Boss Stage 2|Unknown|25000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQy15UnpoR2ZvbTg" height="180" width="150">|Vase|?|?|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWGkxSW5Hd3E5cUE" height="200" width="150">|Fort Boss Stage 1|140|0|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgOV9CMG1JWjJWUG8" height="200" width="150">|Fort Boss Stage 2|Unknown|25000|-|
 ####Ruins 1 Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
