@@ -197,19 +197,19 @@ This game offers a selection of five characters to choose from. You may hold dow
 
 There is a great deal of variety (tradeoffs) between characters. Marion (the young witch) has normal, but weak, forward shots, with homing stars, with a medium spread. Her bomb looks similar to sixteen boomerangs which move out at eight directions (45-degree angles). Her special attack is a concentrated magic blast that moves forward and causes damage until it runs out of energy or leaves the screen. (It is similar to Ash's special attack, except his will fragment upon hitting the first object.) A great 'defensive' player that you can let sit at the bottom of the screen, fire away, and dodge bullets. But she's not all that good against bosses.
 
-![Marion_Ash_Shoots](https://drive.google.com/uc?id=0B8nRV9HPV2xccmVEZDY3NHJfblk)
+<img src="https://drive.google.com/uc?id=0B8nRV9HPV2xccmVEZDY3NHJfblk" width="550">
 
-Valnus has powerful forward shots and a laser that arcs to the sides of the shots. His bomb is lasers going out all four directions, or 90 degrees, but has very poor manoeuvrability while using it. His special attack is a powerful extension of his hands, able to destroy minor bosses.
+Valnus has powerful forward shots and a laser that arcs to the sides of the shots. His bomb is lasers going out all four directions, or 90 degrees, but has very poor maneuverability while using it. His special attack is a powerful extension of his hands, able to destroy minor bosses.
 
 ![Valnus_Shoot](https://drive.google.com/uc?id=0B8nRV9HPV2xcN0xlTTRZemF5SzA)
 
 Tetsu has a very concentrated (low spread) firepower which is excellent against bosses. His special attack is a wimpy missile barrage. His bomb is a fire attack which does widespread damage.
 
-![Tetsu_Shoot](https://drive.google.com/uc?id=0B8nRV9HPV2xcM1RQT0JsaWtoTkE)
+<img src="https://drive.google.com/uc?id=0B8nRV9HPV2xcM1RQT0JsaWtoTkE" width="275">
 
 Finally, Yuan Nang seems to has a balance of concentrated shots, with two outside shots going forward. Her bomb is as good as the fire attack of Tetsu. But his special ability is also pretty weak -- a forward polearm that is nowhere near as powerful as Valnus' hands.
 
-![Yuan_Shoot](https://drive.google.com/uc?id=0B8nRV9HPV2xca2FFUmVwTUpSRjg)
+<img src="https://drive.google.com/uc?id=0B8nRV9HPV2xca2FFUmVwTUpSRjg" width="275">
 
 Tetsu and Marion make a great two-player combination for their ability to deal with both a single large boss and a large number of smaller enemies.  
 [[Go Top|Design]]
@@ -219,11 +219,10 @@ The controls of the game in the arcade machine were: one joystick with eight way
 Button A to fire the normal shot and button B to throw the bomb.
 You could keep pressing A button to charge a special attack and then release to shoot it.
 
-![Controls](https://drive.google.com/uc?id=0B8nRV9HPV2xcMlR0ektfSTA5OVU)
+<img src="https://drive.google.com/uc?id=0B8nRV9HPV2xcMlR0ektfSTA5OVU" width="275">
 
 The game had cooperative mode so the controls were doubled as seen in the following image:
 
-![arcade_machine](https://drive.google.com/uc?id=0B8nRV9HPV2xcX3ZrdG1GejRid2c)
-
+<img src="https://drive.google.com/uc?id=0B8nRV9HPV2xcX3ZrdG1GejRid2c" width="275">
 
 [[Return Home|Home]] | [[Go Back|Audio]] | [[Next|General Analysis]]
