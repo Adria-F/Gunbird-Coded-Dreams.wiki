@@ -79,7 +79,7 @@ In this level, we start in a city and we can see people walking on the street (E
 
 ###Level 4: Sea
 
-This level starts on a beach, as we advance we will find enemies like small boats with turrets and other fighting structures. All the structures are metallic and we will always see the sea background in the borders. There are so many exclusive structures at this level, in general, have marine thematic(Example 0). The elements used in other levels are (Example 1), and in this level, we won’t find any worker or passenger.
+This level starts on a beach, as we advance we will find enemies like small boats with turrets and other fighting structures. All the structures are metallic and we will always see the sea background in the borders. There are so many exclusive structures at this level, in general, have marine thematic(Example 0). The elements used in other levels are (Example 1), and in this level, we won’t find any worker or passenger. The background is:
 
 ![bg_sea](https://drive.google.com/uc?id=0B822cAZrlZ8rNWdycWN3bzNfWHM)
 
