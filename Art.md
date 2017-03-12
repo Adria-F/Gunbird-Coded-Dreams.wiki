@@ -171,7 +171,7 @@ The final level, we are going to fight versus Atler, the final boss of the game.
 
 <img src="https://drive.google.com/uc?id=0B822cAZrlZ8rNExxR21jUURMSFU" width="1000">  
 
-##Sprites
+##Sprite sheets
 
 To check all the sprites of the game, press [here](https://github.com/Adria-F/Gunbird-Coded-Dreams/tree/master/Sprite%20Sheets).
                                                                                                                                    
