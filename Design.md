@@ -125,17 +125,17 @@ We have organized enemies in tables for each map although some of them are repea
 ####Ruins 1 Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcUdCUGk2M1VrcUE" height="215" width="150">|Atler Statue|?|?|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTzdFd2N6Vk9BbGc" height="215" width="150">|Atler Statue|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRWNqcWxlOXVBanM" height="275" width="150">|Circular Pillar|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRFlGei11Mmo5QjQ" height="150" width="150">|Antiaircraft v.11|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLTFwMjFIMDItTG8" height="150" width="150">|Claude Updated Robot|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvT01LbXRLRTF1a3c" height="150" width="150">|Ace Updated Robot|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avd1BBMVlUUW9ENms" height="150" width="150">|Rouge Updated Robot|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWHBjWTlmSmdHOU0" height="150" width="150">|Rogue Missile|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0JaSXcwQ2hGQjQ" height="150" width="150">|Ruins 1 Boss Stage 1|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNUdNWktCSU9xSTA" height="150" width="150">|Ruins 1 Boss Small Clone|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM" height="150" width="150">|Ruins 1 Boss Stage 2|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN0dJcFh2TlJuM2s" height="150" width="150">|Ruins 1 Boss Projectile|?|?|
 ####Ruins 2 Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
