@@ -11,9 +11,9 @@
   III. [[Forest Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#forest-map]]  
   IV. [[Sea Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#sea-map]]  
   V. [[Castle Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#castle-map]]  
-  VI. [[Ruins 1 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-1-map]]  
-  VII. [[Ruins 2 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-2-map]]  
-  VIII. [[Ruins 3 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#ruins-3-map]]  
+  VI. [[Temple Ruin Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#temple-ruin]]  
+  VII. [[Dragon Temple 2 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#dragon-temple]]  
+  VIII. [[Atler Temple 3 Map|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#atler-temple]]  
  - [[Items|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#items]]  
 4. [[Gameplay|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#gameplay]]  
 5. [[Controls|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#controls]]
@@ -42,7 +42,7 @@
 
 ##Level Analysis
 
-There are five possible maps to start randomly. We have called them: Mine, City, Forest, Sea and Castle. Each one has some unique enemies and some enemies that repeat in all maps. After completing the mirror, there are three more levels which are always the same and their enemies are exclusive for that map.
+There are five possible maps to start randomly. We have called them: Mine, City, Forest, Sea and Castle. Each one has some unique enemies and some enemies that repeat in all maps. After completing the mirror, there are three more levels which are always the same and their enemies are exclusive for that map. We have called them: Temple Ruin, Dragon Temple, Final Level.
 
 ###Enemies
 
@@ -128,7 +128,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWGkxSW5Hd3E5cUE" height="200" width="150">|Castle Boss Stage 1|396|0|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgOV9CMG1JWjJWUG8" height="200" width="150">|Fort Boss Stage 2|347|25000|-|
 [[Go Top|Design]]
-####Ruins 1 Map
+####Temple Ruin Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTzdFd2N6Vk9BbGc" height="215" width="150">|Atler Statue|?|?|
@@ -138,12 +138,12 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvT01LbXRLRTF1a3c" height="150" width="150">|Ace Updated Robot|Unknown|5000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avd1BBMVlUUW9ENms" height="140" width="150">|Rouge Updated Robot|Unknown|5000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWHBjWTlmSmdHOU0" height="250" width="150">|Rogue Missile|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0JaSXcwQ2hGQjQ" height="150" width="150">|Ruins 1 Boss Stage 1|Unknown|10000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNUdNWktCSU9xSTA" height="160" width="150">|Ruins 1 Boss Small Clone|Unknown|7000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM" height="150" width="150">|Ruins 1 Boss Stage 2|Unknown|10000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN0dJcFh2TlJuM2s" height="150" width="150">|Ruins 1 Boss Projectile|20|500|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0JaSXcwQ2hGQjQ" height="150" width="150">|Temple Ruin Boss Stage 1|Unknown|10000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNUdNWktCSU9xSTA" height="160" width="150">|Temple Ruin Boss Small Clone|Unknown|7000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM" height="150" width="150">|Temple Ruin Boss Stage 2|Unknown|10000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN0dJcFh2TlJuM2s" height="150" width="150">|Temple Ruin Boss Projectile|20|500|
 [[Go Top|Design]]
-####Ruins 2 Map
+####Dragon Temple Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMklVcW1rRHVWdDA" height="130" width="150">|Antiaircraft v.12|?|?|
@@ -155,28 +155,28 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvVlRMaVRUNjJRMnc" height="150" width="150">|Egg|10|800|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRS1ReWpKS0plSGc" height="150" width="150">|Antiaricraft v.13|12|800|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZE5iSHhlZjlFR3c" height="150" width="150">|Dragon Head|Unknown|5200|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUGpEVFQzUGI4MG8" height="150" width="150">|Ruins 2 Boss Stage 1 (Fish Form)|Unknown|7900|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUGpEVFQzUGI4MG8" height="150" width="150">|Dragon Temple Boss Stage 1 (Fish Form)|Unknown|7900|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDFyX25PUEtIZm8" height="150" width="150">|Fish Projectiles|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcDNPRUJ2QnM5TnM" height="150" width="150">|Ruins 2 Boss Stage 1 (Sphere Form)|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcDNPRUJ2QnM5TnM" height="150" width="150">|Dragon Temple Boss Stage 1 (Sphere Form)|Unknown|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvX1ZuV1drSFVfRE0" height="150" width="150">|Sphere Projectile|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR0hSWlVPR3lxS2c" height="150" width="150">|Ruins 2 Boss Stage 1 (Eye Form)|Unknown|10000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTnFZUkhoVjdwbE0" height="150" width="150">|Ruins 2 Boss Stage 1 (Armor Form)|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaHJyVkNCc1Z4NXc" height="200" width="150">|Ruins 2 Boss Stage 2 (Skull Form)|Unknown|6000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR0hSWlVPR3lxS2c" height="150" width="150">|Dragon Temple Boss Stage 1 (Eye Form)|Unknown|10000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTnFZUkhoVjdwbE0" height="150" width="150">|Dragon Temple Boss Stage 1 (Armor Form)|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaHJyVkNCc1Z4NXc" height="200" width="150">|Dragon Temple Boss Stage 2 (Skull Form)|Unknown|6000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOUpYTXBvUmtGM2M" height="150" width="150">|Skull Projectiles|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS3d0VTVULWoxRlU" height="150" width="150">|Ruins 2 Boss Stage 2 (Tanookie Form)|Unknown|12000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOHJuWkI4OWtTdjQ" height="150" width="150">|Ruins 2 Boss Stage 3|Unknown|10000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS3d0VTVULWoxRlU" height="150" width="150">|Dragon Temple Boss Stage 2 (Tanookie Form)|Unknown|12000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOHJuWkI4OWtTdjQ" height="150" width="150">|Dragon Temple Boss Stage 3|Unknown|10000|
 [[Go Top|Design]]
-####Ruins 3 Map
+####Atler Temple Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvV0kxTlo4Y3BUczg" height="150" width="150">|Spiked Ball|4|500|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbUJNYmR4SmFpQ1k" height="150" width="150">|Statue|78|2000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQ0w2OWVlck0yQ3M" height="150" width="150">|Frisbee|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTWRIRFVmcVZZU28" height="150" width="150">|Ruins 3 Boss Stage 1|60|5000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avb21qMXJJWHJpUkE" height="150" width="150">|Ruins 3 Boss Stage 2|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0lRWUlObGY3TTg" height="100" width="150">|Ruins 3 Boss Stage 3|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLUxSM2NsMUxRR0U" height="150" width="150">|Ruins 3 Boss Stage 4|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZzZweXljY3ZXU1U" height="100" width="150">|Ruins 3 Boss Stage 5|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTWRIRFVmcVZZU28" height="150" width="150">|Atler Temple Boss Stage 1|60|5000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avb21qMXJJWHJpUkE" height="150" width="150">|Atler Temple Boss Stage 2|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0lRWUlObGY3TTg" height="100" width="150">|Atler Temple Boss Stage 3|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLUxSM2NsMUxRR0U" height="150" width="150">|Atler Temple Boss Stage 4|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZzZweXljY3ZXU1U" height="100" width="150">|Atler Temple Boss Stage 5|Unknown|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZ1pabkljYkpDZnc" height="150" width="150">|Pillar Boss|Unknown|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUlBza0g4WFcxU0E" height="150" width="150">|Atler (Final Boss)|Unknown|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSmxFb0lSUFA3eEU" height="150" width="150">|Electric Spiked Ball|Unknown|?|
