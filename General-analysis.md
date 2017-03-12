@@ -50,9 +50,9 @@ The game was released on various platforms:
  - North America July 17, 2015
 
 ##Creators
-The original creator of the game is the studio Psikyo. Psikyo is a Japanese studio created in 1992. The team is formed by the people who worked at Video System, specifically in the Aero Fighters. Their area of expertise is based on arcade games and they became famous in the shooting and Mahjong genre. Psikyo was bought by X-Nauts in 2003. They were also famous for making a second loop games, all their shooting games had that feature. It was more difficult the second time you go through the game. 
-
 ![psikyo](https://drive.google.com/uc?id=0B7JazfhllvycMEx0X0U5MmZBUWM)
+
+The original creator of the game is the studio Psikyo. Psikyo is a Japanese studio created in 1992. The team is formed by the people who worked at Video System, specifically in the Aero Fighters. Their area of expertise is based on arcade games and they became famous in the shooting and Mahjong genre. Psikyo was bought by X-Nauts in 2003. They were also famous for making a second loop games, all their shooting games had that feature. It was more difficult the second time you go through the game. 
 
 The last game they released is G-Taste. It is a seinen, hentai game based on a eroge.
 
