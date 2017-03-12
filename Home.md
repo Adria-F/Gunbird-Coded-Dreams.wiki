@@ -14,11 +14,11 @@ It's a vertical shooter that consists of getting powerups so you can level up yo
 ![gunbird_logo](http://www.hardcoregaming101.net/gunbird/gunbird1-10.png)
 
 ##Index
-1. [[General analysis|General analysis]]
-2. [[Design|Design]]
-3. [[User Interface|User Interface]]
-4. [[Audio|Audio]]
-5. [[Art|Art]]
+1. [[Art|Art]]
+2. [[Audio|Audio]]
+3. [[Design|Design]]
+4. [[General analysis|General analysis]]
+5. [[User Interface|User Interface]]
 
 ##Members and roles
 Adrià Ferrer for the code
