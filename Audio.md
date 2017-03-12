@@ -2,7 +2,7 @@ In order to get the audio we have used the program Bridgem1; this one uses MAME�
 
 To extract music and voices we used FL Studio (a music production program) to edit and optimize uselessly white noise and finally extract to .wav and .ogg format. However, the effects had to be recorded physically from the current game. To get the best quality of it, they were recorded with the computer audio system called Audacity and edit it with FL Studio.
 
-##MUSIC
+##Music
 This track song sounds just at the beginning of the game, including the coin insertion, character selection and also the next level, in this case, the Castle.
 - gunbird_001 [MUSIC] Backstar’s Fortress (Title - Castle) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhallhOE1PbXVMQTA) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhRklpZzQyaHdaSDA)
 
@@ -34,7 +34,7 @@ As we know, Gunbird can have different ends depending on your character selectio
 The last music track sounds when you have finished the playing session. 
 - gunbird_019 [MUSIC] Dreamin’ Again (Name Regist) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhaHVSS2d1ZlIwRGM) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhSGk0a19oMU9ScjA)
 
-##VOICES
+##Voices
 About the voices, each current character has its own voice sample depending on actions. Those are the following:
 
 When starting the game, the first voice sample sounds when introducing coins. 
@@ -82,7 +82,7 @@ In this case, these audios are quite hidden because they only appear when chargi
 - gunbird_130 [VOICE] YUAN-NANG (Charged Attack) “Yaa” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhLWd5OUpMTTlCYk0) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhUVd6MHVzMkVoaFU)
 - gunbird_131 [VOICE] TETSU (Charged Attack) “Midareuchi dei!” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhZGZoOWE5dC1Ea3c) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhQnAtN0dDdHhtNlk)
 
-##EFFECTS
+##Effects
 Effects, however, weren't detected by the program Bridgem1 so they needed to be recorded manually from the current game. Some of them sound good enough, but others interfere with the background music.
 
 Before playing with one character, this is the sound that sounds when moving left-right.
