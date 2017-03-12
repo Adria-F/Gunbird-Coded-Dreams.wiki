@@ -30,7 +30,8 @@ In this level, we start with an oxidised red metallic platform, during all the l
 <img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWTJka25nVnI5dFE" height = "187" width="200">
 
 ####Example 2: Mineworker
-<img src="https://drive.google.com/uc?id=0B822cAZrlZ8rRmlxWXRSd2R6ajQ" height = "275" width="200">
+
+![mineworker/forest](https://drive.google.com/uc?id=0B822cAZrlZ8rYXk4ZXRXeC1kZEU)
 
 [[Go Top|Art]]
 
@@ -42,9 +43,11 @@ This level starts in a river with some grass, when we pass the river, we will fl
 
 ####Example 0: Boss
 
-![boss1](https://drive.google.com/uc?id=0B7JazfhllvycWGlUU3NFVkdIcDg)
-![boss2](https://drive.google.com/uc?id=0B7JazfhllvycX0tPNjFNaVZNV2c)
-![recolored](https://drive.google.com/uc?id=0B7JazfhllvycclA1ckw0TlM5R1E)
+![boss1](https://drive.google.com/uc?id=0B5KMwLlGuvAgWGkxSW5Hd3E5cUE)
+![boss2](https://drive.google.com/uc?id=0B5KMwLlGuvAgOV9CMG1JWjJWUG8)
+![recolored](https://drive.google.com/uc?id=0B4g7PPNTP7AvZG5qRGhRVGVpaTg)
+![antiaircraft](https://drive.google.com/uc?id=0B4g7PPNTP7AvZV93LVNLSTZqR2M)
+![antiaircraft](https://drive.google.com/uc?id=0B5KMwLlGuvAgUkkwaXhqRG9Sbnc)
 
 ####Example 1:
 
