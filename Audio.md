@@ -3,6 +3,10 @@
 2. [[Voices|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#voices]]
  - [[Selected - Restart|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#selected---restart]]
  - [[Bomb Attack|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#bomb-attack]]
+ - [[Power Up|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#power-up]]
+ - [[Limit Power Up|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#limit-power-up]]
+ - [[Is Hit|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#is-hit]]
+ - [[Charged Attack|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#charget-attack]]
 3. [[Effects|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#effects]]
 
 In order to get the audio we have used the program Bridgem1; this one uses MAME’s rooms to detect audio samples. Nevertheless, concrete arcade games are supported by the software. In this case, the program lets us record music and voices.
