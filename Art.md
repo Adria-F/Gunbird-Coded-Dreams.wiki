@@ -76,9 +76,9 @@ In this level, we start in a city and we can see people walking on the street (E
 
 ####Example 1:
 
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycU3pBUmR0OUNTb0k)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycTGE1MW5WX19HdTA)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycWjV5OEh1YVZxVms)
+![baloon](https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE)
+![drone1](https://drive.google.com/uc?id=0B4g7PPNTP7AvRUpuRU9vLTB4WW8)
+![torpedo](https://drive.google.com/uc?id=0B4g7PPNTP7AvaHBSWTFGa0R0MXc)
 
 [[Go Top|Art]]
 
@@ -102,7 +102,6 @@ During all this level we will be flying over a forest, in the beginning of the l
 ![maquinachunga2](https://drive.google.com/uc?id=0B4g7PPNTP7AvZ0pOdEQ5Wm96UkU)
 ![maquinachunga3](https://drive.google.com/uc?id=0B5KMwLlGuvAgYkhTWndUdHltSnc)
 ####Example 2:
-
 
 ![mineworker/forest](https://drive.google.com/uc?id=0B822cAZrlZ8rYXk4ZXRXeC1kZEU)
 
