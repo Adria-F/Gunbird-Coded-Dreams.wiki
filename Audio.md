@@ -7,4 +7,4 @@ You can check each audio section, combining names and file formats here:
 - [[Voices|Audio_Voices]]
 - [[Effects|Audio_Effects]]
 
-[[Go Back|Welcome Page]]
+[[Go Back|Home]]
