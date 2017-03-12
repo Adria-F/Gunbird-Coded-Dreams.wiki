@@ -151,6 +151,4 @@ Finally, and one of the most characteristic sounds are each character's shooting
 - gunbird_217 [EFFECT] TETSU (Shots Level 1 & 2) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhQnVRald2UW1PV2c) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhQ1VJS2VGVzhOLW8)
 - gunbird_218 [EFFECT] TETSU (Shots Level 3 & 4) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhYVM5bVlPM2VfMEk) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhLVp5TFdEbGJLbUE)
 
-[[Go Back|Home]]
-
-[[Next|Design]]
+[[Return Home|Home]] | [[Go Back|Audio]] | [[Next|Design]]
