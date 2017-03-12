@@ -168,9 +168,9 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQ0w2OWVlck0yQ3M" height="150" width="150">|Frisbee|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTWRIRFVmcVZZU28" height="150" width="150">|Ruins 3 Boss Stage 1|60|5000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avb21qMXJJWHJpUkE" height="150" width="150">|Ruins 3 Boss Stage 2|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0lRWUlObGY3TTg" height="115" width="150">|Ruins 3 Boss Stage 3|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0lRWUlObGY3TTg" height="100" width="150">|Ruins 3 Boss Stage 3|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLUxSM2NsMUxRR0U" height="150" width="150">|Ruins 3 Boss Stage 4|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZzZweXljY3ZXU1U" height="115" width="150">|Ruins 3 Boss Stage 5|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZzZweXljY3ZXU1U" height="100" width="150">|Ruins 3 Boss Stage 5|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZ1pabkljYkpDZnc" height="150" width="150">|Pillar Boss|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUlBza0g4WFcxU0E" height="150" width="150">|Atler (Final Boss)|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSmxFb0lSUFA3eEU" height="150" width="150">|Electric Spiked Ball|?|?|
