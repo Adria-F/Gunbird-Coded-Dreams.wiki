@@ -95,7 +95,7 @@ We have organized enemies in tables for each map although some of them are repea
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaDBCX1hwU0wydG8" height="150" width="150">|Balloon|20|500|City, Castle, Mine, Forest|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvdUJ5anhHbEZlZTg" height="175" width="150">|Torpedo|12|200|City, Mine|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvdUJ5anhHbEZlZTg" height="175" width="150">|Torpedo|1|200|City, Mine|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMGwtbWdudU44MXM" height="175" width="150">|Falling Drone v.1|1|500|City, Mine|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSG13VUFYdFE4Y2M" height="150" width="150">|Simple turret|15|400|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgS1M4a1JPbklaVmM" height="150" width="150">|Flying Ace Robot|92|5400|-|
@@ -127,45 +127,46 @@ We have organized enemies in tables for each map although some of them are repea
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTzdFd2N6Vk9BbGc" height="215" width="150">|Atler Statue|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRWNqcWxlOXVBanM" height="275" width="150">|Circular Pillar|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRFlGei11Mmo5QjQ" height="150" width="150">|Antiaircraft v.11|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLTFwMjFIMDItTG8" height="150" width="150">|Claude Updated Robot|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvT01LbXRLRTF1a3c" height="150" width="150">|Ace Updated Robot|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avd1BBMVlUUW9ENms" height="140" width="150">|Rouge Updated Robot|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRWNqcWxlOXVBanM" height="275" width="150">|Circular Pillar|18|800|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRFlGei11Mmo5QjQ" height="150" width="150">|Antiaircraft v.11|10|1000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLTFwMjFIMDItTG8" height="150" width="150">|Claude Updated Robot|?|5000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvT01LbXRLRTF1a3c" height="150" width="150">|Ace Updated Robot|?|5000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avd1BBMVlUUW9ENms" height="140" width="150">|Rouge Updated Robot|?|5000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWHBjWTlmSmdHOU0" height="250" width="150">|Rogue Missile|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0JaSXcwQ2hGQjQ" height="150" width="150">|Ruins 1 Boss Stage 1|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNUdNWktCSU9xSTA" height="160" width="150">|Ruins 1 Boss Small Clone|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM" height="150" width="150">|Ruins 1 Boss Stage 2|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN0dJcFh2TlJuM2s" height="150" width="150">|Ruins 1 Boss Projectile|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0JaSXcwQ2hGQjQ" height="150" width="150">|Ruins 1 Boss Stage 1|?|10000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNUdNWktCSU9xSTA" height="160" width="150">|Ruins 1 Boss Small Clone|?|7000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM" height="150" width="150">|Ruins 1 Boss Stage 2|?|10000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN0dJcFh2TlJuM2s" height="150" width="150">|Ruins 1 Boss Projectile|20|500|
 ####Ruins 2 Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMklVcW1rRHVWdDA" height="130" width="150">|Antiaircraft v.12|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUXFMTFpUM0k2QVU" height="300" width="150">|Pillar|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvYWV6QkU1dllqaEE" height="200" width="150">|Pillar Trio|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvREdDYm5XUkY1dHM" height="300" width="150">|Pillar v.2|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvanFkTVdzMWZNR0E" height="125" width="150">|Coffin|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvVlRMaVRUNjJRMnc" height="150" width="150">|Egg|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRS1ReWpKS0plSGc" height="150" width="150">|Antiaricraft v.13|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZE5iSHhlZjlFR3c" height="150" width="150">|Dragon Head|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUGpEVFQzUGI4MG8" height="150" width="150">|Ruins 2 Boss Stage 1 (Fish Form)|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUXFMTFpUM0k2QVU" height="300" width="150">|Pillar|8|1000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvYWV6QkU1dllqaEE" height="200" width="150">|Pillar Trio|211|2000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvREdDYm5XUkY1dHM" height="300" width="150">|Pillar v.2|33|2000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvanFkTVdzMWZNR0E" height="125" width="150">|Coffin|60|0|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvYXpRUDdVckY2cTA" height="275" width="150">|Fire Skull|137|8000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvVlRMaVRUNjJRMnc" height="150" width="150">|Egg|10|800|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRS1ReWpKS0plSGc" height="150" width="150">|Antiaricraft v.13|12|800|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZE5iSHhlZjlFR3c" height="150" width="150">|Dragon Head|?|5200|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUGpEVFQzUGI4MG8" height="150" width="150">|Ruins 2 Boss Stage 1 (Fish Form)|?|7900|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDFyX25PUEtIZm8" height="150" width="150">|Fish Projectiles|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcDNPRUJ2QnM5TnM" height="150" width="150">|Ruins 2 Boss Stage 1 (Sphere Form)|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvX1ZuV1drSFVfRE0" height="150" width="150">|Sphere Projectile|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR0hSWlVPR3lxS2c" height="150" width="150">|Ruins 2 Boss Stage 1 (Eye Form)|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR0hSWlVPR3lxS2c" height="150" width="150">|Ruins 2 Boss Stage 1 (Eye Form)|?|10000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTnFZUkhoVjdwbE0" height="150" width="150">|Ruins 2 Boss Stage 1 (Armor Form)|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaHJyVkNCc1Z4NXc" height="200" width="150">|Ruins 2 Boss Stage 2 (Skull Form)|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaHJyVkNCc1Z4NXc" height="200" width="150">|Ruins 2 Boss Stage 2 (Skull Form)|?|6000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOUpYTXBvUmtGM2M" height="150" width="150">|Skull Projectiles|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS3d0VTVULWoxRlU" height="150" width="150">|Ruins 2 Boss Stage 2 (Tanookie Form)|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOHJuWkI4OWtTdjQ" height="150" width="150">|Ruins 2 Boss Stage 3|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS3d0VTVULWoxRlU" height="150" width="150">|Ruins 2 Boss Stage 2 (Tanookie Form)|?|12000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOHJuWkI4OWtTdjQ" height="150" width="150">|Ruins 2 Boss Stage 3|?|10000|
 
 ####Ruins 3 Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvV0kxTlo4Y3BUczg" height="150" width="150">|Spiked Ball
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbUJNYmR4SmFpQ1k" height="150" width="150">|Statue|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvV0kxTlo4Y3BUczg" height="150" width="150">|Spiked Ball|4|500|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbUJNYmR4SmFpQ1k" height="150" width="150">|Statue|78|2000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQ0w2OWVlck0yQ3M" height="150" width="150">|Frisbee|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTWRIRFVmcVZZU28" height="150" width="150">|Ruins 3 Boss Stage 1|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTWRIRFVmcVZZU28" height="150" width="150">|Ruins 3 Boss Stage 1|60|5000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avb21qMXJJWHJpUkE" height="150" width="150">|Ruins 3 Boss Stage 2|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0lRWUlObGY3TTg" height="150" width="150">|Ruins 3 Boss Stage 3|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLUxSM2NsMUxRR0U" height="150" width="150">|Ruins 3 Boss Stage 4|?|?|
