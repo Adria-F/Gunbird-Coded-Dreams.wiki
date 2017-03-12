@@ -2,11 +2,6 @@ In order to get the audio we have used the program Bridgem1; this one uses MAMEâ
 
 To extract music and voices we used FL Studio (a music production program) to edit and optimize uselessly white noise and finally extract to .wav and .ogg format. However, the effects had to be recorded physically from the current game. To get the best quality of it, they were recorded with the computer audio system called Audacity and edit it with FL Studio.
 
-You can check each audio section, combining names and file formats here:
-- [[Music|Audio_Music]]
-- [[Voices|Audio_Voices]]
-- [[Effects|Audio_Effects]]
-
 ##MUSIC
 This track song sounds just at the beginning of the game, including the coin insertion, character selection and also the next level, in this case, the Castle.
 - gunbird_001 [MUSIC] Backstarâ€™s Fortress (Title - Castle) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhallhOE1PbXVMQTA) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhRklpZzQyaHdaSDA)
