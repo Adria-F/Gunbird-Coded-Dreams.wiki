@@ -132,7 +132,7 @@ This level starts on a beach, as we advance we will find enemies like small boat
 
 ###Level 6: Temple ruin
 
-This level starts in a temple, we can see a lot of pillars with cannons on the top.The floor is brown and all the level will have similar colours, excepting enemy ships. When we advance, the floor becomes more black and we fight versus the boss. In this level, we can see some exclusive structures (example 0), and the elements used in other levels are (example 1). You can check the background:
+This level starts in a temple, we can see a lot of pillars with cannons on the top.The floor is brown and all the level will have similar colours, excepting enemy ships. When we advance, the floor becomes more black and we fight versus the boss. In this level, we can see some exclusive structures (example 0), you can check the background:
 
 ![bg_temple](https://drive.google.com/uc?id=0B822cAZrlZ8rOXJBUE1ndFZGS1U).
 
@@ -143,8 +143,11 @@ This level starts in a temple, we can see a lot of pillars with cannons on the t
 ![boss1](https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM)
 ![boss2](https://drive.google.com/uc?id=0B4g7PPNTP7AvY0JaSXcwQ2hGQjQ)
 ![pilar1](https://drive.google.com/uc?id=0B4g7PPNTP7AvRWNqcWxlOXVBanM)
-![rougemissile](https://drive.google.com/open?id=0B4g7PPNTP7AvWHBjWTlmSmdHOU0)
+![rougemissile](https://drive.google.com/uc?id=0B4g7PPNTP7AvWHBjWTlmSmdHOU0)
 
+####Example 1:
+
+
 
 [[Go Top|Art]]
 
