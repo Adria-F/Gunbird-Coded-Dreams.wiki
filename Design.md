@@ -130,20 +130,20 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRFlGei11Mmo5QjQ" height="150" width="150">|Antiaircraft v.11|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLTFwMjFIMDItTG8" height="150" width="150">|Claude Updated Robot|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvT01LbXRLRTF1a3c" height="150" width="150">|Ace Updated Robot|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avd1BBMVlUUW9ENms" height="150" width="150">|Rouge Updated Robot|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWHBjWTlmSmdHOU0" height="150" width="150">|Rogue Missile|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avd1BBMVlUUW9ENms" height="140" width="150">|Rouge Updated Robot|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWHBjWTlmSmdHOU0" height="250" width="150">|Rogue Missile|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0JaSXcwQ2hGQjQ" height="150" width="150">|Ruins 1 Boss Stage 1|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNUdNWktCSU9xSTA" height="150" width="150">|Ruins 1 Boss Small Clone|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNUdNWktCSU9xSTA" height="160" width="150">|Ruins 1 Boss Small Clone|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM" height="150" width="150">|Ruins 1 Boss Stage 2|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN0dJcFh2TlJuM2s" height="150" width="150">|Ruins 1 Boss Projectile|?|?|
 ####Ruins 2 Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMklVcW1rRHVWdDA" height="130" width="150">|Antiaircraft v.12|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUXFMTFpUM0k2QVU" height="300" width="150">|Pillar|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvYWV6QkU1dllqaEE" height="150" width="150">|Pillar Trio|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvREdDYm5XUkY1dHM" height="300" width="150">|Pillar v.2|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvanFkTVdzMWZNR0E" height="125" width="150">|Coffin|?|?|
 |<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
 |<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
 |<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
