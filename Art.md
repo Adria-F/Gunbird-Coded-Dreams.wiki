@@ -58,6 +58,7 @@ This level starts in a river with some grass, when we pass the river, we will fl
 <img src="https://drive.google.com/uc?id=0B822cAZrlZ8rQXctRThsTWJvT2c" width="200">
 
 ####Example 0:
+
 <img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWGkxSW5Hd3E5cUE" width="200">
 <img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgOV9CMG1JWjJWUG8" height="264" width="200">
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZG5qRGhRVGVpaTg" height="264" width="200">
@@ -131,7 +132,7 @@ This level starts on a beach, as we advance we will find enemies like small boat
 
 
 ####Example 0:
-        Boss                  
+            
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekhqeTR6Z3p6Ulk" width="200">  
 <img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgb3hGeTNWRWdFWDA" width="200">
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvenA0WlliZklHN1k" width="200">
@@ -155,7 +156,6 @@ This level starts in a temple, we can see a lot of pillars with cannons on the t
 
 ####Example 0:
 
-                       Boss 
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM" width="200">  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0JaSXcwQ2hGQjQ" width="200">                  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRWNqcWxlOXVBanM" width="200">  
