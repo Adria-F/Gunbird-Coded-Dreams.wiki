@@ -58,6 +58,4 @@ The last game they released is G-Taste. It is a seinen, hentai game based on a e
 
 There is a special Edition of gunbird that is included in his sequel Gunbird 2 that was only released on PlayStation 2.
 
-[[Go Back|Home]]
-
-[[Next|User Interface]]
+[[Return Home|Home]] | [[Go Back|Design]] | [[Next|User Interface]]
