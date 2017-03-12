@@ -40,9 +40,11 @@ In this level, we start with an oxidized red metallic platform, during all the l
 <img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSlRIQ0hnSmlYUk0" width="200">
 
 ####Example 0:
+
 <img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgMjdtaHZVcGs3ZnM" width="200">
 
 ####Example 1:
+
 <img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWTJka25nVnI5dFE" width="200">
 
 ####Example 2:
@@ -81,7 +83,7 @@ In this level, we start in a city and we can see people walking on the street (E
 
 <img src="https://drive.google.com/uc?id=0B822cAZrlZ8rVlRHSXB1VEI4Wjg" width="200">
 
-####Example 0:Boss      
+####Example 0:  
 
 <img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk" width="200">             
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M" width="200">   
