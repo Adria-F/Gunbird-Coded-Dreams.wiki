@@ -171,7 +171,7 @@ The final level, we are going to fight versus Atler, the final boss of the game.
 <img src="https://drive.google.com/uc?id=0B822cAZrlZ8rNExxR21jUURMSFU" width="1000">  
 
 ##Sprite sheets
-When ripping the sprites of the current game, we used several programs at the same time; [VirtualDub](http://www.virtualdub.org/) for recording the game frame per frame and following [Paint.Net](http://www.getpaint.net/index.html) for the extraction. In some cases, [Photoshop](http://www.adobe.com/es/products/photoshop.html) was used to align the whole sprite sheets.
+When ripping the sprites of the current game, we used several programs at the same time: [VirtualDub](http://www.virtualdub.org/) for recording the game frame per frame and [Paint.Net](http://www.getpaint.net/index.html) to isolate the sprites. In some cases, [Photoshop](http://www.adobe.com/es/products/photoshop.html) we used photoshop to align the sprites.
 
 To check all the sprites of the game, press [here](https://github.com/Adria-F/Gunbird-Coded-Dreams/tree/master/Sprite%20Sheets).
 
