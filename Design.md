@@ -131,13 +131,13 @@ We have organized enemies in tables for each map although some of them are repea
 ####Temple Ruin Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTzdFd2N6Vk9BbGc" width="150">|Atler Statue|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTzdFd2N6Vk9BbGc" width="150">|Atler Statue|Unknown|Unknown|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRWNqcWxlOXVBanM" width="150">|Circular Pillar|18|800|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRFlGei11Mmo5QjQ" width="150">|Antiaircraft v.11|10|1000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLTFwMjFIMDItTG8" width="150">|Claude Updated Robot|Unknown|5000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvT01LbXRLRTF1a3c" width="150">|Ace Updated Robot|Unknown|5000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avd1BBMVlUUW9ENms" width="150">|Rouge Updated Robot|Unknown|5000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWHBjWTlmSmdHOU0" width="150">|Rogue Missile|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWHBjWTlmSmdHOU0" width="150">|Rogue Missile|Unknown|Unknown|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0JaSXcwQ2hGQjQ" width="150">|Temple Ruin Boss Stage 1|Unknown|10000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNUdNWktCSU9xSTA" width="150">|Temple Ruin Boss Small Clone|Unknown|7000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM" width="150">|Temple Ruin Boss Stage 2|Unknown|10000|
@@ -146,7 +146,7 @@ We have organized enemies in tables for each map although some of them are repea
 ####Dragon Temple Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMklVcW1rRHVWdDA" width="150">|Antiaircraft v.12|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMklVcW1rRHVWdDA" width="150">|Antiaircraft v.12|Unknown|Unknown|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUXFMTFpUM0k2QVU" width="150">|Pillar|8|1000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvYWV6QkU1dllqaEE" width="150">|Pillar Trio|211|2000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvREdDYm5XUkY1dHM" width="150">|Pillar v.2|33|2000|
@@ -156,13 +156,13 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRS1ReWpKS0plSGc" width="150">|Antiaricraft v.13|12|800|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZE5iSHhlZjlFR3c" width="150">|Dragon Head|Unknown|5200|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUGpEVFQzUGI4MG8" width="150">|Dragon Temple Boss Stage 1 (Fish Form)|Unknown|7900|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDFyX25PUEtIZm8" width="150">|Fish Projectiles|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDFyX25PUEtIZm8" width="150">|Fish Projectiles|Unknown|Unknown|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcDNPRUJ2QnM5TnM" width="150">|Dragon Temple Boss Stage 1 (Sphere Form)|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvX1ZuV1drSFVfRE0" width="150">|Sphere Projectile|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvX1ZuV1drSFVfRE0" width="150">|Sphere Projectile|Unknown|Unknown|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR0hSWlVPR3lxS2c" width="150">|Dragon Temple Boss Stage 1 (Eye Form)|Unknown|10000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTnFZUkhoVjdwbE0" idth="150">|Dragon Temple Boss Stage 1 (Armor Form)|Unknown|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaHJyVkNCc1Z4NXc" width="150">|Dragon Temple Boss Stage 2 (Skull Form)|Unknown|6000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOUpYTXBvUmtGM2M" width="150">|Skull Projectiles|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOUpYTXBvUmtGM2M" width="150">|Skull Projectiles|Unknown|Unknown|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS3d0VTVULWoxRlU" width="150">|Dragon Temple Boss Stage 2 (Tanookie Form)|Unknown|12000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOHJuWkI4OWtTdjQ" width="150">|Dragon Temple Boss Stage 3|Unknown|10000|
 [[Go Top|Design]]
@@ -171,17 +171,17 @@ We have organized enemies in tables for each map although some of them are repea
 | ------------- | ------------- | ------------- | ------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvV0kxTlo4Y3BUczg" width="150">|Spiked Ball|4|500|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbUJNYmR4SmFpQ1k" width="150">|Statue|78|2000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQ0w2OWVlck0yQ3M" width="150">|Frisbee|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQ0w2OWVlck0yQ3M" width="150">|Frisbee|Unknown|Unknown|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTWRIRFVmcVZZU28" width="150">|Atler's Temple Boss Stage 1|60|5000|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avb21qMXJJWHJpUkE" width="150">|Atler's Temple Boss Stage 2|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0lRWUlObGY3TTg" width="150">|Atler's Temple Boss Stage 3|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLUxSM2NsMUxRR0U" width="150">|Atler's Temple Boss Stage 4|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZzZweXljY3ZXU1U" width="150">|Atler's Temple Boss Stage 5|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZ1pabkljYkpDZnc" width="150">|Pillar Boss|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUlBza0g4WFcxU0E" width="150">|Atler (Final Boss)|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSmxFb0lSUFA3eEU" width="150">|Electric Spiked Ball|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUnNxOWQwbDAzSXc" width="150">|Summoned Pillar|Unknown|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDVkQzdMVkZSRUU" width="150">|Fairy|Unknown|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avb21qMXJJWHJpUkE" width="150">|Atler's Temple Boss Stage 2|Unknown|Unknown|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0lRWUlObGY3TTg" width="150">|Atler's Temple Boss Stage 3|Unknown|Unknown|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLUxSM2NsMUxRR0U" width="150">|Atler's Temple Boss Stage 4|Unknown|Unknown|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZzZweXljY3ZXU1U" width="150">|Atler's Temple Boss Stage 5|Unknown|Unknown|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZ1pabkljYkpDZnc" width="150">|Pillar Boss|Unknown|Unknown|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUlBza0g4WFcxU0E" width="150">|Atler (Final Boss)|Unknown|Unknown|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSmxFb0lSUFA3eEU" width="150">|Electric Spiked Ball|Unknown|Unknown|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUnNxOWQwbDAzSXc" width="150">|Summoned Pillar|Unknown|Unknown|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDVkQzdMVkZSRUU" width="150">|Fairy|Unknown|Unknown|
 [[Go Top|Design]]
 
 ##Items
