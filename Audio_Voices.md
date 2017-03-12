@@ -3,7 +3,7 @@ About the voices, each current character has its own voice sample depending on a
 When starting the game, the first voice sample sounds when introducing coins. 
 - gunbird_101 [VOICE] Coin (Credit Inserted) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhd09Wa2pzMEhGMms) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhNFp4UmRIbDFId28)
 
-Each character has its own "introduction" when it is selected. Moreover, during gameplay if you are hit, they say again the same phrase when they come back into play.
+Each character has its own "introduction" when it is selected. Moreover, during gameplay if you are hit, they say it again  when they come back into play.
 - gunbird_102 [VOICE] ASH (Selected - Restart) “Let’s Go!“ [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhTnJoRUtaOE5fbkk) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJha0d4VFl0VjVsNmM)
 - gunbird_103 [VOICE] MARION (Selected - Restart) “Marion hasshin!” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhVXpwWDZaU2pCM3M) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJheEVXYWY0Y0dlYlE)
 - gunbird_104 [VOICE] VALNUS (Selected - Restart) “Valnus hasshin!” [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhZWFKYXRjbWpjVUk) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhSFJ2NU9ZQThkRkk)
