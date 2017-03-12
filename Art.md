@@ -226,7 +226,7 @@ Mobile Turret
 
 ####Mine
 Tank  
-<img src=”https://drive.google.com/uc?id=0B4g7PPNTP7AvRU1OdG1MOTNMZGc">  
+<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRU1OdG1MOTNMZGc">  
 Barrel
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNmxWbV9QamRxc28">  
 Disk  
