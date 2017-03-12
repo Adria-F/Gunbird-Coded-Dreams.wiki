@@ -204,7 +204,7 @@ Tetsu
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOUhnZktEU1VvLTQ">  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNWZNU0JkYm1RYzA">  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvelBRQXh5UTRiS2s">  
-
+[[Go Top|Art]]
 ###User Interface
 Background  
 <img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgUjJzWGM3eGlVcVU">  
@@ -216,7 +216,7 @@ Character pick animations
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvV2Ztdkp1bWFDX1k">  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQTBlczRxRDBPV28">  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZzYwTXZxZHlsU0k">  
-
+[[Go Top|Art]]
 ###Items
 Power Up  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWGlaaHdSX2xqOWM">  
@@ -226,7 +226,7 @@ Mirror
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNXdiOGFfbllib0U">  
 Coin  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRW5oYzZLSThjODg">  
-
+[[Go Top|Art]]
 ###Enemies
 ####General
 Balloon  
@@ -239,7 +239,7 @@ Torpedo & Castle Mortar
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvVkQ1aklhWVlMa1k">  
 Mobile Turret  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS0ZwR0w0aGoyVXM">  
-
+[[Go Top|Art]]
 ####Mine
 Tank  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRU1OdG1MOTNMZGc">  
@@ -253,7 +253,7 @@ Boss Stage 1
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AveGFQbk81ZHdMaEE">  
 Boss Stage 2  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNm1OVld1bENpUVk">  
-
+[[Go Top|Art]]
 ####Castle
 Structures  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN1RQdlNCb1Nld0E">  
@@ -261,7 +261,7 @@ Boss Stage 1
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avb3J5cElHSFBuRW8">  
 Boss Stage 2
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avc3RjWEVldUdtUUU">  
-
+[[Go Top|Art]]
 ####City
 Window Canon
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvdEpUSmFrTi1DREU">  
@@ -273,7 +273,7 @@ Humanoide Robot
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaHZsOFJfSEJkMkU">  
 Train Boss  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLVNFck5FU2xtcHc">  
-
+[[Go Top|Art]]
 ####Forest
 Antiaircraft  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avc1ctSUt0SENRbDA">  
@@ -291,7 +291,7 @@ Land Rogue Robot
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSzhyUHl2NUJDM1E">  
 Shooting Fan  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRnU2UVFBcTZLMGM">  
-
+[[Go Top|Art]]
 ####Sea
 Simple Turret
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSWExdE1xSzlpbEE">  
@@ -307,9 +307,7 @@ Boss Stage 2 Appear
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcExOSllhcTdZWHc">  
 Boss Stage 2
 <img src="https://drive.google.com/open?id=0B4g7PPNTP7AvMHhfNFlpNFJfWmM">  
-
-
-
+[[Go Top|Art]]
 ####Temple Ruin
 Robots  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7Ava3NsSjlEZU95VEU">  
@@ -321,7 +319,7 @@ Boss Small Clone
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvdURxSnhBX0YyOGc">  
 Boss Stage 2  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSkdwS3hFVGVMZU0">  
-
+[[Go Top|Art]]
 ####Dragon Temple
 Coffin  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNjJYSVJyRXRidkU">  
@@ -349,7 +347,7 @@ Drake Explosion
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZkxZYlFkYmJ1Q0E">  
 Boss Fish  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQWtiSGM1WW5hMHM">  
-
+[[Go Top|Art]]
 ####Atler's Temple
 Spiked Ball
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbWpZdkZacTBqd0k">  
@@ -359,7 +357,7 @@ Pillar boss
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvVXUwTlVpeks4MG8">  
 Alter  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUmlXMHpfRzNGeGM">  
-
+[[Go Top|Art]]
 ###OTHERS
 The Trump  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNHNsbDFSNFhfOFE">  
@@ -376,7 +374,7 @@ Ruins
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMkJMYVdmQ2VOUTA">  
 Castle Bridge
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AveHJGLU0xZXRrQk0">  
-
+[[Go Top|Art]]
 ###Color Palette
 Mine  
 <img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZXBFb3ZjRVZoaDA">  
