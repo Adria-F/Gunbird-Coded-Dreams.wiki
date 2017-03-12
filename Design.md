@@ -52,15 +52,15 @@ We have organized enemies in tables for each map although some of them are repea
 ####Mine Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Balloon|20|500|City, Castle, Sea,Forest|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Drone|1|200|City, Castle|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Falling Drone v.1|1|500|City, Sea|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Flying machine|?|200|-|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Tank|52|5000|-|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Torpedo|12|200||City, Sea|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Mobile turret|2|500|City, Castle|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Mine Boss Stage 1|140|8000|-|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Mine Boss Stage 2|Unknown|15000|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgLWNCX3Q3UGYwR1k" height="150" width="150">|Balloon|20|500|City, Castle, Sea,Forest|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgM3V0THk2cXJ6d2c" height="175" width="150">|Drone|1|200|City, Castle|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgR3BBOW85X3BfWFE" height="150" width="150">|Falling Drone v.1|1|500|City, Sea|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWTJka25nVnI5dFE" height="140" width="150">|Flying machine|?|200|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgRmFCSTdBek9sUGc" height="75" width="150">|Tank|52|5000|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSUk5ek0ycWZyaE0" height="175" width="150">|Torpedo|12|200||City, Sea|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgX1lyXzZORlUtYTg" height="175" width="150">|Mobile turret|2|500|City, Castle|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgMjdtaHZVcGs3ZnM" height="150" width="150">|Mine Boss Stage 1|140|8000|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSGZtNExIMEdfT00" height="125" width="150">|Mine Boss Stage 2|Unknown|15000|-|
 ####City Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
@@ -77,7 +77,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbjM2aUNfN202TWM" height="150" width="150">|Anti aircraft v.5|?|?|-|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M" height="300" width="150">|Anti aircraft v.6|?|?|-|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcEtwTzUwai0xQ0k" height="300" width="150">|The Trump Robots|?|6000 each|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk" height="150" width="150">|City Boss|Unknown|10000|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk" height="145" width="150">|City Boss|Unknown|10000|-|
 ####Forest Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
@@ -93,17 +93,20 @@ We have organized enemies in tables for each map although some of them are repea
 ####Sea Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Balloon|20|500|City, Castle, Mine, Forest|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Torpedo|12|200|City, Mine|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Falling Drone v.1|1|500|City, Mine|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Simple turret|?|400|-|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Flying Soldier 2 Armor|?|5000|-|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Ship|?|1000|-|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Aquatic Turret|?|?|-|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Anti aircraft v.7|?|2000|-|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Anti aircraft v.8|?|2000|-|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Sea Boss Stage 1|?|0|-|
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">|Sea Boss Stage 2|Unknown|10000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaDBCX1hwU0wydG8" height="150" width="150">|Balloon|20|500|City, Castle, Mine, Forest|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvdUJ5anhHbEZlZTg" height="175" width="150">|Torpedo|12|200|City, Mine|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMGwtbWdudU44MXM" height="175" width="150">|Falling Drone v.1|1|500|City, Mine|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSG13VUFYdFE4Y2M" height="150" width="150">|Simple turret|?|400|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgS1M4a1JPbklaVmM" height="150" width="150">|Flying Ace Robot|?|5000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvenA0WlliZklHN1k" height="200" width="150">|Ship|?|1000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbE5ubGktUUhwR2s" height="135" width="150">|Aquatic Turret|?|?|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWnVFMTJJS1pFcU0" height="160" width="150">|Anti aircraft v.2(recolor)|?|2000|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWV8wTVZta2ptRXc" height="300" width="150">|Anti aircraft v.8|?|2000|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTFp1bnd4QXlaaXc" height="300" width="150">|Anti aircraft v.9|?|?|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTXZGM3FxR0wweFE" height="350" width="150">|Pier Building|?|?|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgVVFyY0loY1p4ZGs" height="70" width="150">|Sea Boss Stage 1.1|?|?|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekhqeTR6Z3p6Ulk" height="70" width="150">|Sea Boss Stage 1.2|?|?|-|
+|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgb3hGeTNWRWdFWDA" height="200" width="150">|Sea Boss Stage 2|Unknown|10000|-|
 ####Castle Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
