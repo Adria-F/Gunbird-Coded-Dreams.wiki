@@ -148,14 +148,14 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvVlRMaVRUNjJRMnc" height="150" width="150">|Egg|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRS1ReWpKS0plSGc" height="150" width="150">|Antiaricraft v.13|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZE5iSHhlZjlFR3c" height="150" width="150">|Dragon Head|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDFyX25PUEtIZm8" height="150" width="150">|Fish Projectiles|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUGpEVFQzUGI4MG8" height="150" width="150">|Ruins 2 Boss Stage 1 (Fish Form)|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvX1ZuV1drSFVfRE0" height="150" width="150">|Sphere Projectile|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDFyX25PUEtIZm8" height="150" width="150">|Fish Projectiles|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcDNPRUJ2QnM5TnM" height="150" width="150">|Ruins 2 Boss Stage 1 (Sphere Form)|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvX1ZuV1drSFVfRE0" height="150" width="150">|Sphere Projectile|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR0hSWlVPR3lxS2c" height="150" width="150">|Ruins 2 Boss Stage 1 (Eye Form)|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTnFZUkhoVjdwbE0" height="150" width="150">|Ruins 2 Boss Stage 1 (Armor Form)|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOUpYTXBvUmtGM2M" height="150" width="150">|Skull Projectiles|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaHJyVkNCc1Z4NXc" height="200" width="150">|Ruins 2 Boss Stage 2 (Skull Form)|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOUpYTXBvUmtGM2M" height="150" width="150">|Skull Projectiles|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS3d0VTVULWoxRlU" height="150" width="150">|Ruins 2 Boss Stage 2 (Tanookie Form)|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOHJuWkI4OWtTdjQ" height="150" width="150">|Ruins 2 Boss Stage 3|?|?|
 
@@ -171,7 +171,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvLUxSM2NsMUxRR0U" height="150" width="150">|Ruins 3 Boss Stage 4|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZzZweXljY3ZXU1U" height="150" width="150">|Ruins 3 Boss Stage 5|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvZ1pabkljYkpDZnc" height="150" width="150">|Pillar Boss|?|?|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUlBza0g4WFcxU0E" height="150" width="150">|Atler|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUlBza0g4WFcxU0E" height="150" width="150">|Atler (Final Boss)|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSmxFb0lSUFA3eEU" height="150" width="150">|Electric Spiked Ball|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUnNxOWQwbDAzSXc" height="200" width="150">|Summoned Pillar|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDVkQzdMVkZSRUU" height="150" width="150">|Fairy|?|?|
