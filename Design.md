@@ -125,13 +125,50 @@ We have organized enemies in tables for each map although some of them are repea
 ####Ruins 1 Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
-|<img src="https://drive.google.com/uc?id=" height="150" width="150">||||
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvRDI2bTF6VkY0WjQ" height="200" width="150">|Atler Statue|?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
 ####Ruins 2 Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
 ####Ruins 3 Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
+|<img src="https://drive.google.com/uc?id=" height="150" width="150">||?|?|
 
 ##Items
 |Image|Name|Description|Points|
