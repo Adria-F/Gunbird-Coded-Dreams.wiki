@@ -1,6 +1,6 @@
 ##Game Analysis
 ###Game Classification
-Gunbird 1 also known as Mobile Light Force released on Steam, is a shoot ‘em up in a subcategory of vertically scrolling shooter game. The modern games that are similar to the shoot ‘em up nowadays are being called bullet hell. The games that are similar to this are Raiden, Commando, Ikari Warriors, R-Type or Metal Slug.
+Gunbird 1 also known as Mobile Light Force released on Steam, is a shoot ‘em up in a subcategory of vertically scrolling shooter game. The modern games that are similar to the shoot ‘em up nowadays are being called bullet hell. Similar games are Raiden, Commando, Ikari Warriors, R-Type or Metal Slug.
 
 ###Technical Profile
 ####Psikyo 1st Generation Hardware
@@ -26,7 +26,7 @@ PIC16C57 [Optional MCU]:
 The original resolution was 224 x 320 pixels(vertical) with 4096 colours with raster graphics at 60 fps.
 
 ###History of the game
-When they ported this game to the Europe and America, they’ve changed the cover so it looked more like the charlie's angels. But the character selection is exactly the same as the original and so is the gameplay. 
+When they ported this game to the Europe and America, they’ve changed the cover so it looked more like the Charlie's Angels. But the character selection is exactly the same as the original and so is the gameplay. 
 
 The game had good reviews from the French magazines and the Meg Force. [Saturn Review](http://download.abandonware.org/magazines/Consoles%20Plus/consoleplus_numero051/Consoles%20%2B%20051%20-%20Page%20095%20%28f%E9vrier%201996%29.jpg)
 
@@ -40,7 +40,7 @@ The game was released on various platforms:
  - Japan December 15, 1995
 - PlayStation
  - Japan December 15, 1995
-- Europe 2002
+ - Europe 2002
  - North America March 19, 2003
 - Yahoo Mobile 
  - 2002
