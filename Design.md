@@ -160,7 +160,7 @@ We have organized enemies in tables for each map although some of them are repea
 | ------------- | ------------- | ------------- | ------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUnNxOWQwbDAzSXc" height="150" width="150">|Summoned Pillar|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbUJNYmR4SmFpQ1k" height="150" width="150">|Statue|?|?|
-|<img src="https://drive.google.com/uc?id=B4g7PPNTP7AvV0kxTlo4Y3BUczg" height="150" width="150">|Spiked Ball|?|?|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvV0kxTlo4Y3BUczg" height="150" width="150">|Spiked Ball|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTWRIRFVmcVZZU28" height="150" width="150">|Ruins 3 Boss Stage 1|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7Avb21qMXJJWHJpUkE" height="150" width="150">|Ruins 3 Boss Stage 2|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvY0lRWUlObGY3TTg" height="150" width="150">|Ruins 3 Boss Stage 3|?|?|
