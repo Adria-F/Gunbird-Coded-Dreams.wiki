@@ -1,9 +1,21 @@
-#ART
-##Mood analysis 
+##Index
+
+1. [[Mood Analysis|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#mood-analysis]]
+2. [[Level Art|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#level-art]]
+ - [[Level 1: Mine|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#level-1:-mine]]
+ - [[Level 2: Castle|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#level-2:-castle]]
+ - [[Level 3: City|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#level-3:-city]]
+ - [[Level 4: Forest|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#level-4:-forest]]
+ - [[Level 5: Sea|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#level-5:-sea]]
+ - [[Level 6: Temple Ruin|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#level-6:-temple-ruin]]
+ - [[Level 7: Dragon Temple|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#level-7:-dragon-temple]]
+ - [[Level 8: Atler's Temple|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Art#level-8:-atlers-temple]]
+
+##Mood Analysis 
 
 This game is based on a sci-fi art 90’s art style. We can also see futuristic things like lasers or lightning bombs, but machines and ships are too different to say that is based on Steampunk style. All the levels have a metallic looking theme, without taking into account bosses and some structures that we will analyse.
 
-##Level art
+##Level Art
 ###Level 1: Mine
 
 In this level, we start with an oxidised red metallic platform, during all the level we will have the same type of environment. The exclusive structures follow the main art style of the game (Example 0), but the enemy ships are also used in other levels (Example 1). Other elements that we can see are mineworkers (Example 2). You can see the background of the level:
