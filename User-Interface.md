@@ -39,5 +39,4 @@ If you finish the game, instead of showing the high scores table it starts the g
 
 ![Highscores](https://drive.google.com/uc?id=0B8nRV9HPV2xcb1FFdG82N2tkcHM)
 
-[[Go Back|Home]]
-
+[[Return Home|Home]] | [[Go Back|General Analysis]]
