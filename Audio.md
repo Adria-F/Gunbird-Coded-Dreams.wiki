@@ -8,6 +8,11 @@
  - [[Is Hit|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#is-hit]]
  - [[Charged Attack|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#charged-attack]]
 3. [[Effects|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#effects]]
+ - [[Collect Items|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#collect-items]]
+ - [[Character Selection|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#character-selection]]
+ - [[Impacts|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#impacts]]
+ - [[Explosions|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#explosions]]
+ - [[Character's Shots|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Audio#character's-shots]]
 
 In order to get the audio we have used the program Bridgem1; this one uses MAME’s rooms to detect audio samples. Nevertheless, concrete arcade games are supported by the software. In this case, the program lets us record music and voices.
 
@@ -102,24 +107,29 @@ In this case, these audios are quite hidden because they only appear when chargi
 ##Effects
 Effects, however, weren't detected by the program Bridgem1 so they needed to be recorded manually from the current game. Some of them sound good enough, but others interfere with the background music.
 
+###Character Selection
 Before playing with one character, this is the sound that sounds when moving left-right.
 - gunbird_201 [EFFECT] Character Selection [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhdzhhX0RTTEpPQlk) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhbklvUDBXSGczbGc)
 
+###Collect Items
 Each item collected during gameplay are coins and bombs. In the case of bullets (power ups) do not because sound because characters talk.
 - gunbird_202 [EFFECT] Collect Coin [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhU3BLcVY2anBUdHM) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhdVVBd2NYX2d6N3M)
 - gunbird_203 [EFFECT] Collect Bomb [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhRE1QY25fbGQ0ZUk) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhYzdUYWZaWF9HRjQ)
 
+###Impacts
 This is the sound that each enemy does when it is hit by our shots.
 - gunbird_204 [EFFECT] Enemy Receives Shoot [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhRnhaOHFwdUxnUmM) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhOEJQX1VmOUphQ0k)
 
 In this case, when our character flies into another enemy sounds a collision effect. This one does not kill you.
 - gunbird_205 [EFFECT] Collide with Objects [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhMXg1RW1fMkVhajg) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhREZzRktWVWVxYU0)
 
+###Explosions
 Following, each enemy explodes differently depending on their size.
 - gunbird_206 [EFFECT] Small Explosion [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhTWRpcmpHRldJRHc) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhdU1DZTlTeW52VUk)
 - gunbird_207 [EFFECT] Medium Explosion [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhX1dfYWRSeVY0U00) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhYUNPdTZpY0lfelk)
 - gunbird_208 [EFFECT] Big Explosion [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhS0JVRGxQYTAtQTA) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhazI2SjNiV0pFSEE)
 
+###Character's Shots
 Finally, and one of the most characteristic sounds are each character's shooting sounds. Those varies to two different sample per character, in other words, one sound equates two different weapon improvements.
 - gunbird_209 [EFFECT] ASH (Shots Level 1 & 2) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhMmduT0Y0dk5oSWM) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhd3FoaXBiaW5fZTQ)
 - gunbird_210 [EFFECT] ASH (Shots Level 3 & 4) [WAV](https://drive.google.com/open?id=0B1RZt-weSJJhM3Zma0JWMGEyQUU) - [OGG](https://drive.google.com/open?id=0B1RZt-weSJJhU3RldUNlTDU3RVk)
