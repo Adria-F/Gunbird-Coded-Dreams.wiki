@@ -36,6 +36,4 @@ Pau Llopart for the Art
 Josep Pi for the Management
 - Github: (https://github.com/joseppi)
 
-[[Go Up|Home]]
-
 [[Next|Art]]
