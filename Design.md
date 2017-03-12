@@ -75,7 +75,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgVUw1R3NtSWpkQ1k" height="150" width="150">|Anti aircraft v.3|12|200|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgblFJa3pRSzd4QkE" height="150" width="150">|Anti aircraft v.4|5|200|-|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbjM2aUNfN202TWM" height="150" width="150">|Anti aircraft v.5|10|200|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M" height="300" width="150">|Anti aircraft v.6||150|1000|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M" height="300" width="150">|Anti aircraft v.6|150|1000|-|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcEtwTzUwai0xQ0k" height="300" width="150">|The Trump Robots|116 each|6000 each|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk" height="145" width="150">|City Boss|300|10000|-|
 ####Forest Map
