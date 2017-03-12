@@ -20,26 +20,17 @@ This game is based on a sci-fi art 90’s art style. We can also see futuristic 
 
 In this level, we start with an oxidised red metallic platform, during all the level we will have the same type of environment. The exclusive structures follow the main art style of the game (Example 0), but the enemy ships are also used in other levels (Example 1). Other elements that we can see are mineworkers (Example 2). You can see the background of the level:
 
-![bg_mine1](https://drive.google.com/uc?id=0B7JazfhllvycTGJYUWRzZVVucFE) 
-![bg_mine2](https://drive.google.com/uc?id=0B5KMwLlGuvAgSlRIQ0hnSmlYUk0)
+<img src="https://drive.google.com/uc?id=0B7JazfhllvycTGJYUWRzZVVucFE" width="200">
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSlRIQ0hnSmlYUk0" width="200">
 
-####Example 0:
+####Example 0: Boss
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgMjdtaHZVcGs3ZnM" width="200">
 
-                        Boss
+####Example 1: Ship
+<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWTJka25nVnI5dFE" height = "187" width="200">
 
-![boss1mine](https://drive.google.com/uc?id=0B5KMwLlGuvAgMjdtaHZVcGs3ZnM)
-![boss2mine](https://drive.google.com/uc?id=0B5KMwLlGuvAgSGZtNExIMEdfT00)
-![flying machine](https://drive.google.com/uc?id=0B5KMwLlGuvAgWTJka25nVnI5dFE)  
-          
-####Example 1:
-
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycU3pBUmR0OUNTb0k)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycTGE1MW5WX19HdTA)
-![MINE](https://drive.google.com/uc?id=0B7JazfhllvycWjV5OEh1YVZxVms)
-
-####Example 2:
-
-![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8rRmlxWXRSd2R6ajQ)
+####Example 2: Mineworker
+<img src="https://drive.google.com/uc?id=0B822cAZrlZ8rRmlxWXRSd2R6ajQ" height = "275" width="200">
 
 [[Go Top|Art]]
 
@@ -49,9 +40,7 @@ This level starts in a river with some grass, when we pass the river, we will fl
 
 ![bg_fort](https://drive.google.com/uc?id=0B822cAZrlZ8rQXctRThsTWJvT2c)
 
-####Example 0:
-
-             Boss                     Changed color structure
+####Example 0: Boss
 
 ![boss1](https://drive.google.com/uc?id=0B7JazfhllvycWGlUU3NFVkdIcDg)
 ![boss2](https://drive.google.com/uc?id=0B7JazfhllvycX0tPNjFNaVZNV2c)
@@ -63,7 +52,7 @@ This level starts in a river with some grass, when we pass the river, we will fl
 ![MINE](https://drive.google.com/uc?id=0B7JazfhllvycWjV5OEh1YVZxVms)
 ![MINE](https://drive.google.com/uc?id=0B7JazfhllvycTGxCcVlleFlDVW8)
 
-####Example 2:
+####Example 2: Soldier
 
 ![MINE](https://drive.google.com/uc?id=0B822cAZrlZ8reUd1T1lMQVJ6alk)
 
