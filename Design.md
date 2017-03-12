@@ -62,6 +62,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgX1lyXzZORlUtYTg" height="175" width="150">|Mobile turret|2|500|City, Castle|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgMjdtaHZVcGs3ZnM" height="150" width="150">|Mine Boss Stage 1|140|8000|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSGZtNExIMEdfT00" height="125" width="150">|Mine Boss Stage 2|469|15000|-|
+[[Go Top|Design]]
 ####City Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
@@ -79,6 +80,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M" height="300" width="150">|Anti aircraft v.6|150|1000|-|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcEtwTzUwai0xQ0k" height="300" width="150">|The Trump Robots|116 each|6000 each|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk" height="145" width="150">|City Boss|300|10000|-|
+[[Go Top|Design]]
 ####Forest Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
@@ -91,6 +93,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSXpua1lMRVZ6NEE" height="150" width="150">|Robot|88|4000|City, Castle|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgTDJmendUWER3YkE" height="150" width="150">|Forest Boss Stage 1|120|4500|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgcmd6ZThORzdYdXM" height="150" width="150">|Forest Boss Stage 2|245|16000|-|
+[[Go Top|Design]]
 ####Sea Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
@@ -108,6 +111,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgVVFyY0loY1p4ZGs" height="70" width="150">|Sea Boss Stage 1.1|165|5000|-|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekhqeTR6Z3p6Ulk" height="70" width="150">|Sea Boss Stage 1.2|275|10000|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgb3hGeTNWRWdFWDA" height="100" width="150">|Sea Boss Stage 2|370|10000|-|
+[[Go Top|Design]]
 ####Castle Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
@@ -123,6 +127,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQy15UnpoR2ZvbTg" height="180" width="150">|Vase|12|0|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWGkxSW5Hd3E5cUE" height="200" width="150">|Castle Boss Stage 1|396|0|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgOV9CMG1JWjJWUG8" height="200" width="150">|Fort Boss Stage 2|347|25000|-|
+[[Go Top|Design]]
 ####Ruins 1 Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
@@ -137,6 +142,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNUdNWktCSU9xSTA" height="160" width="150">|Ruins 1 Boss Small Clone|Unknown|7000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM" height="150" width="150">|Ruins 1 Boss Stage 2|Unknown|10000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN0dJcFh2TlJuM2s" height="150" width="150">|Ruins 1 Boss Projectile|20|500|
+[[Go Top|Design]]
 ####Ruins 2 Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
@@ -159,7 +165,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOUpYTXBvUmtGM2M" height="150" width="150">|Skull Projectiles|?|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS3d0VTVULWoxRlU" height="150" width="150">|Ruins 2 Boss Stage 2 (Tanookie Form)|Unknown|12000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOHJuWkI4OWtTdjQ" height="150" width="150">|Ruins 2 Boss Stage 3|Unknown|10000|
-
+[[Go Top|Design]]
 ####Ruins 3 Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
@@ -176,6 +182,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSmxFb0lSUFA3eEU" height="150" width="150">|Electric Spiked Ball|Unknown|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUnNxOWQwbDAzSXc" height="250" width="150">|Summoned Pillar|Unknown|?|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDVkQzdMVkZSRUU" height="150" width="150">|Fairy|Unknown|?|
+[[Go Top|Design]]
 
 ##Items
 |Image|Name|Description|Points|
@@ -204,7 +211,8 @@ Finally, Yuan Nang seems to has a balance of concentrated shots, with two outsid
 
 ![Yuan_Shoot](https://drive.google.com/uc?id=0B8nRV9HPV2xca2FFUmVwTUpSRjg)
 
-Tetsu and Marion make a great two-player combination for their ability to deal with both a single large boss and a large number of smaller enemies.
+Tetsu and Marion make a great two-player combination for their ability to deal with both a single large boss and a large number of smaller enemies.  
+[[Go Top|Design]]
 
 ##Controls:
 The controls of the game in the arcade machine were: one joystick with eight ways in order to move the character through the screen and two buttons.
@@ -218,4 +226,4 @@ The game had cooperative mode so the controls were doubled as seen in the follow
 ![arcade_machine](https://drive.google.com/uc?id=0B8nRV9HPV2xcX3ZrdG1GejRid2c)
 
 
-[[Return Home|Home]]
+[[Return Home|Home]] | [[Go Back|Audio]] | [[Next|General Analysis]]
