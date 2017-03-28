@@ -74,8 +74,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaHBSWTFGa0R0MXc" width="150">|Torpedo|12|200|Mine, Sea|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMkdTVlBnVDhtTlU" width="150">|Robot|88|4000|Castle, Forest|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvXzZhUDlPaHA2Y3c" width="150">|Anti aircraft v.2|8|700|-|
-|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMEhrLWl6aUpXS0k" width="150">|Anti aircraft v.2|8|700|-|
-|<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgVUw1R3NtSWpkQ1k" width="150">|Anti aircraft v.3|12|200|-|
+|<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMEhrLWl6aUpXS0k" width="150">|Anti aircraft v.3|12|200|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgblFJa3pRSzd4QkE" width="150">|Anti aircraft v.4|5|200|-|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvbjM2aUNfN202TWM" width="150">|Anti aircraft v.5|10|200|-|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M" width="150">|Anti aircraft v.6|150|1000|-|
