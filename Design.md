@@ -62,6 +62,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgX1lyXzZORlUtYTg" width="150">|Mobile turret|2|500|City, Castle|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgMjdtaHZVcGs3ZnM" width="150">|Mine Boss Stage 1|140|8000|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSGZtNExIMEdfT00" width="150">|Mine Boss Stage 2|469|15000|-|
+
 [[Go Top|Design]]
 #### City Map
 | Image  | Name | Hit points | Points | Also appears in |
