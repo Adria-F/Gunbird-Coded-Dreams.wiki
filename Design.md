@@ -22,7 +22,7 @@
 
 | Character | Information |
 | --------- | ------------- |
-|![ashe_profile] (https://drive.google.com/uc?id=0B1RZt-weSJJhdkdBQ2JtZllXWGM)|Ash (アッシュ): A 28-year-old German man with a jet pack on his back, who in some of the scenes between battles is discovered to be an inventor, and when two players choose Marion and Ash as cooperative partners, he takes an unhealthy interest in her. Voiced by Ryōtarō Okiayu. 
+|![ashe_profile](https://drive.google.com/uc?id=0B1RZt-weSJJhdkdBQ2JtZllXWGM)|Ash (アッシュ): A 28-year-old German man with a jet pack on his back, who in some of the scenes between battles is discovered to be an inventor, and when two players choose Marion and Ash as cooperative partners, he takes an unhealthy interest in her. Voiced by Ryōtarō Okiayu. 
 |![marion_profile](https://drive.google.com/uc?id=0B1RZt-weSJJhT1ctS19KbEZpYUE)|Marion (マリオン): A 13-year-old witch from England who flies on a broomstick. She is accompanied by her talking pet rabbit, Pom-Pom, and frequently abuses the poor creature verbally and physically. Marion is fun-loving and thrill-seeking but also selfish, and has a mean streak (which Pom-Pom is often witnessed to). Voiced by Chiharu Tanaka.
 |![valnus_profile](https://drive.google.com/uc?id=0B1RZt-weSJJhX2p5VTFJRkk2TWc)|Valnus (バルナス): A big robot created in Russia six months ago that has some of the best firepowers in the game. Secretly wishes to be human. Voiced by Kazuya Tatekabe.
 |![yuan_profile](https://drive.google.com/uc?id=0B1RZt-weSJJhZGJwc1AtX0pCOTA)|Yuan Nang (ヤンニャン): A strong-willed and courageous woman whose character design is highly influenced by that of Sun Wukong from the Chinese classic story Journey to the West, including a cloud-somersault parody, Ruyi Jingu Bang, and the size-changing headband that was used by the monk Xuánzàng. Voiced by Naoko Matsui.
@@ -80,6 +80,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvM2FOQWdDMXllQ2M" width="150">|Anti aircraft v.6|150|1000|-|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcEtwTzUwai0xQ0k" width="150">|The Trump Robots|116 each|6000 each|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk" width="150">|City Boss|300|10000|-|
+
 [[Go Top|Design]]
 #### Forest Map
 | Image  | Name | Hit points | Points | Also appears in |
@@ -93,6 +94,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSXpua1lMRVZ6NEE" width="150">|Robot|88|4000|City, Castle|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgTDJmendUWER3YkE" width="150">|Forest Boss Stage 1|120|4500|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgcmd6ZThORzdYdXM" width="150">|Forest Boss Stage 2|245|16000|-|
+
 [[Go Top|Design]]
 #### Sea Map
 | Image  | Name | Hit points | Points | Also appears in |
@@ -111,6 +113,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgVVFyY0loY1p4ZGs" width="150">|Sea Boss Stage 1.1|165|5000|-|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekhqeTR6Z3p6Ulk" width="150">|Sea Boss Stage 1.2|275|10000|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgb3hGeTNWRWdFWDA" width="150">|Sea Boss Stage 2|370|10000|-|
+
 [[Go Top|Design]]
 #### Castle Map
 | Image  | Name | Hit points | Points | Also appears in |
@@ -127,6 +130,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvQy15UnpoR2ZvbTg" width="150">|Vase|12|0|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWGkxSW5Hd3E5cUE" width="150">|Castle Boss Stage 1|396|0|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgOV9CMG1JWjJWUG8" width="150">|Fort Boss Stage 2|347|25000|-|
+
 [[Go Top|Design]]
 #### Temple Ruin Map
 | Image  | Name | Hit points | Points |
@@ -142,6 +146,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvNUdNWktCSU9xSTA" width="150">|Temple Ruin Boss Small Clone|Unknown|7000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM" width="150">|Temple Ruin Boss Stage 2|Unknown|10000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN0dJcFh2TlJuM2s" width="150">|Temple Ruin Boss Projectile|20|500|
+
 [[Go Top|Design]]
 #### Dragon Temple Map
 | Image  | Name | Hit points | Points |
@@ -165,6 +170,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOUpYTXBvUmtGM2M" width="150">|Skull Projectiles|Unknown|Unknown|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS3d0VTVULWoxRlU" width="150">|Dragon Temple Boss Stage 2 (Tanookie Form)|Unknown|12000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOHJuWkI4OWtTdjQ" width="150">|Dragon Temple Boss Stage 3|Unknown|10000|
+
 [[Go Top|Design]]
 #### Atler's Temple Map
 | Image  | Name | Hit points | Points |
@@ -182,6 +188,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSmxFb0lSUFA3eEU" width="150">|Electric Spiked Ball|Unknown|Unknown|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvUnNxOWQwbDAzSXc" width="150">|Summoned Pillar|Unknown|Unknown|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDVkQzdMVkZSRUU" width="150">|Fairy|Unknown|Unknown|
+
 [[Go Top|Design]]
 
 ## Items
