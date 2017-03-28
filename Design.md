@@ -1,4 +1,4 @@
-##Index
+## Index
 
 1. [[Characters|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#characters]]  
 2. [[Narrative Structure|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#narrative-structure]]
@@ -18,7 +18,7 @@
 4. [[Gameplay|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#gameplay]]  
 5. [[Controls|https://github.com/Adria-F/Gunbird-Coded-Dreams/wiki/Design#controls]]
 
-##Characters
+## Characters
 
 | Character | Information |
 | --------- | ------------- |
@@ -30,27 +30,27 @@
 |![trump_profile](https://drive.google.com/uc?id=0B1RZt-weSJJhZXNlQnRoVVF3c2s)|The Trump (トランプ): A group of sky pirates consist of Ace (voiced by Jōji Yanami), Claude (voiced by Kazuya Tatekabe), and their female leader Rouge (voiced by Noriko Ohara). They are not playable and serve as the players' rivals in the story.
 |![Alter_profile](https://drive.google.com/uc?id=0B4g7PPNTP7AvUlBza0g4WFcxU0E)|Atler is the Genie of the mirror shards that the characters obtain. He can grant a wish to the people who can defeat him. He is the Final Boss in the game.
 
-##Narrative Structure
+## Narrative Structure
 
-####Single-player wishes
+#### Single-player wishes
 
 ![single_wish_log](https://drive.google.com/uc?id=0B7JazfhllvycVEZyMVRzUVR2cGs)
 
-####Two-players wishes
+#### Two-players wishes
 
 ![coop_wish_log](https://drive.google.com/uc?id=0B7JazfhllvycU2EwYUJlTm1jYTQ)
 
-##Level Analysis
+## Level Analysis
 
 There are five possible maps to start randomly. We have called them: Mine, City, Forest, Sea and Castle. Each one has some unique enemies and some enemies that repeat in all maps. After completing the mirror, there are three more levels which are always the same and their enemies are exclusive for that map. We have called them: Temple Ruin, Dragon Temple and Atler's Temple.
 
-###Enemies
+### Enemies
 
 We have chosen the enemy's name to be as descriptive as possible  
 To analyse enemy's hit points we used Marion with the shot level 1.  
 As said in gameplay part, bosses suicide after some time(40 seconds), so it is impossible for us to check the hit points of some bosses in ruins map with a shot at level 1 due to their high hp. We set their hit points as Unknown. 
 We have organized enemies in tables for each map although some of them are repeated.
-####Mine Map
+#### Mine Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgLWNCX3Q3UGYwR1k" width="150">|Balloon|20|500|City, Castle, Sea,Forest|
@@ -63,7 +63,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgMjdtaHZVcGs3ZnM" width="150">|Mine Boss Stage 1|140|8000|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgSGZtNExIMEdfT00" width="150">|Mine Boss Stage 2|469|15000|-|
 [[Go Top|Design]]
-####City Map
+#### City Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS2Z0NDZzcG1TUHM" width="150">|Balloon|20|500|Castle, Mine, Sea, Forest|
@@ -81,7 +81,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvcEtwTzUwai0xQ0k" width="150">|The Trump Robots|116 each|6000 each|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWEhkbWZkZVltZVk" width="150">|City Boss|300|10000|-|
 [[Go Top|Design]]
-####Forest Map
+#### Forest Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvWVJ5cklYa2xDNVE" width="150">|Balloon|20|500|City, Mine, Sea, Castle|
@@ -94,7 +94,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgTDJmendUWER3YkE" width="150">|Forest Boss Stage 1|120|4500|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgcmd6ZThORzdYdXM" width="150">|Forest Boss Stage 2|245|16000|-|
 [[Go Top|Design]]
-####Sea Map
+#### Sea Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvaDBCX1hwU0wydG8" width="150">|Balloon|20|500|City, Castle, Mine, Forest|
@@ -112,7 +112,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvekhqeTR6Z3p6Ulk" width="150">|Sea Boss Stage 1.2|275|10000|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgb3hGeTNWRWdFWDA" width="150">|Sea Boss Stage 2|370|10000|-|
 [[Go Top|Design]]
-####Castle Map
+#### Castle Map
 | Image  | Name | Hit points | Points | Also appears in |
 | ------------- | ------------- | ------------- | ------------- |------------- |
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgZ0VQTWhkUU84RVE" width="150">|Balloon|20|500|City, Mine, Sea, Forest|
@@ -128,7 +128,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgWGkxSW5Hd3E5cUE" width="150">|Castle Boss Stage 1|396|0|-|
 |<img src="https://drive.google.com/uc?id=0B5KMwLlGuvAgOV9CMG1JWjJWUG8" width="150">|Fort Boss Stage 2|347|25000|-|
 [[Go Top|Design]]
-####Temple Ruin Map
+#### Temple Ruin Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvTzdFd2N6Vk9BbGc" width="150">|Atler Statue|Unknown|Unknown|
@@ -143,7 +143,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvR1BoZUpSLTgtUmM" width="150">|Temple Ruin Boss Stage 2|Unknown|10000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvN0dJcFh2TlJuM2s" width="150">|Temple Ruin Boss Projectile|20|500|
 [[Go Top|Design]]
-####Dragon Temple Map
+#### Dragon Temple Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvMklVcW1rRHVWdDA" width="150">|Antiaircraft v.12|Unknown|Unknown|
@@ -166,7 +166,7 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvS3d0VTVULWoxRlU" width="150">|Dragon Temple Boss Stage 2 (Tanookie Form)|Unknown|12000|
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvOHJuWkI4OWtTdjQ" width="150">|Dragon Temple Boss Stage 3|Unknown|10000|
 [[Go Top|Design]]
-####Atler's Temple Map
+#### Atler's Temple Map
 | Image  | Name | Hit points | Points |
 | ------------- | ------------- | ------------- | ------------- |
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvV0kxTlo4Y3BUczg" width="150">|Spiked Ball|4|500|
@@ -184,14 +184,14 @@ We have organized enemies in tables for each map although some of them are repea
 |<img src="https://drive.google.com/uc?id=0B4g7PPNTP7AvSDVkQzdMVkZSRUU" width="150">|Fairy|Unknown|Unknown|
 [[Go Top|Design]]
 
-##Items
+## Items
 |Image|Name|Description|Points|
 |-----------------------------|--------------------|----------------------------|-------------------------|
 |![Power_up](https://drive.google.com/uc?id=0B4g7PPNTP7Avb20zS2NlcEMxMDQ)|Power Up|Level Up the normal shot of the character up to level 4. If the player is already in level 4 this item gives points|2000|
 |![Bomb](https://drive.google.com/uc?id=0B4g7PPNTP7AvdVZRQVhfWFhaYjA)|Bomb|Give +1 stack to use bomb ability up to a maximum of 5. If the player already has 5 bombs this item gives points|2000|
 |![Coin](https://drive.google.com/uc?id=0B4g7PPNTP7AvblhiS2plWFAwTVE)|Coin|Give extra points|200|
 
-##Gameplay
+## Gameplay
 Go from area to area, destroying minor enemies, minor bosses, and finally, some interesting major bosses, the map is not infinite the player is in constant movement, enemies would disappear and some bosses would suicide without giving points if the player stays there without hitting them passed 40 seconds. Also if the player is hit by a falling enemy that does not shoot he loses a power-up. When the player has overcome successfully the random levels has to play three levels in the ruins. Initially fights against a ball, an eye, a fish or a soldier, only appears one of them randomly, then the player fights facing a skull or a tanooki and encounters a dragon at the end.  Each character has a different attack and bombing style of their own. Power-ups happen very quickly. Enemy shots are plentiful, and the environment is target-rich.
 This game offers a selection of five characters to choose from. You may hold down the fire button for a few seconds, after which, a low-grade special attack will be released upon getting off of the button. 
 
@@ -219,7 +219,7 @@ Once the whole game has conquered it restarts with difficulty added and all text
 
 [[Go Top|Design]]
 
-##Controls:
+## Controls:
 The controls of the game in the arcade machine were: one joystick with eight ways in order to move the character through the screen and two buttons.
 Button A to fire the normal shot and button B to throw the bomb.
 You could keep pressing A button to charge a special attack and then release to shoot it.
