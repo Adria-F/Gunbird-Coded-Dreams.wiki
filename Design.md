@@ -222,8 +222,6 @@ Tetsu and Marion make a great two-player combination for their ability to deal w
 
 Once the whole game has conquered it restarts with difficulty added and all textures have a colour filter over it to distinguish that.
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/HBxy6UnFpDU" frameborder="0" allowfullscreen></iframe>
-
 [[Go Top|Design]]
 
 ## Controls:
